@@ -1,22 +1,22 @@
 {
- "만든때": "2026-11-23T16:03:40.580Z",
+ "만든때": "2026-11-28T13:14:25.313Z",
  "규격": {
   "splitLeft": 400,
   "infoLeft": 360,
   "testSide": 340
  },
  "수": {
-  "entry": 6,
-  "detailTable": 20,
-  "monitor2": 4,
+  "entry": 11,
+  "detailTable": 19,
   "판정 불가": 2,
   "tree2": 1,
   "list": 7,
-  "canvas": 101,
-  "setting2": 18,
-  "side2": 3,
+  "canvas": 115,
+  "setting2": 17,
+  "side2": 2,
   "info3": 5,
   "dashboard": 4,
+  "monitor2": 3,
   "even2": 3,
   "test3": 1,
   "full1": 1
@@ -56,21 +56,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-com-018",
-   "url": "/serving/inf-2019",
-   "탭": "",
-   "유형": "monitor2",
-   "열": [
-    974,
-    650
-   ],
-   "어긋남": null,
-   "예외": null,
-   "머리": "detail",
-   "머리어긋남": null
-  },
-  {
-   "id": "ab-com-026",
+   "id": "ab-com-024",
    "url": "/home",
    "탭": "",
    "유형": "entry",
@@ -94,7 +80,7 @@
   {
    "id": "ab-crd-002",
    "url": "/credit",
-   "탭": "도구",
+   "탭": "도구·MCP",
    "유형": "detailTable",
    "열": [],
    "어긋남": null,
@@ -138,7 +124,7 @@
   {
    "id": "ab-dpl-004-01-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -152,7 +138,7 @@
   {
    "id": "ab-dpl-004-01-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -166,7 +152,7 @@
   {
    "id": "ab-dpl-004-01-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -180,7 +166,7 @@
   {
    "id": "ab-dpl-004-01-04",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -194,7 +180,7 @@
   {
    "id": "ab-dpl-004-01-05",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -208,7 +194,20 @@
   {
    "id": "ab-dpl-004-01-06",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-01-07",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -220,20 +219,9 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-dpl-004-01-07",
-   "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
-   "유형": "canvas",
-   "열": [],
-   "어긋남": null,
-   "예외": null,
-   "머리": "detail",
-   "머리어긋남": null
-  },
-  {
    "id": "ab-dpl-004-01-08",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -247,7 +235,7 @@
   {
    "id": "ab-dpl-004-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -260,7 +248,7 @@
   {
    "id": "ab-dpl-004-02-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -274,9 +262,12 @@
   {
    "id": "ab-dpl-004-02-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
-   "열": [],
+   "열": [
+    400,
+    400
+   ],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -285,9 +276,12 @@
   {
    "id": "ab-dpl-004-02-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
-   "열": [],
+   "열": [
+    400,
+    400
+   ],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -296,7 +290,7 @@
   {
    "id": "ab-dpl-004-02-04",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -310,9 +304,12 @@
   {
    "id": "ab-dpl-004-02-05",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
-   "열": [],
+   "열": [
+    400,
+    400
+   ],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -321,7 +318,7 @@
   {
    "id": "ab-dpl-004-02-06",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -335,7 +332,7 @@
   {
    "id": "ab-dpl-004-02-07",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -349,7 +346,7 @@
   {
    "id": "ab-dpl-004-02-08",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -363,7 +360,7 @@
   {
    "id": "ab-dpl-004-02-09",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -377,7 +374,7 @@
   {
    "id": "ab-dpl-004-02-10",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -391,7 +388,7 @@
   {
    "id": "ab-dpl-004-02-11",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -405,7 +402,7 @@
   {
    "id": "ab-dpl-004-02-12",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -419,7 +416,7 @@
   {
    "id": "ab-dpl-004-02-13",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -433,7 +430,7 @@
   {
    "id": "ab-dpl-004-02-14",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -447,7 +444,21 @@
   {
    "id": "ab-dpl-004-02-15",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-16",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -461,7 +472,7 @@
   {
    "id": "ab-dpl-004-02-17",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -475,7 +486,7 @@
   {
    "id": "ab-dpl-004-02-18",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -489,7 +500,7 @@
   {
    "id": "ab-dpl-004-02-19",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -503,7 +514,7 @@
   {
    "id": "ab-dpl-004-02-20",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -517,7 +528,7 @@
   {
    "id": "ab-dpl-004-02-21",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -531,7 +542,7 @@
   {
    "id": "ab-dpl-004-02-22",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -545,7 +556,7 @@
   {
    "id": "ab-dpl-004-02-23",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -559,7 +570,7 @@
   {
    "id": "ab-dpl-004-02-24",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -573,7 +584,7 @@
   {
    "id": "ab-dpl-004-02-25",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -587,7 +598,7 @@
   {
    "id": "ab-dpl-004-02-26",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -601,7 +612,7 @@
   {
    "id": "ab-dpl-004-02-27",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -615,7 +626,7 @@
   {
    "id": "ab-dpl-004-02-28",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -629,7 +640,7 @@
   {
    "id": "ab-dpl-004-02-29",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -643,7 +654,7 @@
   {
    "id": "ab-dpl-004-02-30",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -657,7 +668,7 @@
   {
    "id": "ab-dpl-004-02-31",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -671,7 +682,7 @@
   {
    "id": "ab-dpl-004-02-32",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -685,7 +696,7 @@
   {
    "id": "ab-dpl-004-02-33",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -699,7 +710,7 @@
   {
    "id": "ab-dpl-004-02-34",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -713,7 +724,7 @@
   {
    "id": "ab-dpl-004-02-35",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -727,7 +738,7 @@
   {
    "id": "ab-dpl-004-02-36",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -741,7 +752,7 @@
   {
    "id": "ab-dpl-004-02-37",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -755,7 +766,7 @@
   {
    "id": "ab-dpl-004-02-38",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -769,7 +780,7 @@
   {
    "id": "ab-dpl-004-02-39",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -783,7 +794,21 @@
   {
    "id": "ab-dpl-004-02-40",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-41",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -797,7 +822,7 @@
   {
    "id": "ab-dpl-004-02-42",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -811,7 +836,7 @@
   {
    "id": "ab-dpl-004-02-43",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -825,7 +850,7 @@
   {
    "id": "ab-dpl-004-02-44",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -839,7 +864,7 @@
   {
    "id": "ab-dpl-004-02-45",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -853,7 +878,7 @@
   {
    "id": "ab-dpl-004-02-46",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -867,7 +892,7 @@
   {
    "id": "ab-dpl-004-02-47",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -881,7 +906,7 @@
   {
    "id": "ab-dpl-004-02-48",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -895,7 +920,7 @@
   {
    "id": "ab-dpl-004-02-49",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -909,7 +934,7 @@
   {
    "id": "ab-dpl-004-02-50",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -923,7 +948,7 @@
   {
    "id": "ab-dpl-004-02-51",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -937,7 +962,7 @@
   {
    "id": "ab-dpl-004-02-52",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -951,7 +976,7 @@
   {
    "id": "ab-dpl-004-02-53",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -965,7 +990,77 @@
   {
    "id": "ab-dpl-004-02-54",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-55",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-56",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-57",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-58",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-02-59",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -979,7 +1074,7 @@
   {
    "id": "ab-dpl-004-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -992,7 +1087,7 @@
   {
    "id": "ab-dpl-004-03-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1006,7 +1101,7 @@
   {
    "id": "ab-dpl-004-03-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1020,7 +1115,7 @@
   {
    "id": "ab-dpl-004-03-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1034,7 +1129,7 @@
   {
    "id": "ab-dpl-004-03-04",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1048,7 +1143,7 @@
   {
    "id": "ab-dpl-004-03-05",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1062,7 +1157,7 @@
   {
    "id": "ab-dpl-004-03-06",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1076,7 +1171,7 @@
   {
    "id": "ab-dpl-004-03-07",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1090,7 +1185,7 @@
   {
    "id": "ab-dpl-004-03-08",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1104,7 +1199,49 @@
   {
    "id": "ab-dpl-004-03-09",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-03-10",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-03-11",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-03-12",
+   "url": "/data/pipeline/pl-sensor",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1118,7 +1255,7 @@
   {
    "id": "ab-dpl-004-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -1131,7 +1268,7 @@
   {
    "id": "ab-dpl-004-04-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1145,9 +1282,12 @@
   {
    "id": "ab-dpl-004-04-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
-   "열": [],
+   "열": [
+    400,
+    400
+   ],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -1156,7 +1296,7 @@
   {
    "id": "ab-dpl-004-04-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1170,7 +1310,7 @@
   {
    "id": "ab-dpl-004-04",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -1183,7 +1323,7 @@
   {
    "id": "ab-dpl-004-05-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1197,7 +1337,7 @@
   {
    "id": "ab-dpl-004-05-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1211,7 +1351,7 @@
   {
    "id": "ab-dpl-004-05",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -1224,7 +1364,7 @@
   {
    "id": "ab-dpl-004-06-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1237,8 +1377,8 @@
   },
   {
    "id": "ab-dpl-004-06-02",
-   "url": "/data/pipeline/pl-line",
-   "탭": "설계",
+   "url": "/data/pipeline/pl-product-img",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1252,7 +1392,7 @@
   {
    "id": "ab-dpl-004-06-03",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1266,7 +1406,7 @@
   {
    "id": "ab-dpl-004-06-04",
    "url": "/data/pipeline/pl-report",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1280,7 +1420,7 @@
   {
    "id": "ab-dpl-004-06-05",
    "url": "/data/pipeline/pl-product-doc",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1293,8 +1433,8 @@
   },
   {
    "id": "ab-dpl-004-06-06",
-   "url": "/data/pipeline/pl-line",
-   "탭": "설계",
+   "url": "/data/pipeline/pl-report",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1308,7 +1448,7 @@
   {
    "id": "ab-dpl-004-06",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1321,11 +1461,62 @@
   },
   {
    "id": "ab-dpl-004-07-01",
-   "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "url": "/data/pipeline/pl-product-doc",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
-    400,
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-07-02",
+   "url": "/data/pipeline/pl-product-doc",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-07-03",
+   "url": "/data/pipeline/pl-product-doc",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-07-04",
+   "url": "/data/pipeline/pl-product-doc",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
+    400
+   ],
+   "어긋남": null,
+   "예외": null,
+   "머리": "detail",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-004-07-05",
+   "url": "/data/pipeline/pl-product-doc",
+   "탭": "설정",
+   "유형": "canvas",
+   "열": [
     400
    ],
    "어긋남": null,
@@ -1336,7 +1527,7 @@
   {
    "id": "ab-dpl-004-07",
    "url": "/data/pipeline/pl-callcenter",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -1349,7 +1540,7 @@
   {
    "id": "ab-dpl-004-08-01",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1363,7 +1554,7 @@
   {
    "id": "ab-dpl-004-08-02",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400,
@@ -1377,7 +1568,7 @@
   {
    "id": "ab-dpl-004-08",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [
     400
@@ -1390,7 +1581,7 @@
   {
    "id": "ab-dpl-004",
    "url": "/data/pipeline/pl-sensor",
-   "탭": "설계",
+   "탭": "설정",
    "유형": "canvas",
    "열": [],
    "어긋남": null,
@@ -1403,10 +1594,7 @@
    "url": "/data/pipeline/pl-product-img?tab=review",
    "탭": "",
    "유형": "setting2",
-   "열": [
-    400,
-    1224
-   ],
+   "열": [],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -1414,20 +1602,6 @@
   },
   {
    "id": "ab-dpl-016",
-   "url": "/data/pipeline/pl-sensor",
-   "탭": "데이터셋 버전",
-   "유형": "side2",
-   "열": [
-    1284,
-    340
-   ],
-   "어긋남": null,
-   "예외": null,
-   "머리": "detail",
-   "머리어긋남": null
-  },
-  {
-   "id": "ab-dpl-017",
    "url": "/data/pipeline/pl-sensor",
    "탭": "데이터셋 버전",
    "유형": "side2",
@@ -1467,8 +1641,63 @@
    "머리어긋남": null
   },
   {
+   "id": "ab-dpl-026",
+   "url": "/data/pipeline/pl-label-img-cls/labeling",
+   "탭": "",
+   "유형": "entry",
+   "열": [],
+   "어긋남": null,
+   "예외": null,
+   "머리": "none",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-027",
+   "url": "/data/pipeline/pl-llm-instruction/labeling",
+   "탭": "",
+   "유형": "entry",
+   "열": [],
+   "어긋남": null,
+   "예외": null,
+   "머리": "none",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-028",
+   "url": "/data/pipeline/pl-llm-preference/labeling",
+   "탭": "",
+   "유형": "entry",
+   "열": [],
+   "어긋남": null,
+   "예외": null,
+   "머리": "none",
+   "머리어긋남": null
+  },
+  {
    "id": "ab-dpl-029",
-   "url": "/data/pipeline/pl-callcenter/labeling",
+   "url": "/data/pipeline/pl-llm-rating/labeling",
+   "탭": "",
+   "유형": "entry",
+   "열": [],
+   "어긋남": null,
+   "예외": null,
+   "머리": "none",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-030",
+   "url": "/data/pipeline/pl-rag-similarity/labeling",
+   "탭": "",
+   "유형": "entry",
+   "열": [],
+   "어긋남": null,
+   "예외": null,
+   "머리": "none",
+   "머리어긋남": null
+  },
+  {
+   "id": "ab-dpl-031",
+   "url": "/data/pipeline/pl-rag-ranking/labeling",
    "탭": "",
    "유형": "entry",
    "열": [],
@@ -1485,8 +1714,9 @@
    "열": [
     814,
     539,
-    814,
-    539
+    401,
+    539,
+    401
    ],
    "어긋남": null,
    "예외": null,
@@ -1514,7 +1744,7 @@
     1224
    ],
    "어긋남": null,
-   "예외": "파운데이션 모델 정보 탭은 2단(상세 정보 400 | 넓은 판)이다(사용자 결정 2026-11-16 — 「2단 유지」).",
+   "예외": "파운데이션 모델 정보 탭은 2단(상세 정보 400 | 넓은 판)이다.",
    "머리": "detail",
    "머리어긋남": null
   },
@@ -1532,7 +1762,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-ftm-020",
+   "id": "ab-ftm-018",
    "url": "/foundation-model/ft-1001",
    "탭": "커밋 목록",
    "유형": "detailTable",
@@ -1543,7 +1773,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-ftm-021",
+   "id": "ab-ftm-019",
    "url": "/foundation-model/ft-1001/commits/cm-1",
    "탭": "",
    "유형": "setting2",
@@ -1613,7 +1843,7 @@
   {
    "id": "ab-prm-005",
    "url": "/permission?tab=jobs",
-   "탭": "도구",
+   "탭": "도구·MCP",
    "유형": "detailTable",
    "열": [],
    "어긋남": null,
@@ -1624,7 +1854,7 @@
   {
    "id": "ab-prm-007",
    "url": "/permission?tab=jobs",
-   "탭": "워크플로우",
+   "탭": "에이전트",
    "유형": "detailTable",
    "열": [],
    "어긋남": null,
@@ -1657,9 +1887,12 @@
   {
    "id": "ab-rag-004",
    "url": "/rag/rag-3001",
-   "탭": "문서",
-   "유형": "detailTable",
-   "열": [],
+   "탭": "설정",
+   "유형": "setting2",
+   "열": [
+    400,
+    1224
+   ],
    "어긋남": null,
    "예외": null,
    "머리": "detail",
@@ -1668,7 +1901,7 @@
   {
    "id": "ab-rag-011",
    "url": "/rag/rag-3001",
-   "탭": "임베딩",
+   "탭": "설정",
    "유형": "setting2",
    "열": [
     400,
@@ -1682,7 +1915,7 @@
   {
    "id": "ab-rag-015",
    "url": "/rag/rag-3001",
-   "탭": "리랭커",
+   "탭": "설정",
    "유형": "setting2",
    "열": [
     400,
@@ -1696,7 +1929,7 @@
   {
    "id": "ab-rag-016",
    "url": "/rag/rag-3002",
-   "탭": "LLM",
+   "탭": "설정",
    "유형": "setting2",
    "열": [
     400,
@@ -1720,34 +1953,6 @@
   },
   {
    "id": "ab-rag-022",
-   "url": "/rag/rag-3001",
-   "탭": "평가",
-   "유형": "setting2",
-   "열": [
-    400,
-    1224
-   ],
-   "어긋남": null,
-   "예외": null,
-   "머리": "detail",
-   "머리어긋남": null
-  },
-  {
-   "id": "ab-rag-024",
-   "url": "/rag/rag-3001",
-   "탭": "평가",
-   "유형": "setting2",
-   "열": [
-    400,
-    1224
-   ],
-   "어긋남": null,
-   "예외": null,
-   "머리": "detail",
-   "머리어긋남": null
-  },
-  {
-   "id": "ab-rag-028",
    "url": "/rag/rag-3001",
    "탭": "평가",
    "유형": "setting2",
@@ -1801,7 +2006,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-rag-047",
+   "id": "ab-rag-045",
    "url": "/rag/rag-3001",
    "탭": "평가",
    "유형": "setting2",
@@ -1872,7 +2077,7 @@
     1064
    ],
    "어긋남": null,
-   "예외": "관리 설정 시스템 탭은 버전 272 | 라이선스 272 | 구성요소 표 1fr 이다. 작업 상세가 아니라 정보 3단에 맞추지 않았다(2026-11-16 결정에서 고르지 않음).",
+   "예외": "시스템 설정 시스템 탭은 버전 272 | 라이선스 272 | 구성요소 표 1fr 이다. 작업 상세가 아니라 정보 3단을 적용하지 않는다.",
    "머리": "menu",
    "머리어긋남": null
   },
@@ -1888,7 +2093,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-srv-010",
+   "id": "ab-srv-008",
    "url": "/serving/inf-2019",
    "탭": "모니터링",
    "유형": "monitor2",
@@ -1902,7 +2107,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-srv-011",
+   "id": "ab-srv-009",
    "url": "/serving/inf-2019",
    "탭": "평가",
    "유형": "setting2",
@@ -1916,7 +2121,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-srv-012",
+   "id": "ab-srv-010",
    "url": "/serving/inf-2019/leaderboard",
    "탭": "",
    "유형": "dashboard",
@@ -1929,7 +2134,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-srv-019",
+   "id": "ab-srv-017",
    "url": "/serving/inf-2019",
    "탭": "작업 이력",
    "유형": "detailTable",
@@ -1940,7 +2145,7 @@
    "머리어긋남": null
   },
   {
-   "id": "ab-srv-020",
+   "id": "ab-srv-018",
    "url": "/serving/inf-2019",
    "탭": "정보",
    "유형": "info3",
@@ -1970,7 +2175,7 @@
   },
   {
    "id": "ab-svc-018",
-   "url": "/service",
+   "url": "/service-monitoring",
    "탭": "서비스 사용 현황",
    "유형": "dashboard",
    "열": [],
@@ -1981,7 +2186,7 @@
   },
   {
    "id": "ab-svc-019",
-   "url": "/service",
+   "url": "/service-monitoring",
    "탭": "자원 사용 현황",
    "유형": "dashboard",
    "열": [
@@ -1996,8 +2201,8 @@
   },
   {
    "id": "ab-svc-020",
-   "url": "/service",
-   "탭": "개인 RAG",
+   "url": "/service-monitoring",
+   "탭": "개인 지식베이스",
    "유형": "even2",
    "열": [
     812,
@@ -2010,8 +2215,8 @@
   },
   {
    "id": "ab-svc-022",
-   "url": "/service",
-   "탭": "개인 도구",
+   "url": "/service-monitoring",
+   "탭": "개인 도구·MCP",
    "유형": "even2",
    "열": [
     812,
@@ -2024,7 +2229,7 @@
   },
   {
    "id": "ab-svc-023",
-   "url": "/service",
+   "url": "/service-monitoring",
    "탭": "서비스 사용자",
    "유형": "detailTable",
    "열": [],
@@ -2272,7 +2477,7 @@
     1640
    ],
    "어긋남": null,
-   "예외": "워크플로우 모니터링 탭은 판 하나(전폭)다(2026-11-16 결정에서 모니터링 2단으로 맞추기를 고르지 않음).",
+   "예외": "에이전트 모니터링 탭은 판 하나(전폭)다.",
    "머리": "detail",
    "머리어긋남": null
   },

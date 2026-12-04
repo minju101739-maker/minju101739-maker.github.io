@@ -52,8 +52,8 @@
   {
    "이름": "service",
    "원본유형": "raw",
-   "변환": "없음",
-   "line": null,
+   "변환": "손 그림",
+   "line": "line/service.svg",
    "fill": "fill/service.svg"
   },
   {
@@ -626,8 +626,8 @@
   {
    "이름": "navCredit",
    "원본유형": "fill",
-   "변환": "없음",
-   "line": null,
+   "변환": "손 그림",
+   "line": "line/navCredit.svg",
    "fill": "fill/navCredit.svg"
   },
   {
@@ -867,6 +867,13 @@
    "변환": "변환",
    "line": "line/taskTabularClassification.svg",
    "fill": "fill/taskTabularClassification.svg"
+  },
+  {
+   "이름": "taskTimeSeriesForecasting",
+   "원본유형": "line",
+   "변환": "변환",
+   "line": "line/taskTimeSeriesForecasting.svg",
+   "fill": "fill/taskTimeSeriesForecasting.svg"
   },
   {
    "이름": "taskTabularRegression",
@@ -1541,11 +1548,25 @@
    "fill": "fill/ppDocParseText.svg"
   },
   {
+   "이름": "stepContract",
+   "원본유형": "line",
+   "변환": "변환",
+   "line": "line/stepContract.svg",
+   "fill": "fill/stepContract.svg"
+  },
+  {
    "이름": "stepSchema",
    "원본유형": "line",
    "변환": "변환",
    "line": "line/stepSchema.svg",
    "fill": "fill/stepSchema.svg"
+  },
+  {
+   "이름": "srcWebCrawl",
+   "원본유형": "line",
+   "변환": "변환",
+   "line": "line/srcWebCrawl.svg",
+   "fill": "fill/srcWebCrawl.svg"
   },
   {
    "이름": "srcRemoteFile",
