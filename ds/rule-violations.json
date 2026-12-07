@@ -1,132 +1,14 @@
 {
- "만든때": "2026-12-05T03:12:25.073Z",
+ "만든때": "2026-12-07T07:17:24.401Z",
  "요약": {
-  "모서리": 3,
-  "호버": 15,
-  "빈 결과 문구": 3,
-  "레이아웃 직접 작성": 4,
-  "글자 크기": 1,
-  "열 숨김": 2,
-  "툴팁 겹침": 2,
-  "버튼 부품": 4,
-  "숨은 입력 안내": 370,
-  "두 줄 합친 칸": 2,
-  "움직임": 3,
-  "버튼 덮어쓰기": 8,
-  "아이콘 색 덮어쓰기": 7
+  "레이아웃 직접 작성": 3,
+  "열 숨김": 1,
+  "호버": 2,
+  "숨은 입력 안내": 369,
+  "토큰": 48,
+  "버튼 덮어쓰기": 8
  },
  "분류": {
-  "모서리": [
-   {
-    "위치": "app/(agentbase)/dashboard/components/dash-editor.tsx:1476",
-    "지금": "rounded-[1px]",
-    "바꿀": "rounded-sm(4). 막대 끝처럼 아주 작은 표식이면 rounded-full"
-   },
-   {
-    "위치": "app/(agentbase)/dashboard/components/dash-judge.tsx:97",
-    "지금": "rounded-[2px]",
-    "바꿀": "rounded-sm(4). 막대 끝처럼 아주 작은 표식이면 rounded-full"
-   },
-   {
-    "위치": "components/console/orchestrator-panel.tsx:3572",
-    "지금": "rounded-xl",
-    "바꿀": "rounded-lg(10) 또는 큰 카드면 rounded-2xl(16)"
-   }
-  ],
-  "호버": [
-   {
-    "위치": "app/(agentbase)/dashboard/components/dash-editor.tsx:1321",
-    "지금": "hover:shadow-node",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "app/(agentbase)/dashboard/components/dash-editor.tsx:1550",
-    "지금": "hover:border-ab-border",
-    "바꿀": "고르는 카드(선택 카드, 위젯)면 테두리 호버를 규격(PickerCard)으로 옮기고, 버튼이면 <Button variant=…> 의 호버를 쓴다"
-   },
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:2946",
-    "지금": "hover:border-ab-ink-faint",
-    "바꿀": "고르는 카드(선택 카드, 위젯)면 테두리 호버를 규격(PickerCard)으로 옮기고, 버튼이면 <Button variant=…> 의 호버를 쓴다"
-   },
-   {
-    "위치": "components/app-sidebar.tsx:184",
-    "지금": "hover:text-ab-ink-2",
-    "바꿀": "hover:text-ab-ink 하나로 맞춘다(빨간 조작은 Button variant=danger-outline 을 쓴다)"
-   },
-   {
-    "위치": "components/app-sidebar.tsx:322",
-    "지금": "hover:ring-ab-chart-muted",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/app-sidebar.tsx:356",
-    "지금": "hover:bg-ab-hover-dim",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/chat/chat-panel.tsx:473",
-    "지금": "hover:text-ab-on-dark",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:587",
-    "지금": "hover:bg-ab-surface/15",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:591",
-    "지금": "hover:bg-ab-surface/90",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:600",
-    "지금": "hover:bg-ab-surface/15",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:610",
-    "지금": "hover:bg-ab-surface/15",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:620",
-    "지금": "hover:bg-ab-surface/15",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/console/trail-breadcrumb.tsx:74",
-    "지금": "hover:text-ab-on-dark",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/mobile-nav.tsx:135",
-    "지금": "hover:bg-ab-hover-dim",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   },
-   {
-    "위치": "components/site-header.tsx:117",
-    "지금": "hover:opacity-80",
-    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
-   }
-  ],
-  "빈 결과 문구": [
-   {
-    "위치": "app/(agentbase)/dashboard/components/dash-editor.tsx:794",
-    "지금": "검색 결과가 없습니다.",
-    "바꿀": "「조건에 맞는 항목이 없습니다.」"
-   },
-   {
-    "위치": "app/(agentbase)/foundation-model/[id]/components/detail-dialogs.tsx:620",
-    "지금": "검색 결과가 없습니다.",
-    "바꿀": "「조건에 맞는 항목이 없습니다.」"
-   },
-   {
-    "위치": "components/console/drive-pick.tsx:152",
-    "지금": "조건에 맞는 폴더가 없습니다.",
-    "바꿀": "「조건에 맞는 항목이 없습니다.」"
-   }
-  ],
   "레이아웃 직접 작성": [
    {
     "위치": "app/(agentbase)/dashboard/loading.tsx:30",
@@ -139,67 +21,28 @@
     "바꿀": "layouts.ts 의 유형을 고르고 그 부품(SettingColumns, SideColumns, EvenColumns, InfoColumns, MonitorColumns, CompareColumns, TreeColumns, StatStrip, MetricGrid)으로 바꾼다"
    },
    {
-    "위치": "app/(agentbase)/home/components/home-overview.tsx:110",
+    "위치": "app/(agentbase)/home/components/home-overview.tsx:111",
     "지금": "grid w-full grid-cols-2 gap-4 max-tab:grid-cols-1",
     "바꿀": "layouts.ts 의 유형을 고르고 그 부품(SettingColumns, SideColumns, EvenColumns, InfoColumns, MonitorColumns, CompareColumns, TreeColumns, StatStrip, MetricGrid)으로 바꾼다"
-   },
-   {
-    "위치": "app/(agentbase)/serving/[id]/components/pipe-serving.tsx:338",
-    "지금": "grid min-h-0 flex-1 grid-cols-1 grid-rows-[minmax(0,1fr)_m…",
-    "바꿀": "layouts.ts 의 유형을 고르고 그 부품(SettingColumns, SideColumns, EvenColumns, InfoColumns, MonitorColumns, CompareColumns, TreeColumns, StatStrip, MetricGrid)으로 바꾼다"
-   }
-  ],
-  "글자 크기": [
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/label-step-fields.tsx:697",
-    "지금": "fontSize 8",
-    "바꿀": "fontSize 12 (SVG 숫자는 다섯 단 안, 그래프 점 이름표만 11)"
    }
   ],
   "열 숨김": [
    {
-    "위치": "app/(agentbase)/permission/components/perm-tree-client.tsx:1241",
-    "지금": "...(유형접기 ? …)",
-    "바꿀": "열을 숨기지 않는다. 조건을 걷고 열을 늘 두며, 표가 판 안에서 가로로 스크롤되게 한다(DataTable 은 적어 둔 폭 밑으로 줄지 않는다)"
-   },
-   {
-    "위치": "app/(agentbase)/permission/components/perm-tree-client.tsx:1547",
+    "위치": "app/(agentbase)/permission/components/perm-tree-client.tsx:1524",
     "지금": "columns={접기 ? […] : […]}",
     "바꿀": "폭에 따라 열 배열을 바꾸지 않는다. 펼친 열 하나로 두고 표가 판 안에서 가로로 스크롤되게 한다"
    }
   ],
-  "툴팁 겹침": [
+  "호버": [
    {
-    "위치": "app/(agentbase)/workflow/[id]/components/canvas.tsx:603",
-    "지금": "SVG <title>",
-    "바꿀": "data-ov-title={글} 로 바꾼다. 전역 툴팁(OverflowTip)이 디자인 시스템 툴팁 하나로 띄운다"
+    "위치": "components/app-sidebar.tsx:355",
+    "지금": "hover:bg-ab-hover-dim",
+    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
    },
    {
-    "위치": "design-system/primitives/pipe-node-card.tsx:100",
-    "지금": "SVG <title>",
-    "바꿀": "data-ov-title={글} 로 바꾼다. 전역 툴팁(OverflowTip)이 디자인 시스템 툴팁 하나로 띄운다"
-   }
-  ],
-  "버튼 부품": [
-   {
-    "위치": "components/console/pipeline-demo.tsx:587",
-    "지금": "버튼 모양의 <button>",
-    "바꿀": "<Button variant=\"secondary\">"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:597",
-    "지금": "버튼 모양의 <button>",
-    "바꿀": "<Button variant=\"secondary\">"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:608",
-    "지금": "버튼 모양의 <button>",
-    "바꿀": "<Button variant=\"secondary\">"
-   },
-   {
-    "위치": "components/console/pipeline-demo.tsx:618",
-    "지금": "버튼 모양의 <button>",
-    "바꿀": "<Button variant=\"secondary\">"
+    "위치": "components/mobile-nav.tsx:135",
+    "지금": "hover:bg-ab-hover-dim",
+    "바꿀": "대상별 호버 다섯(surface-alt, accent-faint, underline, text-ab-ink, shadow-ab-md) 중 하나로 맞춘다"
    }
   ],
   "숨은 입력 안내": [
@@ -234,38 +77,38 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:1997",
+    "위치": "app/design-system/_parts/edge-specific.json:1989",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:2269",
+    "위치": "app/design-system/_parts/edge-specific.json:2261",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:3711",
+    "위치": "app/design-system/_parts/edge-specific.json:3703",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:4343",
+    "위치": "app/design-system/_parts/edge-specific.json:4335",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:5230",
+    "위치": "app/design-system/_parts/edge-specific.json:5187",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/edge-specific.json:5814",
+    "위치": "app/design-system/_parts/edge-specific.json:5771",
     "지금": "니다.」를 표시한다. 이름이 맞으면 Enter 키로도 삭제한다. 창을 열",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "app/design-system/_parts/parts-index-view.tsx:757",
-    "지금": "수 있음을 알립니다. 링크라 Tab·Enter 로도 이동합니다. 손으로",
+    "지금": "수 있음을 알립니다. 링크라 Tab·Enter 로도 이동합니다. 직접 구",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -275,52 +118,67 @@
    },
    {
     "위치": "app/design-system/_parts/parts-index-view.tsx:947",
-    "지금": "이동 줄(호버 면, 손가락 커서, Enter, 줄 안 조작 거르기)로",
+    "지금": "이동 줄(호버 면, 손가락 커서, Enter, 줄 안 조작 제외)로 구",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2546",
-    "지금": "를 받지 않는다. 글자를 치는 중의 Ctrl+Z 는 글자 되돌리기다.\",",
+    "위치": "app/design-system/_parts/policy-data.ts:2591",
+    "지금": "동작하지 않는다. 글자 입력 중의 Ctrl+Z 는 글자 되돌리기다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2547",
-    "지금": "단축키를 적는다. 예: 「실행 취소(Ctrl+Z)」, 「선택(V)」.\",",
+    "위치": "app/design-system/_parts/policy-data.ts:2592",
+    "지금": "축키를 표기한다. 예: 「실행 취소(Ctrl+Z)」, 「선택(V)」.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2602",
-    "지금": ": 같은 위젯을 하나 더 두는 일은 Ctrl+D 와 위젯 위 [복제]가",
+    "위치": "app/design-system/_parts/policy-data.ts:2647",
+    "지금": "복사·붙여넣기: 같은 위젯의 복제는 Ctrl+D 와 위젯 위 [복제]가",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/rules-int.ts:38",
+    "위치": "app/design-system/_parts/rules-int.ts:43",
     "지금": "\", \"줄·타일 선택 키 Enter·Space, 비활성 줄 Tab 제외\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/rules-int.ts:284",
+    "위치": "app/design-system/_parts/rules-int.ts:289",
     "지금": "\"입력 칸·선택 상자·메뉴 안 → 키 가로채기 금지\", ], \"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/rules-pat.ts:115",
+    "위치": "app/design-system/_parts/rules-pat.ts:116",
     "지금": "감싸기 요소가 수신\", \"키보드 → 감싼 span 초점(tab",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/rules-pat.ts:780",
+    "위치": "app/design-system/_parts/rules-pat.ts:781",
     "지금": "t + 손가락 커서\", \"키보드 → Tab 초점 + Enter",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
+    "위치": "app/design-system/_parts/rules-why-int.ts:262",
+    "지금": "뀌지 않는 경우\", 이유: \"화살표 키로 옮겨도 어느 항목에 있는",
+    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
+   },
+   {
+    "위치": "app/design-system/_parts/rules-why-int.ts:291",
+    "지금": ": { 상황: \"선택 상자가 Enter 로만 열리고 ArrowDo",
+    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
+   },
+   {
+    "위치": "app/design-system/_parts/rules-why-lay.ts:348",
+    "지금": "상황: \"창 안 선택 상자 목록에서 Esc 를 눌렀는데 창까지 닫힌 경우",
+    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
+   },
+   {
     "위치": "app/design-system/_parts/uxflow/ab/actions.json:1",
     "지금": "길게 누르기(0.5초)·오른쪽 클릭·Shift+F10\", \"파일\": \"s",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "app/design-system/_parts/uxflow/ab/actions.json:1",
-    "지금": ", 메뉴 줄에 포커스를 둔 상태에서 Shift+F10 또는 메뉴 키를 누",
+    "지금": ", 메뉴 줄에 포커스를 둔 상태에서 Shift+F10 또는 메뉴 키를 선",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -335,7 +193,7 @@
    },
    {
     "위치": "app/design-system/_parts/uxflow/ab/actions.json:1",
-    "지금": "의 [완료]나 [취소]를 선택하거나 Esc를 누른다.\", \"상태\": \"기",
+    "지금": "의 [완료]나 [취소]를 선택하거나 Esc를 선택한다.\", \"상태\": \"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -345,7 +203,7 @@
    },
    {
     "위치": "app/design-system/_parts/uxflow/ab/actions.json:1",
-    "지금": "대시보드], [초기화]를 선택하거나 Ctrl+S(macOS ⌘+S)를 누",
+    "지금": "대시보드], [초기화]를 선택하거나 Ctrl+S(macOS ⌘+S)를 선",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -355,7 +213,7 @@
    },
    {
     "위치": "app/design-system/_parts/uxflow/ab/actions.json:1",
-    "지금": "메뉴 편집 중 [취소]를 선택하거나 Esc를 누른다. 편집 중 화면 폭이",
+    "지금": "메뉴 편집 중 [취소]를 선택하거나 Esc를 선택한다. 편집 중 화면 폭",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -495,517 +353,512 @@
    },
    {
     "위치": "data/description/screens/ab-com-005.json:109",
-    "지금": "다.\", \"비어 있을 때 → 키를 누르면 예시 요청을 채운다.",
+    "지금": "다.\", \"비어 있을 때 → 키를 입력하면 예시 요청을 채운다",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-01.json:290",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-02.json:230",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-03.json:230",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-04.json:230",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-05.json:230",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-06.json:502",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-07.json:580",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01-08.json:301",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-01.json:311",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-01.json:218",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-02.json:411",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-03.json:326",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-04.json:218",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-05.json:295",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-06.json:197",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-07.json:218",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-08.json:217",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-09.json:236",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-10.json:235",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-11.json:271",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-12.json:218",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-13.json:204",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-14.json:205",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-15.json:206",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-16.json:204",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-17.json:227",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-18.json:225",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-19.json:699",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-20.json:259",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-21.json:262",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-22.json:207",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-23.json:203",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-24.json:255",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-25.json:274",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-26.json:398",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-27.json:254",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-28.json:254",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-29.json:345",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-30.json:235",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-31.json:216",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-32.json:216",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-33.json:255",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-34.json:255",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-35.json:236",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-36.json:283",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-37.json:279",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-38.json:383",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-39.json:401",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-40.json:393",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-41.json:272",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-42.json:427",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-43.json:311",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-44.json:333",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-45.json:345",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-46.json:256",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-47.json:298",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-48.json:293",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-49.json:375",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-50.json:442",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-51.json:335",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-52.json:319",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-53.json:185",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-54.json:338",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-55.json:313",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-56.json:432",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-57.json:412",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02-58.json:333",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "data/description/screens/ab-dpl-004-02-59.json:254",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-02.json:225",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-01.json:310",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-02.json:350",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-03.json:311",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-04.json:540",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-05.json:312",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-06.json:309",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-07.json:291",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-08.json:309",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-09.json:295",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-10.json:310",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-11.json:330",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03-12.json:311",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-03.json:317",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-04-01.json:217",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-04-02.json:253",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-04-03.json:216",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-04.json:225",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-05-01.json:248",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-05-02.json:271",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-05.json:260",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-06-01.json:237",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-06-03.json:205",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-06-05.json:203",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-06.json:246",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dpl-004-07-01.json:405",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "위치": "data/description/screens/ab-dpl-004-07-01.json:412",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dpl-004-07-02.json:412",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "위치": "data/description/screens/ab-dpl-004-07-02.json:419",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-07-03.json:407",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-07-04.json:402",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-07-05.json:397",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-08-01.json:244",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-08-02.json:293",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004-08.json:237",
-    "지금": "서랍을 닫는다. 영역 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 영역 밖을 선택하거나 Esc 키를 입력하면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/description/screens/ab-dpl-004.json:1718",
-    "지금": "합니다.」). 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\",",
+    "지금": "합니다.」). 서랍 밖을 선택하거나 Esc 키를 입력하면 닫는다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1134,17 +987,12 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:239",
-    "지금": "표 이동(Shift와 함께 4칸), Space를 누른 채 끌어 화면 이동",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "data/mb/copy-gap.json:6322",
+    "위치": "data/mb/copy-gap.json:6496",
     "지금": "하거나 화면별 설명을 다시 봅니다. → 키로 다음, ← 키로 이전, Es",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/mb/copy-gap.json:6322",
+    "위치": "data/mb/copy-gap.json:6496",
     "지금": ". → 키로 다음, ← 키로 이전, Esc로 종료합니다.\", \"위치",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
@@ -1165,22 +1013,22 @@
    },
    {
     "위치": "data/mb/description/screens/mb-com-017.json:13",
-    "지금": "마지막 단계의 [완료], [종료], Esc 키로 끝내면 시작한 화면으로",
+    "지금": "마지막 단계의 [완료], [종료], Esc 키로 종료하면 시작한 화면으로",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-com-020.json:18",
-    "지금": "대로 두고, 패널 바깥을 선택하거나 Esc 키를 입력하면 닫는다.\",",
+    "지금": "유지하고, 패널 바깥을 선택하거나 Esc 키를 입력하면 닫는다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-com-024.json:11",
-    "지금": ", \"손잡이를 끌거나 위·아래 화살표 키로 차례를 변경한다.\",",
+    "지금": "\"손잡이를 드래그하거나 위·아래 화살표 키로 순서를 변경한다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-com-024.json:12",
-    "지금": ".」 토스트를 표시한다. [취소]나 Esc 키는 들어갈 때의 차례로 되돌",
+    "지금": ".」 토스트를 표시한다. [취소]나 Esc 키는 들어갈 때의 순서대로 되",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1190,12 +1038,12 @@
    },
    {
     "위치": "data/mb/description/screens/mb-com-024.json:61",
-    "지금": "\"손잡이에 초점을 두고 위·아래 화살표 키를 누르면 한 칸씩 옮긴다.",
+    "지금": "\"손잡이에 초점을 배치하고 위·아래 화살표 키를 누르면 한 칸씩 이동한다",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-com-024.json:67",
-    "지금": "묶음 안으로도 옮긴다. 묶음 끝에서 화살표 키를 더 누르면 묶음 밖으로",
+    "지금": "음 안으로도 이동한다. 묶음 끝에서 화살표 키를 더 선택하면 묶음 밖으로",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1230,17 +1078,17 @@
    },
    {
     "위치": "data/mb/description/screens/mb-das-002.json:321",
-    "지금": "면 원래 위치로 돌아온다. 끄는 중 Esc를 누르면 끌기 전 배치로 돌아",
+    "지금": "원래 위치로 복원된다. 드래그 중 Esc를 누르면 드래그 전 배치로 복",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-das-002.json:322",
-    "지금": "배치로 돌아온다.\", \"화살표 키는 1칸, Shift+화살표",
+    "지금": "배치로 복원된다.\", \"화살표 키는 1칸, Shift+화살표",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-das-002.json:322",
-    "지금": "\"화살표 키는 1칸, Shift+화살표 키는 4칸 옮긴다.\"",
+    "지금": "\"화살표 키는 1칸, Shift+화살표 키는 4칸 이동한다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1254,438 +1102,428 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/mb/description/screens/mb-dev-001.json:45",
-    "지금": ". 위, 아래 화살표로 줄을 옮기고 Enter로 선택하며, Esc나 목록",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "data/mb/description/screens/mb-dev-001.json:45",
-    "지금": "줄을 옮기고 Enter로 선택하며, Esc나 목록 바깥을 선택하면 닫는다",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
     "위치": "data/mb/description/screens/mb-dpl-002-01-01.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-02.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-03.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-04.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-05.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-06.json:117",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-07.json:128",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01-08.json:133",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-01.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-01.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-02.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-03.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-04.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-05.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-06.json:96",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-07.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-08.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-09.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-10.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-11.json:96",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02-12.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-02.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-01.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-02.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-03.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-04.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-05.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-06.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-07.json:125",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-08.json:124",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03-09.json:124",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-03.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-01.json:106",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-02.json:106",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-03.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-04.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-05.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-06.json:108",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-07.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-08.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-09.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-10.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-11.json:115",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-12.json:104",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-13.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-14.json:113",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-15.json:104",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-16.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-17.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-18.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-19.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-20.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-21.json:105",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-22.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-23.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-24.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-25.json:107",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-26.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-27.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-28.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-29.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-30.json:108",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-31.json:103",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-32.json:104",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-33.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-34.json:107",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-35.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-36.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-37.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-38.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04-39.json:100",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-04.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-05-01.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-05-02.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-05-03.json:97",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-05.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-06-01.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-06-02.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-06.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-07-01.json:99",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-07-02.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-07-03.json:101",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002-07.json:102",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002.json:787",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-dpl-002.json:952",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1830,57 +1668,57 @@
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-01-01.json:93",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-01-02.json:98",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-01.json:93",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02-01.json:105",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02-02.json:104",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02-03.json:106",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02-04.json:104",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02-05.json:112",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-02.json:93",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-03-01.json:89",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002-03.json:93",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1890,12 +1728,12 @@
    },
    {
     "위치": "data/mb/description/screens/mb-mpl-002.json:700",
-    "지금": "서랍을 닫는다. 서랍 밖을 누르거나 Esc를 누르면 닫는다.\"",
+    "지금": "랍을 닫는다. 서랍 밖을 선택하거나 Esc를 누르면 닫는다.\"",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
     "위치": "data/mb/description/공통.json:210",
-    "지금": "클릭하면, 또는 줄에 초점을 두고 Shift+F10이나 메뉴 키를 누르",
+    "지금": "릭하면, 또는 줄에 초점을 배치하고 Shift+F10이나 메뉴 키를 누르",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
@@ -1914,17 +1752,17 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/mb/policy-data.ts:1932",
+    "위치": "data/mb/policy-data.ts:1936",
     "지금": "를 받지 않는다. 글자를 치는 중의 Ctrl+Z 는 글자 되돌리기다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/mb/policy-data.ts:1933",
+    "위치": "data/mb/policy-data.ts:1937",
     "지금": "단축키를 적는다. 예: 「실행 취소(Ctrl+Z)」, 「선택(V)」.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/mb/policy-data.ts:1987",
+    "위치": "data/mb/policy-data.ts:1991",
     "지금": ": 같은 위젯을 하나 더 두는 일은 Ctrl+D 와 위젯 위 [복제]가",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
@@ -2054,58 +1892,271 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    }
   ],
-  "두 줄 합친 칸": [
+  "토큰": [
    {
-    "위치": "app/(agentbase)/permission/components/perm-tree-client.tsx:1233",
-    "지금": "열 perm-name 의 칸이 두 줄",
-    "바꿀": "두 값을 열로 나누거나, 보조 값을 같은 줄에 흐린 글자로 붙이거나, 말풍선으로 옮긴다"
+    "위치": "src/design-system/tokens.ts",
+    "지금": "color.body (ab-body)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    },
    {
-    "위치": "design-system/primitives/project-list.tsx:404",
-    "지금": "열 name 의 칸이 두 줄",
-    "바꿀": "두 값을 열로 나누거나, 보조 값을 같은 줄에 흐린 글자로 붙이거나, 말풍선으로 옮긴다"
-   }
-  ],
-  "움직임": [
-   {
-    "위치": "components/console/orchestrator-panel.tsx:3572",
-    "지금": "duration-200",
-    "바꿀": "duration-instant(90), fast(140), base(200), panel(240) 중 가까운 이름"
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.yes (ab-flow-yes)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    },
    {
-    "위치": "app/(agentbase)/service/components/redteam-tab.tsx:2634",
-    "지금": "duration-150",
-    "바꿀": "duration-instant(90), fast(140), base(200), panel(240) 중 가까운 이름"
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.yesFace (ab-flow-yes-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    },
    {
-    "위치": "app/(agentbase)/dashboard/components/dash-editor.tsx:950",
-    "지금": "duration-200",
-    "바꿀": "duration-instant(90), fast(140), base(200), panel(240) 중 가까운 이름"
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.no (ab-flow-no)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.noFace (ab-flow-no-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.act.ink (ab-flow-act)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.act.face (ab-flow-act-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.judge.ink (ab-flow-judge)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.judge.face (ab-flow-judge-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.sys.ink (ab-flow-sys)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.sys.face (ab-flow-sys-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.state.ink (ab-flow-state)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.state.face (ab-flow-state-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.end.ink (ab-flow-end)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.end.face (ab-flow-end-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.review.ink (ab-flow-review)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.review.face (ab-flow-review-face)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "flowGraph.lane (ab-flow-lane)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.blue (ab-series-blue)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.teal (ab-series-teal)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.amber (ab-series-amber)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.sky (ab-series-sky)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.violet (ab-series-violet)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.pink (ab-series-pink)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.lime (ab-series-lime)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "chartSeries.slate (ab-series-slate)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.데이터 (ab-module-data)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.데이터 관리 (ab-module-data-manage)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.데이터 파이프라인 (ab-module-pipeline)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.모델 등록·학습 (ab-module-model-train)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.모델 배포 (ab-module-model-deploy)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.에이전트 (ab-module-agent)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "moduleColor.서비스 API 오픈 (ab-module-service-api)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.원본 데이터 (ab-storage-raw)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.데이터셋 (ab-storage-dataset)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.체크포인트 (ab-storage-checkpoint)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.모델 (ab-storage-model)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.RAG (ab-storage-rag)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "storageColor.서비스 (ab-storage-service)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.수집 (ab-job-collect)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.분석 (ab-job-analyze)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.라벨링 (ab-job-labeling)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.전처리 (ab-job-preprocess)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.데이터 파이프라인 (ab-job-data-pipeline)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.모델 파이프라인 (ab-job-model-pipeline)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.모델 학습 (ab-job-train)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.모델 배포 (ab-job-deploy)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
+   },
+   {
+    "위치": "src/design-system/tokens.ts",
+    "지금": "mbJobTypeColor.개발 도구 (ab-job-dev-tool)",
+    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    }
   ],
   "버튼 덮어쓰기": [
    {
-    "위치": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1170",
+    "위치": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1171",
     "지금": "Button className 의 h-6 px-1",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2985",
+    "위치": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2977",
     "지금": "Button className 의 border-ab-accent text-ab-accent-text",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2892",
+    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2893",
     "지금": "Button className 의 h-10",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2922",
+    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2923",
     "지금": "Button className 의 h-10",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:3126",
+    "위치": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:3127",
     "지금": "Button className 의 text-ab-accent-text",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
@@ -2123,43 +2174,6 @@
     "위치": "components/console/permission-axis.tsx:544",
     "지금": "Button className 의 text-ab-danger-strong",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
-   }
-  ],
-  "아이콘 색 덮어쓰기": [
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:431",
-    "지금": "Icon className 의 text-ab-accent",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1521",
-    "지금": "Icon className 의 text-ab-accent",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:2380",
-    "지금": "Icon className 의 text-ab-accent",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:3065",
-    "지금": "Icon className 의 text-ab-ink-muted",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "design-system/primitives/conn-status-row.tsx:68",
-    "지금": "Icon className 의 text-ab-ok-text",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "design-system/primitives/conn-status-row.tsx:69",
-    "지금": "Icon className 의 text-ab-ink-muted",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
-   },
-   {
-    "위치": "design-system/primitives/surface.tsx:638",
-    "지금": "Icon className 의 text-ab-accent",
-    "바꿀": "tone(muted, faint, accent, ok, warn, danger, on-dark)으로 바꾼다. 부모 글자색을 따르는 것이면 className 을 지운다"
    }
   ]
  }

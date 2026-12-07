@@ -1,0 +1,6624 @@
+{
+ "만든때": "2026-12-07T06:51:21.278Z",
+ "파일수": 238,
+ "색": {
+  "gnb": {
+   "토큰": "color.gnb",
+   "수": 6,
+   "갈래": {
+    "배경": 3,
+    "초점 테두리": 1,
+    "테두리": 2
+   },
+   "자리": [
+    [
+     "shell/top-bar",
+     3,
+     {
+      "테두리": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/tool-screen",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/notifications",
+     1,
+     {
+      "초점 테두리": 1
+     }
+    ]
+   ]
+  },
+  "gnb-icon": {
+   "토큰": "color.gnbIcon",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "gnb-chip": {
+   "토큰": "color.gnbChip",
+   "수": 7,
+   "갈래": {
+    "배경": 6,
+    "테두리": 1
+   },
+   "자리": [
+    [
+     "shell/top-bar",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "pages/tool-screen",
+     3,
+     {
+      "배경": 2,
+      "테두리": 1
+     }
+    ]
+   ]
+  },
+  "gnb-chip-ink": {
+   "토큰": "color.gnbChipInk",
+   "수": 7,
+   "갈래": {
+    "텍스트": 6,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "shell/top-bar",
+     4,
+     {
+      "텍스트": 3,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/tool-screen",
+     3,
+     {
+      "텍스트": 3
+     }
+    ]
+   ]
+  },
+  "avatar": {
+   "토큰": "color.avatar",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "shell/top-bar",
+     2,
+     {
+      "배경": 2
+     }
+    ]
+   ]
+  },
+  "side": {
+   "토큰": "color.side",
+   "수": 3,
+   "갈래": {
+    "배경": 3
+   },
+   "자리": [
+    [
+     "shell/side-nav",
+     3,
+     {
+      "배경": 3
+     }
+    ]
+   ]
+  },
+  "body": {
+   "토큰": "color.body",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "surface": {
+   "토큰": "color.surface",
+   "수": 146,
+   "갈래": {
+    "그래픽": 19,
+    "배경": 122,
+    "텍스트": 1,
+    "테두리": 4
+   },
+   "자리": [
+    [
+     "pages/dash-editor",
+     22,
+     {
+      "배경": 22
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     21,
+     {
+      "배경": 21
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     8,
+     {
+      "배경": 8
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     7,
+     {
+      "그래픽": 6,
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/top-bar",
+     7,
+     {
+      "테두리": 2,
+      "배경": 5
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     6,
+     {
+      "그래픽": 6
+     }
+    ],
+    [
+     "pages/home",
+     6,
+     {
+      "배경": 6
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     6,
+     {
+      "배경": 6
+     }
+    ],
+    [
+     "pages/data-page",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     3,
+     {
+      "배경": 2,
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/permission-manage",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "테두리": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 3
+     }
+    ],
+    [
+     "shell/welcome",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "components/console/number-box",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/settings-page",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/orch-panel",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/quick-guide",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-modals",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/credit-rates",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-render",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/jobs-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/list",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/permission-tree",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/report",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/result-sections",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/notification-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/side-nav",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/tutorial",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "surface-alt": {
+   "토큰": "color.surfaceAlt",
+   "수": 89,
+   "갈래": {
+    "배경": 78,
+    "그래픽": 9,
+    "그라데이션": 2
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     11,
+     {
+      "배경": 7,
+      "그래픽": 4
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     5,
+     {
+      "배경": 5
+     }
+    ],
+    [
+     "shell/quick-guide",
+     5,
+     {
+      "배경": 5
+     }
+    ],
+    [
+     "pages/data-page",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "pages/home",
+     4,
+     {
+      "배경": 2,
+      "그라데이션": 2
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "pages/resource-modals",
+     3,
+     {
+      "배경": 2,
+      "그래픽": 1
+     }
+    ],
+    [
+     "components/console/split-assign",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/data-upload",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/settings-page",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/top-bar",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/welcome",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "components/console/number-box",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "components/ui/slider",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-credit",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-editor",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-parts",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/jobs-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/list",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/model-api-open",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/monitoring-chart",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/service-api-guide",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/tutorial",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "metric": {
+   "토큰": "color.metricBg",
+   "수": 1,
+   "갈래": {
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "metric-border": {
+   "토큰": "color.metricBorder",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "axis-source": {
+   "토큰": "pipeAxis.source.ink",
+   "수": 5,
+   "갈래": {
+    "텍스트": 5
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     5,
+     {
+      "텍스트": 5
+     }
+    ]
+   ]
+  },
+  "axis-source-face": {
+   "토큰": "pipeAxis.source.face",
+   "수": 5,
+   "갈래": {
+    "배경": 5
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     5,
+     {
+      "배경": 5
+     }
+    ]
+   ]
+  },
+  "axis-preprocess": {
+   "토큰": "pipeAxis.preprocess.ink",
+   "수": 2,
+   "갈래": {
+    "텍스트": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "axis-preprocess-face": {
+   "토큰": "pipeAxis.preprocess.face",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "배경": 2
+     }
+    ]
+   ]
+  },
+  "axis-ai": {
+   "토큰": "pipeAxis.ai.ink",
+   "수": 7,
+   "갈래": {
+    "그래픽": 3,
+    "텍스트": 3,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "axis-ai-face": {
+   "토큰": "pipeAxis.ai.face",
+   "수": 3,
+   "갈래": {
+    "배경": 3
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "배경": 3
+     }
+    ]
+   ]
+  },
+  "axis-filter": {
+   "토큰": "pipeAxis.filter.ink",
+   "수": 2,
+   "갈래": {
+    "텍스트": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "axis-filter-face": {
+   "토큰": "pipeAxis.filter.face",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "배경": 2
+     }
+    ]
+   ]
+  },
+  "axis-review": {
+   "토큰": "pipeAxis.review.ink",
+   "수": 9,
+   "갈래": {
+    "그래픽": 3,
+    "텍스트": 5,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "axis-review-face": {
+   "토큰": "pipeAxis.review.face",
+   "수": 5,
+   "갈래": {
+    "배경": 5
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     5,
+     {
+      "배경": 5
+     }
+    ]
+   ]
+  },
+  "axis-analyze": {
+   "토큰": "pipeAxis.analyze.ink",
+   "수": 5,
+   "갈래": {
+    "텍스트": 2,
+    "그래픽": 2,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "axis-analyze-face": {
+   "토큰": "pipeAxis.analyze.face",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "배경": 2
+     }
+    ]
+   ]
+  },
+  "flow-yes": {
+   "토큰": "flowGraph.yes",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-yes-face": {
+   "토큰": "flowGraph.yesFace",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-no": {
+   "토큰": "flowGraph.no",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-no-face": {
+   "토큰": "flowGraph.noFace",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-act": {
+   "토큰": "flowGraph.act.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-act-face": {
+   "토큰": "flowGraph.act.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-judge": {
+   "토큰": "flowGraph.judge.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-judge-face": {
+   "토큰": "flowGraph.judge.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-sys": {
+   "토큰": "flowGraph.sys.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-sys-face": {
+   "토큰": "flowGraph.sys.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-state": {
+   "토큰": "flowGraph.state.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-state-face": {
+   "토큰": "flowGraph.state.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-end": {
+   "토큰": "flowGraph.end.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-end-face": {
+   "토큰": "flowGraph.end.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-review": {
+   "토큰": "flowGraph.review.ink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-review-face": {
+   "토큰": "flowGraph.review.face",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "flow-lane": {
+   "토큰": "flowGraph.lane",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "axis-flow": {
+   "토큰": "pipeAxis.flow.ink",
+   "수": 2,
+   "갈래": {
+    "텍스트": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "axis-flow-face": {
+   "토큰": "pipeAxis.flow.face",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "배경": 2
+     }
+    ]
+   ]
+  },
+  "axis-export": {
+   "토큰": "pipeAxis.export.ink",
+   "수": 7,
+   "갈래": {
+    "텍스트": 4,
+    "그래픽": 2,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "axis-export-face": {
+   "토큰": "pipeAxis.export.face",
+   "수": 4,
+   "갈래": {
+    "배경": 4
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     4,
+     {
+      "배경": 4
+     }
+    ]
+   ]
+  },
+  "surface-muted": {
+   "토큰": "color.surfaceMuted",
+   "수": 4,
+   "갈래": {
+    "그래픽": 4
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     4,
+     {
+      "그래픽": 4
+     }
+    ]
+   ]
+  },
+  "surface-inset": {
+   "토큰": "color.surfaceInset",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "surface-soft": {
+   "토큰": "color.surfaceSoft",
+   "수": 17,
+   "갈래": {
+    "배경": 15,
+    "그라데이션": 2
+   },
+   "자리": [
+    [
+     "pages/home",
+     3,
+     {
+      "그라데이션": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-editor",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/data-page",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/permission-tree",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/notification-panel",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "surface-disabled": {
+   "토큰": "color.surfaceDisabled",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "track": {
+   "토큰": "color.track",
+   "수": 15,
+   "갈래": {
+    "배경": 13,
+    "그래픽": 2
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     4,
+     {
+      "그래픽": 2,
+      "배경": 2
+     }
+    ],
+    [
+     "components/ui/slider",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-parts",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "code-bg": {
+   "토큰": "color.codeBg",
+   "수": 10,
+   "갈래": {
+    "배경": 10
+   },
+   "자리": [
+    [
+     "pages/deployment-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/service-api-guide",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/system-log-modal",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/model-api-test",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "rule": {
+   "토큰": "color.rule",
+   "수": 8,
+   "갈래": {
+    "테두리": 8
+   },
+   "자리": [
+    [
+     "pages/pipeline-preview",
+     5,
+     {
+      "테두리": 5
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     1,
+     {
+      "테두리": 1
+     }
+    ]
+   ]
+  },
+  "chart-muted": {
+   "토큰": "color.chartMuted",
+   "수": 12,
+   "갈래": {
+    "텍스트": 2,
+    "그래픽": 4,
+    "배경": 5,
+    "초점 테두리": 1
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     4,
+     {
+      "그래픽": 2,
+      "배경": 2
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/side-nav",
+     1,
+     {
+      "초점 테두리": 1
+     }
+    ]
+   ]
+  },
+  "chart-grid": {
+   "토큰": "color.chartGrid",
+   "수": 2,
+   "갈래": {
+    "그래픽": 2
+   },
+   "자리": [
+    [
+     "pages/monitoring-chart",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "border": {
+   "토큰": "color.border",
+   "수": 219,
+   "갈래": {
+    "그래픽": 17,
+    "테두리": 175,
+    "배경": 21,
+    "텍스트": 5,
+    "초점 테두리": 1
+   },
+   "자리": [
+    [
+     "pages/labeling-workspace",
+     27,
+     {
+      "테두리": 24,
+      "배경": 3
+     }
+    ],
+    [
+     "pages/dash-editor",
+     21,
+     {
+      "테두리": 17,
+      "배경": 4
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     16,
+     {
+      "테두리": 8,
+      "그래픽": 7,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/home",
+     14,
+     {
+      "배경": 5,
+      "텍스트": 5,
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     12,
+     {
+      "테두리": 10,
+      "배경": 2
+     }
+    ],
+    [
+     "pages/data-page",
+     11,
+     {
+      "테두리": 10,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     7,
+     {
+      "테두리": 7
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     6,
+     {
+      "테두리": 6
+     }
+    ],
+    [
+     "shell/notification-panel",
+     6,
+     {
+      "테두리": 6
+     }
+    ],
+    [
+     "shell/quick-guide",
+     6,
+     {
+      "테두리": 6
+     }
+    ],
+    [
+     "shell/side-nav",
+     6,
+     {
+      "초점 테두리": 1,
+      "테두리": 5
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     5,
+     {
+      "테두리": 5
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     5,
+     {
+      "테두리": 3,
+      "배경": 2
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     4,
+     {
+      "그래픽": 4
+     }
+    ],
+    [
+     "pages/dash-parts",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     3,
+     {
+      "그래픽": 2,
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "components/console/split-assign",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/data-upload",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/workspace-modals",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "shell/top-bar",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/dash-credit",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/permission-tree",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     2,
+     {
+      "배경": 1,
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/settings-page",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/training-modals",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "shell/tutorial",
+     2,
+     {
+      "테두리": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "components/console/number-box",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/credit-rates",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-render",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/jobs-page",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/list",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/monitoring-chart",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/permission-manage",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/report",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "border-light": {
+   "토큰": "color.borderLight",
+   "수": 86,
+   "갈래": {
+    "그래픽": 6,
+    "테두리": 76,
+    "배경": 4
+   },
+   "자리": [
+    [
+     "pages/dash-editor",
+     11,
+     {
+      "테두리": 11
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     5,
+     {
+      "그래픽": 3,
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/home",
+     5,
+     {
+      "테두리": 5
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     5,
+     {
+      "테두리": 5
+     }
+    ],
+    [
+     "shell/notification-panel",
+     5,
+     {
+      "테두리": 5
+     }
+    ],
+    [
+     "shell/top-bar",
+     5,
+     {
+      "테두리": 2,
+      "배경": 3
+     }
+    ],
+    [
+     "pages/dash-credit",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/dash-parts",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/data-page",
+     4,
+     {
+      "테두리": 4
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     3,
+     {
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/resource-modals",
+     3,
+     {
+      "테두리": 2,
+      "그래픽": 1
+     }
+    ],
+    [
+     "shell/tutorial",
+     3,
+     {
+      "테두리": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/settings-page",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/workspace-modals",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/number-box",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/split-assign",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/analyzer-modals",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/credit-usage",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/permission-tree",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "shell/quick-guide",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "shell/welcome",
+     1,
+     {
+      "테두리": 1
+     }
+    ]
+   ]
+  },
+  "active": {
+   "토큰": "color.active",
+   "수": 4,
+   "갈래": {
+    "배경": 4
+   },
+   "자리": [
+    [
+     "pages/data-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/permission-tree",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/side-nav",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "edge": {
+   "토큰": "color.edge",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "brand": {
+   "토큰": "color.brand",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "ink": {
+   "토큰": "color.ink",
+   "수": 320,
+   "갈래": {
+    "텍스트": 308,
+    "그래픽": 9,
+    "테두리": 1,
+    "배경": 2
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     26,
+     {
+      "그래픽": 4,
+      "텍스트": 22
+     }
+    ],
+    [
+     "pages/dash-editor",
+     18,
+     {
+      "텍스트": 18
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     14,
+     {
+      "텍스트": 14
+     }
+    ],
+    [
+     "pages/resource-modals",
+     14,
+     {
+      "텍스트": 14
+     }
+    ],
+    [
+     "pages/settings-page",
+     13,
+     {
+      "텍스트": 13
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     12,
+     {
+      "텍스트": 12
+     }
+    ],
+    [
+     "pages/data-page",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "shell/top-bar",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "pages/dash-credit",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/kit",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/dash-parts",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     8,
+     {
+      "텍스트": 7,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "shell/quick-guide",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/home",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/permission-tree",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     5,
+     {
+      "테두리": 1,
+      "그래픽": 1,
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/module-detail",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/service-users",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "shell/orch-panel",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "shell/tutorial",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     4,
+     {
+      "그래픽": 4
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/training-detail",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "shell/notification-panel",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "shell/side-nav",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "components/console/number-box",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/jobs-page",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/settings-system",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/workspace-modals",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/welcome",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "components/console/call-history-pane",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/collector-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/list",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/model-api-open",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/pipeline-publish",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/preprocessor-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/service-api-guide",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/work-history",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/workspace-assets",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/pipe-impact",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/source-fields",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/split-assign",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/used-jobs",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/autolabel-fields",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/credit-rates",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/credit-usage",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/model-api-test",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/permission-manage",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/report",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/tool-screen",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ink-2": {
+   "토큰": "color.ink2",
+   "수": 518,
+   "갈래": {
+    "텍스트": 501,
+    "그래픽": 16,
+    "테두리": 1
+   },
+   "자리": [
+    [
+     "pages/dash-widgets",
+     42,
+     {
+      "텍스트": 42
+     }
+    ],
+    [
+     "pages/data-page",
+     37,
+     {
+      "텍스트": 37
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     30,
+     {
+      "그래픽": 9,
+      "텍스트": 21
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     27,
+     {
+      "텍스트": 27
+     }
+    ],
+    [
+     "pages/resource-modals",
+     26,
+     {
+      "텍스트": 26
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     23,
+     {
+      "텍스트": 22,
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     18,
+     {
+      "텍스트": 18
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     17,
+     {
+      "텍스트": 17
+     }
+    ],
+    [
+     "pages/list",
+     17,
+     {
+      "텍스트": 17
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     15,
+     {
+      "텍스트": 15
+     }
+    ],
+    [
+     "pages/workspace-assets",
+     13,
+     {
+      "텍스트": 13
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/service-api-guide",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/settings-page",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/model-api-test",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "pages/kit",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/pipeline-publish",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/settings-system",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/training-detail",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "shell/quick-guide",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/permission-tree",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/service-users",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/credit-usage",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/home",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/work-history",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     6,
+     {
+      "그래픽": 5,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/collector-detail",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/jobs-page",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/model-api-open",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/report",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/dash-editor",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/detail",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/preprocessor-detail",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/training-charts",
+     4,
+     {
+      "텍스트": 2,
+      "그래픽": 2
+     }
+    ],
+    [
+     "shell/side-nav",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/orch-panel",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/tutorial",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/image-list",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/module-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "shell/top-bar",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/call-history-pane",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/split-assign",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/system-log-modal",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/credit-rates",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/dash-credit",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/module",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/workspace-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/notification-panel",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/welcome",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ink-muted": {
+   "토큰": "color.inkMuted",
+   "수": 337,
+   "갈래": {
+    "그래픽": 11,
+    "텍스트": 326
+   },
+   "자리": [
+    [
+     "pages/labeling-workspace",
+     23,
+     {
+      "텍스트": 23
+     }
+    ],
+    [
+     "shell/top-bar",
+     21,
+     {
+      "텍스트": 21
+     }
+    ],
+    [
+     "pages/dash-editor",
+     20,
+     {
+      "텍스트": 20
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     20,
+     {
+      "텍스트": 20
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     19,
+     {
+      "텍스트": 19
+     }
+    ],
+    [
+     "pages/data-page",
+     14,
+     {
+      "텍스트": 14
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/home",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     11,
+     {
+      "텍스트": 11
+     }
+    ],
+    [
+     "pages/dash-parts",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     9,
+     {
+      "그래픽": 9
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "pages/resource-modals",
+     8,
+     {
+      "텍스트": 7,
+      "그래픽": 1
+     }
+    ],
+    [
+     "shell/quick-guide",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/kit",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "shell/notification-panel",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/jobs-page",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "shell/orch-panel",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     4,
+     {
+      "그래픽": 1,
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/collector-detail",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/dash-credit",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/list",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "shell/side-nav",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "shell/tutorial",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/model-api-test",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/service-api-guide",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/settings-page",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/welcome",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/system-log-modal",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/data-upload",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/permission-tree",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/preprocessor-modals",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/training-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/workspace-modals",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/expr-fields",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/param-table",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/pipe-impact",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/source-fields",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/split-assign",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/used-jobs",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/credit-usage",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/deployment-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/permission-manage",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-publish",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/preprocessor-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/settings-system",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ink-faint": {
+   "토큰": "color.inkFaint",
+   "수": 207,
+   "갈래": {
+    "텍스트": 165,
+    "그래픽": 39,
+    "배경": 2,
+    "테두리": 1
+   },
+   "자리": [
+    [
+     "pages/data-page",
+     25,
+     {
+      "텍스트": 25
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     12,
+     {
+      "그래픽": 11,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     11,
+     {
+      "텍스트": 10,
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/list",
+     9,
+     {
+      "텍스트": 9
+     }
+    ],
+    [
+     "components/console/number-box",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/permission-tree",
+     8,
+     {
+      "텍스트": 8
+     }
+    ],
+    [
+     "pages/training-charts",
+     8,
+     {
+      "그래픽": 8
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     7,
+     {
+      "텍스트": 2,
+      "그래픽": 5
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     7,
+     {
+      "그래픽": 6,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     7,
+     {
+      "텍스트": 7
+     }
+    ],
+    [
+     "pages/kit",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     5,
+     {
+      "텍스트": 1,
+      "그래픽": 4
+     }
+    ],
+    [
+     "shell/notification-panel",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/resource-modals",
+     4,
+     {
+      "그래픽": 3,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/dash-editor",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/home",
+     3,
+     {
+      "텍스트": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/settings-page",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/side-nav",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dash-credit",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/data-upload",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/jobs-page",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/monitoring-chart",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "pages/result-sections",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/tool-screen",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/resource-cell",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/collector-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/dash-parts",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/endpoint-open",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/image-list",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/module",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-publish",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/workspace-assets",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/workspace-list",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/top-bar",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/welcome",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ink-ph": {
+   "토큰": "color.inkPlaceholder",
+   "수": 3,
+   "갈래": {
+    "텍스트": 1,
+    "배경": 1,
+    "테두리": 1
+   },
+   "자리": [
+    [
+     "components/ui/slider",
+     2,
+     {
+      "배경": 1,
+      "테두리": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ink-off": {
+   "토큰": "color.inkOff",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "ink-body": {
+   "토큰": "color.inkBody",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "on-dark": {
+   "토큰": "color.onDark",
+   "수": 37,
+   "갈래": {
+    "텍스트": 33,
+    "그래픽": 4
+   },
+   "자리": [
+    [
+     "shell/top-bar",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "pages/tool-screen",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "shell/orch-panel",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "components/ui/sonner",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     3,
+     {
+      "그래픽": 3
+     }
+    ],
+    [
+     "pages/dash-editor",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "shell/welcome",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "shell/notifications",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "on-dark-2": {
+   "토큰": "color.onDark2",
+   "수": 10,
+   "갈래": {
+    "텍스트": 10
+   },
+   "자리": [
+    [
+     "pages/tool-screen",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "shell/top-bar",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "scrim": {
+   "토큰": "color.scrim",
+   "수": 1,
+   "갈래": {
+    "배경": 1
+   },
+   "자리": [
+    [
+     "shell/side-nav",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "scrim-strong": {
+   "토큰": "color.scrimStrong",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "hover-dim": {
+   "토큰": "color.hoverDim",
+   "수": 2,
+   "갈래": {
+    "배경": 2
+   },
+   "자리": [
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/side-nav",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "scrim-soft": {
+   "토큰": "color.scrimSoft",
+   "수": 1,
+   "갈래": {
+    "배경": 1
+   },
+   "자리": [
+    [
+     "shell/quick-guide",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "accent-bar": {
+   "토큰": "color.accentBar",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "accent-light-hover": {
+   "토큰": "color.accentLightHover",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "accent": {
+   "토큰": "color.accent",
+   "수": 191,
+   "갈래": {
+    "그래픽": 41,
+    "테두리": 53,
+    "초점 테두리": 12,
+    "배경": 52,
+    "텍스트": 33
+   },
+   "자리": [
+    [
+     "pages/dash-editor",
+     20,
+     {
+      "테두리": 13,
+      "초점 테두리": 4,
+      "배경": 3
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     19,
+     {
+      "배경": 4,
+      "텍스트": 10,
+      "테두리": 5
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     15,
+     {
+      "그래픽": 15
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     14,
+     {
+      "그래픽": 9,
+      "배경": 5
+     }
+    ],
+    [
+     "pages/home",
+     14,
+     {
+      "텍스트": 5,
+      "배경": 1,
+      "초점 테두리": 3,
+      "테두리": 5
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     10,
+     {
+      "테두리": 3,
+      "배경": 5,
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/data-page",
+     7,
+     {
+      "배경": 1,
+      "텍스트": 3,
+      "테두리": 3
+     }
+    ],
+    [
+     "pages/training-charts",
+     7,
+     {
+      "그래픽": 5,
+      "배경": 2
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     5,
+     {
+      "그래픽": 5
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     5,
+     {
+      "그래픽": 4,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     5,
+     {
+      "테두리": 4,
+      "배경": 1
+     }
+    ],
+    [
+     "shell/side-nav",
+     5,
+     {
+      "초점 테두리": 2,
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/tutorial",
+     5,
+     {
+      "초점 테두리": 1,
+      "배경": 3,
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/dash-parts",
+     4,
+     {
+      "텍스트": 2,
+      "테두리": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/jobs-page",
+     4,
+     {
+      "테두리": 1,
+      "텍스트": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     4,
+     {
+      "배경": 3,
+      "테두리": 1
+     }
+    ],
+    [
+     "shell/quick-guide",
+     4,
+     {
+      "테두리": 2,
+      "초점 테두리": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "components/ui/sonner",
+     3,
+     {
+      "배경": 2,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     3,
+     {
+      "그래픽": 1,
+      "테두리": 1,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     3,
+     {
+      "배경": 2,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     3,
+     {
+      "그래픽": 1,
+      "배경": 2
+     }
+    ],
+    [
+     "shell/top-bar",
+     3,
+     {
+      "배경": 3
+     }
+    ],
+    [
+     "components/console/dev-tool-card",
+     2,
+     {
+      "테두리": 1,
+      "초점 테두리": 1
+     }
+    ],
+    [
+     "pages/credit-rates",
+     2,
+     {
+      "배경": 1,
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/dash-credit",
+     2,
+     {
+      "텍스트": 1,
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/permission-tree",
+     2,
+     {
+      "텍스트": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-modals",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "shell/welcome",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "components/console/number-box",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/ui/input",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/list",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/tool-screen",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/notifications",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "accent-press": {
+   "토큰": "color.accentPress",
+   "수": 3,
+   "갈래": {
+    "배경": 3
+   },
+   "자리": [
+    [
+     "shell/orch-panel",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "shell/welcome",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "accent-light": {
+   "토큰": "color.accentLight",
+   "수": 30,
+   "갈래": {
+    "그래픽": 6,
+    "배경": 24
+   },
+   "자리": [
+    [
+     "pages/labeling-workspace",
+     7,
+     {
+      "배경": 7
+     }
+    ],
+    [
+     "pages/home",
+     4,
+     {
+      "배경": 4
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     3,
+     {
+      "그래픽": 1,
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-task-views",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "shell/notification-panel",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/top-bar",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "shell/tutorial",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "accent-off": {
+   "토큰": "color.accentOff",
+   "수": 3,
+   "갈래": {
+    "그래픽": 3
+   },
+   "자리": [
+    [
+     "components/console/automl-type-art",
+     3,
+     {
+      "그래픽": 3
+     }
+    ]
+   ]
+  },
+  "danger-off": {
+   "토큰": "color.dangerOff",
+   "수": 2,
+   "갈래": {
+    "그래픽": 2
+   },
+   "자리": [
+    [
+     "components/console/automl-type-art",
+     2,
+     {
+      "그래픽": 2
+     }
+    ]
+   ]
+  },
+  "accent-text": {
+   "토큰": "color.accentText",
+   "수": 76,
+   "갈래": {
+    "텍스트": 75,
+    "그래픽": 1
+   },
+   "자리": [
+    [
+     "pages/labeling-workspace",
+     12,
+     {
+      "텍스트": 12
+     }
+    ],
+    [
+     "shell/top-bar",
+     10,
+     {
+      "텍스트": 10
+     }
+    ],
+    [
+     "pages/home",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/training-detail",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/dash-editor",
+     5,
+     {
+      "텍스트": 5
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/data-page",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "shell/tutorial",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/dashboard",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/module-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/preprocessor-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "shell/quick-guide",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/readme-pane",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/target-data-field",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/analyzer-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-graphs",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/collector-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/dash-parts",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/permission-tree",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/notification-panel",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/orch-panel",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "accent-faint": {
+   "토큰": "color.accentFaint",
+   "수": 3,
+   "갈래": {
+    "배경": 3
+   },
+   "자리": [
+    [
+     "pages/dash-editor",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/target-data-modal",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "accent-row": {
+   "토큰": "color.accentRow",
+   "수": 1,
+   "갈래": {
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/permission-by-api",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "ok": {
+   "토큰": "color.ok",
+   "수": 20,
+   "갈래": {
+    "테두리": 1,
+    "그래픽": 9,
+    "배경": 10
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     6,
+     {
+      "그래픽": 5,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/home",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "ok-text": {
+   "토큰": "color.okText",
+   "수": 8,
+   "갈래": {
+    "텍스트": 8
+   },
+   "자리": [
+    [
+     "pages/settings-system",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/result-sections",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "ok-light": {
+   "토큰": "color.okLight",
+   "수": 3,
+   "갈래": {
+    "그래픽": 2,
+    "배경": 1
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     2,
+     {
+      "그래픽": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "run": {
+   "토큰": "color.run",
+   "수": 2,
+   "갈래": {
+    "텍스트": 2
+   },
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "run-soft": {
+   "토큰": "color.runSoft",
+   "수": 3,
+   "갈래": {
+    "그래픽": 3
+   },
+   "자리": [
+    [
+     "components/console/automl-type-art",
+     3,
+     {
+      "그래픽": 3
+     }
+    ]
+   ]
+  },
+  "warn": {
+   "토큰": "color.warn",
+   "수": 31,
+   "갈래": {
+    "그래픽": 19,
+    "텍스트": 2,
+    "배경": 10
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     12,
+     {
+      "그래픽": 10,
+      "배경": 2
+     }
+    ],
+    [
+     "components/console/automl-type-art",
+     3,
+     {
+      "그래픽": 3
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "그래픽": 1
+     }
+    ]
+   ]
+  },
+  "warn-text": {
+   "토큰": "color.warnText",
+   "수": 22,
+   "갈래": {
+    "텍스트": 22
+   },
+   "자리": [
+    [
+     "pages/dash-widgets",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/system-log-modal",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/result-sections",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/service-users",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "shell/tutorial",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "warn-light": {
+   "토큰": "color.warnLight",
+   "수": 4,
+   "갈래": {
+    "배경": 3,
+    "그래픽": 1
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     2,
+     {
+      "그래픽": 1,
+      "배경": 1
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "warn-light-hover": {
+   "토큰": "color.warnLightHover",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "tip": {
+   "토큰": "color.tip",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "tip-ink": {
+   "토큰": "color.tipInk",
+   "수": 4,
+   "갈래": {
+    "텍스트": 4
+   },
+   "자리": [
+    [
+     "components/console/chart-kit",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ]
+   ]
+  },
+  "tip-sub": {
+   "토큰": "color.tipSub",
+   "수": 3,
+   "갈래": {
+    "텍스트": 3
+   },
+   "자리": [
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/chart-kit",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "tip-danger": {
+   "토큰": "color.tipDanger",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "danger": {
+   "토큰": "color.danger",
+   "수": 40,
+   "갈래": {
+    "테두리": 9,
+    "배경": 18,
+    "그래픽": 12,
+    "초점 테두리": 1
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     6,
+     {
+      "그래픽": 5,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/dash-editor",
+     5,
+     {
+      "테두리": 3,
+      "배경": 2
+     }
+    ],
+    [
+     "pages/labeling-workspace",
+     4,
+     {
+      "배경": 3,
+      "초점 테두리": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     4,
+     {
+      "배경": 2,
+      "테두리": 2
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/training-charts",
+     3,
+     {
+      "그래픽": 2,
+      "배경": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     2,
+     {
+      "그래픽": 2
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     2,
+     {
+      "테두리": 2
+     }
+    ],
+    [
+     "components/console/number-box",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "테두리": 1
+     }
+    ],
+    [
+     "components/ui/sonner",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/analyzer-charts",
+     1,
+     {
+      "그래픽": 1
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/jobs-page",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/list",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "danger-press": {
+   "토큰": "color.dangerPress",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "danger-strong": {
+   "토큰": "color.dangerStrong",
+   "수": 12,
+   "갈래": {
+    "텍스트": 12
+   },
+   "자리": [
+    [
+     "pages/pipeline-detail",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "shell/top-bar",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/analyzer-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/collector-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/deployment-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/kit",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/module-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/preprocessor-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/training-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "danger-text": {
+   "토큰": "color.dangerText",
+   "수": 49,
+   "갈래": {
+    "텍스트": 49
+   },
+   "자리": [
+    [
+     "pages/labeling-workspace",
+     6,
+     {
+      "텍스트": 6
+     }
+    ],
+    [
+     "pages/dash-editor",
+     4,
+     {
+      "텍스트": 4
+     }
+    ],
+    [
+     "pages/dash-widgets",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/model-monitoring",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/monitoring-detail",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     3,
+     {
+      "텍스트": 3
+     }
+    ],
+    [
+     "pages/dash-parts",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/pipeline-canvas",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/service-users",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/settings-page",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "pages/settings-system",
+     2,
+     {
+      "텍스트": 2
+     }
+    ],
+    [
+     "components/console/schema-check-row",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "components/console/system-log-modal",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/collector-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-page",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/data-upload",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/deployment-playground-tab",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/endpoint-open",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/labeling-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/model-api-settings",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/model-api-test",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/permission-by-api",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/pipeline-preview",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/resource-modals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/result-sections",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/settings-approvals",
+     1,
+     {
+      "텍스트": 1
+     }
+    ],
+    [
+     "pages/training-detail",
+     1,
+     {
+      "텍스트": 1
+     }
+    ]
+   ]
+  },
+  "danger-light": {
+   "토큰": "color.dangerLight",
+   "수": 8,
+   "갈래": {
+    "배경": 4,
+    "그래픽": 4
+   },
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     4,
+     {
+      "그래픽": 4
+     }
+    ],
+    [
+     "pages/preprocess-compare",
+     2,
+     {
+      "배경": 2
+     }
+    ],
+    [
+     "pages/dash-editor",
+     1,
+     {
+      "배경": 1
+     }
+    ],
+    [
+     "pages/pipeline-detail",
+     1,
+     {
+      "배경": 1
+     }
+    ]
+   ]
+  },
+  "danger-light-hover": {
+   "토큰": "color.dangerLightHover",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "muted-chip": {
+   "토큰": "color.mutedChip",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-blue": {
+   "토큰": "chartSeries.blue",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-teal": {
+   "토큰": "chartSeries.teal",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-amber": {
+   "토큰": "chartSeries.amber",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-sky": {
+   "토큰": "chartSeries.sky",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-violet": {
+   "토큰": "chartSeries.violet",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-pink": {
+   "토큰": "chartSeries.pink",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-lime": {
+   "토큰": "chartSeries.lime",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "series-slate": {
+   "토큰": "chartSeries.slate",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-data": {
+   "토큰": "moduleColor.데이터",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-data-manage": {
+   "토큰": "moduleColor.데이터 관리",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-pipeline": {
+   "토큰": "moduleColor.데이터 파이프라인",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-model-train": {
+   "토큰": "moduleColor.모델 등록·학습",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-model-deploy": {
+   "토큰": "moduleColor.모델 배포",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-rag": {
+   "토큰": "moduleColor.RAG",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-agent": {
+   "토큰": "moduleColor.에이전트",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-mcp": {
+   "토큰": "moduleColor.MCP",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "module-service-api": {
+   "토큰": "moduleColor.서비스 API 오픈",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-raw": {
+   "토큰": "storageColor.원본 데이터",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-dataset": {
+   "토큰": "storageColor.데이터셋",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-checkpoint": {
+   "토큰": "storageColor.체크포인트",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-model": {
+   "토큰": "storageColor.모델",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-rag": {
+   "토큰": "storageColor.RAG",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "storage-service": {
+   "토큰": "storageColor.서비스",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-collect": {
+   "토큰": "mbJobTypeColor.수집",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-analyze": {
+   "토큰": "mbJobTypeColor.분석",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-labeling": {
+   "토큰": "mbJobTypeColor.라벨링",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-preprocess": {
+   "토큰": "mbJobTypeColor.전처리",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-data-pipeline": {
+   "토큰": "mbJobTypeColor.데이터 파이프라인",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-model-pipeline": {
+   "토큰": "mbJobTypeColor.모델 파이프라인",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-train": {
+   "토큰": "mbJobTypeColor.모델 학습",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-deploy": {
+   "토큰": "mbJobTypeColor.모델 배포",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  },
+  "job-dev-tool": {
+   "토큰": "mbJobTypeColor.개발 도구",
+   "수": 0,
+   "갈래": {},
+   "자리": []
+  }
+ },
+ "값쓰임": {
+  "color.chartMuted": {
+   "수": 3,
+   "자리": [
+    [
+     "pages/dash-credit",
+     1
+    ],
+    [
+     "pages/dash-editor",
+     1
+    ],
+    [
+     "pages/deployment-playground-tab",
+     1
+    ]
+   ]
+  },
+  "color.inkFaint": {
+   "수": 9,
+   "자리": [
+    [
+     "pages/dash-widgets",
+     4
+    ],
+    [
+     "pages/monitoring-detail",
+     2
+    ],
+    [
+     "pages/dash-credit",
+     1
+    ],
+    [
+     "pages/dash-editor",
+     1
+    ],
+    [
+     "pages/preprocess-compare",
+     1
+    ]
+   ]
+  },
+  "color.chartGrid": {
+   "수": 7,
+   "자리": [
+    [
+     "pages/dash-editor",
+     4
+    ],
+    [
+     "pages/dash-credit",
+     2
+    ],
+    [
+     "pages/dash-widgets",
+     1
+    ]
+   ]
+  },
+  "color.border": {
+   "수": 4,
+   "자리": [
+    [
+     "pages/dash-credit",
+     2
+    ],
+    [
+     "pages/deployment-playground-tab",
+     1
+    ],
+    [
+     "pages/result-sections",
+     1
+    ]
+   ]
+  },
+  "color.surfaceAlt": {
+   "수": 2,
+   "자리": [
+    [
+     "pages/dash-editor",
+     1
+    ],
+    [
+     "pages/deployment-playground-tab",
+     1
+    ]
+   ]
+  },
+  "color.surface": {
+   "수": 6,
+   "자리": [
+    [
+     "pages/dash-editor",
+     3
+    ],
+    [
+     "pages/preprocess-compare",
+     2
+    ],
+    [
+     "shell/top-bar",
+     1
+    ]
+   ]
+  },
+  "color.accent": {
+   "수": 13,
+   "자리": [
+    [
+     "pages/preprocess-compare",
+     4
+    ],
+    [
+     "pages/dash-editor",
+     3
+    ],
+    [
+     "pages/monitoring-detail",
+     3
+    ],
+    [
+     "pages/dash-widgets",
+     1
+    ],
+    [
+     "pages/model-monitoring",
+     1
+    ],
+    [
+     "pages/pipeline-canvas",
+     1
+    ]
+   ]
+  },
+  "color.warn": {
+   "수": 8,
+   "자리": [
+    [
+     "pages/dash-widgets",
+     3
+    ],
+    [
+     "pages/preprocess-compare",
+     2
+    ],
+    [
+     "pages/dash-editor",
+     1
+    ],
+    [
+     "pages/monitoring-detail",
+     1
+    ],
+    [
+     "pages/result-sections",
+     1
+    ]
+   ]
+  },
+  "color.danger": {
+   "수": 6,
+   "자리": [
+    [
+     "pages/dash-widgets",
+     2
+    ],
+    [
+     "pages/result-sections",
+     2
+    ],
+    [
+     "pages/dash-editor",
+     1
+    ],
+    [
+     "pages/monitoring-detail",
+     1
+    ]
+   ]
+  },
+  "color.ok": {
+   "수": 2,
+   "자리": [
+    [
+     "pages/dash-widgets",
+     1
+    ],
+    [
+     "pages/result-sections",
+     1
+    ]
+   ]
+  },
+  "color.ink": {
+   "수": 2,
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     1
+    ],
+    [
+     "pages/preprocess-compare",
+     1
+    ]
+   ]
+  },
+  "color.borderLight": {
+   "수": 2,
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     2
+    ]
+   ]
+  },
+  "color.inkMuted": {
+   "수": 2,
+   "자리": [
+    [
+     "pages/deployment-playground-tab",
+     2
+    ]
+   ]
+  },
+  "color.edge": {
+   "수": 1,
+   "자리": [
+    [
+     "pages/pipeline-canvas",
+     1
+    ]
+   ]
+  },
+  "color.accentLight": {
+   "수": 1,
+   "자리": [
+    [
+     "pages/preprocess-compare",
+     1
+    ]
+   ]
+  },
+  "color.scrimStrong": {
+   "수": 2,
+   "자리": [
+    [
+     "shell/tutorial",
+     2
+    ]
+   ]
+  }
+ },
+ "묶음쓰임": {
+  "chartSeries": {
+   "수": 13,
+   "통째": 10,
+   "키": {
+    "slate": 3
+   },
+   "자리": [
+    [
+     "pages/labeling-modals",
+     6
+    ],
+    [
+     "pages/analyzer-charts",
+     2
+    ],
+    [
+     "pages/dash-credit",
+     2
+    ],
+    [
+     "pages/data-page",
+     2
+    ],
+    [
+     "pages/resource-modals",
+     1
+    ]
+   ]
+  },
+  "mbJobTypeColor": {
+   "수": 3,
+   "통째": 3,
+   "키": {},
+   "자리": [
+    [
+     "pages/resource-modals",
+     2
+    ],
+    [
+     "pages/dash-widgets",
+     1
+    ]
+   ]
+  },
+  "storageColor": {
+   "수": 1,
+   "통째": 1,
+   "키": {},
+   "자리": [
+    [
+     "pages/data-page",
+     1
+    ]
+   ]
+  }
+ },
+ "팔레트직접": {
+  "green.35": {
+   "수": 1,
+   "자리": [
+    [
+     "pages/dash-widgets",
+     1
+    ]
+   ]
+  }
+ },
+ "헥스": {
+  "#438db8": {
+   "수": 1,
+   "자리": [
+    [
+     "data/hf-readme",
+     1
+    ]
+   ]
+  }
+ }
+}
