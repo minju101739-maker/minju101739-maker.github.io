@@ -1,0 +1,670 @@
+{
+ "만든때": "2026-12-07T10:33:05.410Z",
+ "AB": {
+  "수": {
+   "caption": 918,
+   "body": 674,
+   "modal": 13,
+   "tab": 0,
+   "sectionTitle": 62,
+   "metric": 11,
+   "metricLarge": 0,
+   "detailTitle": 3,
+   "pageTitle": 14,
+   "pageCount": 0,
+   "tabActive": 0,
+   "button": 0,
+   "tableHead": 0,
+   "fieldLabel": 0,
+   "headNote": 0,
+   "notice": 0,
+   "chip": 0
+  },
+  "자리": {
+   "caption": [
+    [
+     "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx",
+     52
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx",
+     44
+    ],
+    [
+     "app/(agentbase)/service/components/redteam-tab.tsx",
+     39
+    ],
+    [
+     "app/(agentbase)/workflow/[id]/components/props-panel.tsx",
+     32
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx",
+     26
+    ],
+    [
+     "components/console/trace-pane.tsx",
+     25
+    ]
+   ],
+   "body": [
+    [
+     "app/(agentbase)/service/components/redteam-tab.tsx",
+     28
+    ],
+    [
+     "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx",
+     26
+    ],
+    [
+     "app/(agentbase)/workflow/[id]/components/props-panel.tsx",
+     21
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-editor.tsx",
+     20
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx",
+     19
+    ],
+    [
+     "app/(agentbase)/permission/components/perm-by-job.tsx",
+     18
+    ]
+   ],
+   "modal": [
+    [
+     "app/(agentbase)/dashboard/components/dash-editor.tsx",
+     3
+    ],
+    [
+     "data/plan-changes.ts",
+     2
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-fit.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-judge.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/home/components/home-widgets.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/home/components/orch-widgets.tsx",
+     1
+    ]
+   ],
+   "tab": [],
+   "sectionTitle": [
+    [
+     "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx",
+     9
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-editor.tsx",
+     4
+    ],
+    [
+     "app/(agentbase)/data/drive/components/data-drive-client.tsx",
+     4
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx",
+     4
+    ],
+    [
+     "app/(agentbase)/serving/[id]/components/observe-section.tsx",
+     4
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-fit.tsx",
+     3
+    ]
+   ],
+   "metric": [
+    [
+     "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx",
+     5
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-judge.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/service/components/svc-personal-scale.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/system/components/resource-detail.tsx",
+     1
+    ]
+   ],
+   "metricLarge": [],
+   "detailTitle": [
+    [
+     "app/(agentbase)/dashboard/components/dash-judge.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/dashboard/components/exec-view.tsx",
+     1
+    ],
+    [
+     "app/auth/components/enter-view.tsx",
+     1
+    ]
+   ],
+   "pageTitle": [
+    [
+     "app/(agentbase)/dashboard/components/dash-editor.tsx",
+     3
+    ],
+    [
+     "components/console/metric-tiers.tsx",
+     3
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-fit.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-judge.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/dashboard/components/dash-resource.tsx",
+     1
+    ],
+    [
+     "app/(agentbase)/dashboard/components/exec-view.tsx",
+     1
+    ]
+   ],
+   "pageCount": [],
+   "tabActive": [],
+   "button": [],
+   "tableHead": [],
+   "fieldLabel": [],
+   "headNote": [],
+   "notice": [],
+   "chip": []
+  }
+ },
+ "DS": {
+  "수": {
+   "caption": 163,
+   "body": 190,
+   "modal": 16,
+   "tab": 4,
+   "sectionTitle": 24,
+   "metric": 3,
+   "metricLarge": 2,
+   "detailTitle": 4,
+   "pageTitle": 7,
+   "pageCount": 2,
+   "tabActive": 3,
+   "button": 6,
+   "tableHead": 2,
+   "fieldLabel": 3,
+   "headNote": 2,
+   "notice": 2,
+   "chip": 2
+  },
+  "자리": {
+   "caption": [
+    [
+     "design-system/primitives/setup.tsx",
+     19
+    ],
+    [
+     "design-system/primitives/form.tsx",
+     13
+    ],
+    [
+     "design-system/primitives/options.tsx",
+     9
+    ],
+    [
+     "design-system/primitives/choice-menu.tsx",
+     7
+    ],
+    [
+     "design-system/primitives/pipe-rail.tsx",
+     7
+    ],
+    [
+     "design-system/primitives/surface.tsx",
+     7
+    ]
+   ],
+   "body": [
+    [
+     "design-system/primitives/form.tsx",
+     28
+    ],
+    [
+     "design-system/primitives/surface.tsx",
+     16
+    ],
+    [
+     "design-system/primitives/table.tsx",
+     13
+    ],
+    [
+     "design-system/primitives/options.tsx",
+     12
+    ],
+    [
+     "design-system/primitives/modal.tsx",
+     11
+    ],
+    [
+     "design-system/primitives/date-picker.tsx",
+     9
+    ]
+   ],
+   "modal": [
+    [
+     "design-system/primitives/modal.tsx",
+     6
+    ],
+    [
+     "design-system/primitives/setup.tsx",
+     2
+    ],
+    [
+     "design-system/primitives/status-reason.tsx",
+     2
+    ],
+    [
+     "design-system/cn.ts",
+     1
+    ],
+    [
+     "design-system/primitives/chat-composer.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/list-card.tsx",
+     1
+    ]
+   ],
+   "tab": [
+    [
+     "design-system/primitives/head.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "sectionTitle": [
+    [
+     "design-system/primitives/modal.tsx",
+     6
+    ],
+    [
+     "design-system/cn.ts",
+     3
+    ],
+    [
+     "design-system/primitives/chart-card.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/skeleton.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/surface.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     2
+    ]
+   ],
+   "metric": [
+    [
+     "design-system/primitives/text.tsx",
+     2
+    ],
+    [
+     "design-system/primitives/surface.tsx",
+     1
+    ]
+   ],
+   "metricLarge": [
+    [
+     "design-system/primitives/surface.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "detailTitle": [
+    [
+     "design-system/primitives/run-progress.tsx",
+     2
+    ],
+    [
+     "design-system/primitives/head.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "pageTitle": [
+    [
+     "design-system/primitives/head.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     3
+    ],
+    [
+     "design-system/primitives/chart-card.tsx",
+     1
+    ]
+   ],
+   "pageCount": [
+    [
+     "design-system/primitives/head.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "tabActive": [
+    [
+     "design-system/primitives/head.tsx",
+     2
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "button": [
+    [
+     "design-system/primitives/button.tsx",
+     5
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "tableHead": [
+    [
+     "design-system/primitives/table.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "fieldLabel": [
+    [
+     "design-system/primitives/form.tsx",
+     2
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "headNote": [
+    [
+     "design-system/primitives/head.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ],
+   "notice": [
+    [
+     "design-system/primitives/text.tsx",
+     2
+    ]
+   ],
+   "chip": [
+    [
+     "design-system/primitives/chip.tsx",
+     1
+    ],
+    [
+     "design-system/primitives/text.tsx",
+     1
+    ]
+   ]
+  }
+ },
+ "MB": {
+  "수": {
+   "caption": 458,
+   "body": 266,
+   "modal": 11,
+   "tab": 0,
+   "sectionTitle": 32,
+   "metric": 5,
+   "metricLarge": 0,
+   "detailTitle": 5,
+   "pageTitle": 9,
+   "pageCount": 0,
+   "tabActive": 0,
+   "button": 0,
+   "tableHead": 0,
+   "fieldLabel": 0,
+   "headNote": 0,
+   "notice": 0,
+   "chip": 0
+  },
+  "자리": {
+   "caption": [
+    [
+     "pages/dash-widgets.tsx",
+     48
+    ],
+    [
+     "pages/labeling-workspace.tsx",
+     43
+    ],
+    [
+     "shell/top-bar.tsx",
+     38
+    ],
+    [
+     "pages/data-page.tsx",
+     22
+    ],
+    [
+     "pages/dash-editor.tsx",
+     19
+    ],
+    [
+     "pages/home.tsx",
+     19
+    ]
+   ],
+   "body": [
+    [
+     "pages/dash-editor.tsx",
+     19
+    ],
+    [
+     "pages/labeling-workspace.tsx",
+     19
+    ],
+    [
+     "pages/deployment-playground-tab.tsx",
+     15
+    ],
+    [
+     "pages/pipeline-detail.tsx",
+     15
+    ],
+    [
+     "pages/deployment-detail.tsx",
+     13
+    ],
+    [
+     "pages/data-page.tsx",
+     12
+    ]
+   ],
+   "modal": [
+    [
+     "pages/deployment-playground-tab.tsx",
+     4
+    ],
+    [
+     "pages/dash-editor.tsx",
+     2
+    ],
+    [
+     "pages/home.tsx",
+     2
+    ],
+    [
+     "lib/utils.ts",
+     1
+    ],
+    [
+     "pages/dash-parts.tsx",
+     1
+    ],
+    [
+     "pages/settings-approvals.tsx",
+     1
+    ]
+   ],
+   "tab": [],
+   "sectionTitle": [
+    [
+     "pages/dash-editor.tsx",
+     4
+    ],
+    [
+     "pages/data-page.tsx",
+     3
+    ],
+    [
+     "shell/orch-panel.tsx",
+     3
+    ],
+    [
+     "pages/dash-widgets.tsx",
+     2
+    ],
+    [
+     "pages/pipeline-detail.tsx",
+     2
+    ],
+    [
+     "shell/quick-guide.tsx",
+     2
+    ]
+   ],
+   "metric": [
+    [
+     "pages/analyzer-charts.tsx",
+     1
+    ],
+    [
+     "pages/dash-parts.tsx",
+     1
+    ],
+    [
+     "pages/labeling-detail.tsx",
+     1
+    ],
+    [
+     "pages/labeling-workspace.tsx",
+     1
+    ],
+    [
+     "pages/result-sections.tsx",
+     1
+    ]
+   ],
+   "metricLarge": [],
+   "detailTitle": [
+    [
+     "pages/deployment-playground-tab.tsx",
+     2
+    ],
+    [
+     "pages/analyzer-charts.tsx",
+     1
+    ],
+    [
+     "pages/dash-parts.tsx",
+     1
+    ],
+    [
+     "pages/monitoring-detail.tsx",
+     1
+    ]
+   ],
+   "pageTitle": [
+    [
+     "pages/dash-editor.tsx",
+     3
+    ],
+    [
+     "pages/dash-parts.tsx",
+     2
+    ],
+    [
+     "pages/analyzer-charts.tsx",
+     1
+    ],
+    [
+     "pages/dash-widgets.tsx",
+     1
+    ],
+    [
+     "pages/home.tsx",
+     1
+    ],
+    [
+     "shell/welcome.tsx",
+     1
+    ]
+   ],
+   "pageCount": [],
+   "tabActive": [],
+   "button": [],
+   "tableHead": [],
+   "fieldLabel": [],
+   "headNote": [],
+   "notice": [],
+   "chip": []
+  }
+ }
+}
