@@ -1,337 +1,447 @@
 {
  "화면": {
-  "mb-dpl-002": {
+  "mb-das-001": {
    "유형": "pane",
    "문구": [
-    "표본 실행 결과가 없습니다. 이 단계까지 표본 실행"
+    "실행 및 배포 중인 작업이 없습니다.",
+    "학습 실행이 없습니다.",
+    "진행 중인 라벨링 작업이 없습니다.",
+    "조치 대상 작업이 없습니다."
    ],
-   "img": "/ds/mb/screens/mb-dpl-002__편집.png",
-   "상태": "편집"
+   "img": "/ds/mb/screens/mb-das-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-das-002": {
+   "유형": "pane",
+   "문구": [
+    "실행 및 배포 중인 작업이 없습니다.",
+    "학습 실행이 없습니다.",
+    "진행 중인 라벨링 작업이 없습니다.",
+    "조치 대상 작업이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-das-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-dat-001": {
+   "유형": "screen",
+   "문구": [
+    "원본 데이터가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dat-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-001": {
+   "유형": "screen",
+   "문구": [
+    "생성된 데이터 파이프라인이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-002": {
+   "유형": "screen",
+   "문구": [
+    "데이터 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-003": {
+   "유형": "screen",
+   "문구": [
+    "데이터 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-004": {
+   "유형": "screen",
+   "문구": [
+    "데이터 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-004__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-005": {
+   "유형": "screen",
+   "문구": [
+    "데이터 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-005__빈.png",
+   "상태": "빈"
+  },
+  "mb-dpl-006": {
+   "유형": "screen",
+   "문구": [
+    "데이터 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dpl-006__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-001": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-002": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-003": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-004": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-004__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-005": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-005__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-006": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-006__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-007": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-007__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-010": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-010__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-016": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-016__빈.png",
+   "상태": "빈"
+  },
+  "mb-lab-017": {
+   "유형": "screen",
+   "문구": [
+    "라벨링을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-lab-017__빈.png",
+   "상태": "빈"
+  },
+  "mb-dep-001": {
+   "유형": "screen",
+   "문구": [
+    "생성된 모델 배포가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dep-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-dep-002": {
+   "유형": "screen",
+   "문구": [
+    "모델 배포를 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dep-002__빈.png",
+   "상태": "빈"
   },
   "mb-dep-003": {
    "유형": "screen",
    "문구": [
-    "실행 결과가 없습니다."
+    "모델 배포를 찾을 수 없습니다."
    ],
-   "img": "/ds/mb/screens/mb-dep-003.png"
-  },
-  "mb-das-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-das-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dat-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dpl-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dpl-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dpl-004": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dpl-005": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dpl-006": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-004": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-005": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-006": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-007": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-010": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-016": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-lab-017": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dep-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-dep-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "img": "/ds/mb/screens/mb-dep-003__빈.png",
+   "상태": "빈"
   },
   "mb-dep-004": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "모델 배포를 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dep-004__빈.png",
+   "상태": "빈"
   },
   "mb-dep-005": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "모델 배포를 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dep-005__빈.png",
+   "상태": "빈"
   },
   "mb-tra-001": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "생성된 모델 학습이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-tra-001__빈.png",
+   "상태": "빈"
   },
   "mb-tra-002": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "모델 학습을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-tra-002__빈.png",
+   "상태": "빈"
   },
   "mb-tra-003": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "모델 학습을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-tra-003__빈.png",
+   "상태": "빈"
   },
   "mb-tra-004": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "모델 학습을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-tra-004__빈.png",
+   "상태": "빈"
   },
   "mb-dev-001": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "생성된 개발 도구가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dev-001__빈.png",
+   "상태": "빈"
   },
   "mb-dev-002": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "생성된 도커 이미지가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dev-002__빈.png",
+   "상태": "빈"
   },
   "mb-dev-003": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "커밋한 이미지에 담긴 실행 코드가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dev-003__빈.png",
+   "상태": "빈"
   },
   "mb-dev-004": {
    "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "문구": [
+    "기록된 작업이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-dev-004__빈.png",
+   "상태": "빈"
+  },
+  "mb-api-001": {
+   "유형": "screen",
+   "문구": [
+    "오픈할 모델 배포가 없습니다. 모델 배포는 모델 메뉴에서 생성합니다."
+   ],
+   "img": "/ds/mb/screens/mb-api-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-api-002": {
+   "유형": "pane",
+   "문구": [
+    "오픈한 API가 없습니다. 오픈 설정 탭에서 모델 배포를 오픈합니다."
+   ],
+   "img": "/ds/mb/screens/mb-api-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-api-003": {
+   "유형": "screen",
+   "문구": [
+    "기록된 작업이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-api-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-mon-001": {
+   "유형": "screen",
+   "문구": [
+    "이 기간에 받은 호출이 없습니다.",
+    "비정상 처리율 기록이 없습니다.",
+    "평균 응답 시간 기록이 없습니다.",
+    "운영 중인 모델 배포가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mon-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-mon-002": {
+   "유형": "screen",
+   "문구": [
+    "실행 중인 레플리카가 있는 모델 배포가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mon-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-mon-003": {
+   "유형": "screen",
+   "문구": [
+    "전달받은 서비스 사용자가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mon-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-mpl-001": {
+   "유형": "screen",
+   "문구": [
+    "생성된 모델 파이프라인이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mpl-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-mpl-002": {
+   "유형": "screen",
+   "문구": [
+    "모델 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mpl-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-mpl-003": {
+   "유형": "screen",
+   "문구": [
+    "모델 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mpl-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-mpl-004": {
+   "유형": "screen",
+   "문구": [
+    "모델 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mpl-004__빈.png",
+   "상태": "빈"
+  },
+  "mb-mpl-005": {
+   "유형": "screen",
+   "문구": [
+    "모델 파이프라인을 찾을 수 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mpl-005__빈.png",
+   "상태": "빈"
+  },
+  "mb-prm-001": {
+   "유형": "screen",
+   "문구": [
+    "연결된 서비스가 없습니다. API 연결"
+   ],
+   "img": "/ds/mb/screens/mb-prm-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-prm-002": {
+   "유형": "screen",
+   "문구": [
+    "연결된 서비스가 없습니다. API 연결"
+   ],
+   "img": "/ds/mb/screens/mb-prm-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-prm-003": {
+   "유형": "screen",
+   "문구": [
+    "연결된 서비스가 없습니다. API 연결"
+   ],
+   "img": "/ds/mb/screens/mb-prm-003__빈.png",
+   "상태": "빈"
+  },
+  "mb-crd-001": {
+   "유형": "screen",
+   "문구": [
+    "모델 API를 오픈한 모델 배포가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-crd-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-crd-002": {
+   "유형": "screen",
+   "문구": [
+    "기록된 작업이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-crd-002__빈.png",
+   "상태": "빈"
+  },
+  "mb-mai-001": {
+   "유형": "screen",
+   "문구": [
+    "자원을 사용하는 작업이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-mai-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-rpt-001": {
+   "유형": "screen",
+   "문구": [
+    "생성된 리포트가 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-rpt-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-adm-001": {
+   "유형": "screen",
+   "문구": [
+    "변경 이력이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-adm-001__빈.png",
+   "상태": "빈"
+  },
+  "mb-adm-003": {
+   "유형": "screen",
+   "문구": [
+    "감사 기록이 없습니다."
+   ],
+   "img": "/ds/mb/screens/mb-adm-003__빈.png",
+   "상태": "빈"
   },
   "mb-dev-005": {
    "유형": "screen",
    "문구": [],
    "img": null,
-   "촬영전": true
-  },
-  "mb-api-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-api-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-api-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mon-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mon-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mon-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mpl-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mpl-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mpl-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mpl-004": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mpl-005": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-prm-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-prm-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-prm-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-crd-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-crd-002": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-mai-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-rpt-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
-  },
-  "mb-adm-001": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "없음": "개발 도구(VSCode, Jupyter Notebook, Shell)를 여는 화면"
   },
   "mb-adm-002": {
    "유형": "screen",
    "문구": [],
    "img": null,
-   "촬영전": true
-  },
-  "mb-adm-003": {
-   "유형": "screen",
-   "문구": [],
-   "img": null,
-   "촬영전": true
+   "없음": "관리자 계정이 늘 있어 구성원 목록이 비지 않음"
   },
   "mb-adm-004": {
    "유형": "screen",
    "문구": [],
    "img": null,
-   "촬영전": true
+   "없음": "시스템 정보가 늘 있음"
   }
  }
 }

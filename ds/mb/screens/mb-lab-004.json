@@ -210,7 +210,7 @@
     "h": 48
    },
    "부모": null,
-   "글자": "mb-prod-01 라벨링 road-pedestrian-pose 라벨 최 한 박 +3 7명 접속 마지막 수집 2026-12-02 03:07:11 15초 튜토리얼 38 김 김하늘슈퍼 계정",
+   "글자": "mb-prod-01 라벨링 road-pedestrian-pose 라벨 최 한 박 +3 7명 접속 마지막 수집 2026-12-05 08:03:42 15초 튜토리얼 38 김 김하늘슈퍼 계정",
    "덧": null,
    "부분": [
     {
@@ -228,7 +228,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -280,7 +280,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -347,7 +347,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -403,7 +403,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -424,7 +424,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -445,7 +445,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -466,7 +466,7 @@
       400,
       6,
       "transparent",
-      "#e6e8ee",
+      "#e2e8f0",
       "transparent"
      ],
      "ds": true,
@@ -483,7 +483,7 @@
     "h": 1032
    },
    "부모": null,
-   "글자": "대시보드 개발 데이터 모델 커스텀 운영 모델 API 오픈 모델 모니터링 자동화 파이프라인 거버넌스 권한 관리 크레딧 관리 시스템 자원 관리 리포트 설정 메뉴 편집 MODELBASE v1.205 Service Manu",
+   "글자": "대시보드 개발 데이터 모델 커스텀 운영 모델 API 오픈 모델 모니터링 자동화 파이프라인 거버넌스 권한 관리 크레딧 관리 시스템 자원 관리 리포트 설정 메뉴 편집 MODELBASE v1.206 Service Manu",
    "덧": null,
    "부분": [
     {
@@ -576,7 +576,7 @@
       500,
       0,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "#e2e8f0"
      ],
      "ds": false
@@ -1032,7 +1032,7 @@
       6,
       "#ffffff",
       "#9aa3ae",
-      "#f1f5f9"
+      "#f4f6fb"
      ],
      "ds": true,
      "변형": "secondary"
@@ -1090,7 +1090,7 @@
       400,
       10,
       "#ffffff",
-      "#3e3e3e",
+      "#2a2d3e",
       "#e2e8f0"
      ],
      "ds": true,
@@ -1632,7 +1632,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1683,9 +1683,31 @@
     },
     {
      "종류": "Icon Button",
+     "글자": "관계",
+     "상자": {
+      "x": 597,
+      "y": 127,
+      "w": 36,
+      "h": 36
+     },
+     "비활성": true,
+     "꼴": [
+      36,
+      12,
+      500,
+      6,
+      "transparent",
+      "#9aa3ae",
+      "transparent"
+     ],
+     "ds": true,
+     "변형": "ghost"
+    },
+    {
+     "종류": "Icon Button",
      "글자": "축소",
      "상자": {
-      "x": 610,
+      "x": 650,
       "y": 130,
       "w": 30,
       "h": 30
@@ -1696,7 +1718,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1706,7 +1728,7 @@
      "종류": "Text Button",
      "글자": "160%",
      "상자": {
-      "x": 644,
+      "x": 684,
       "y": 129,
       "w": 56,
       "h": 32
@@ -1717,7 +1739,7 @@
       400,
       4,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       ""
      ],
      "ds": false
@@ -1726,7 +1748,7 @@
      "종류": "Icon Button",
      "글자": "확대",
      "상자": {
-      "x": 704,
+      "x": 744,
       "y": 130,
       "w": 30,
       "h": 30
@@ -1737,7 +1759,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1747,7 +1769,7 @@
      "종류": "Icon Button",
      "글자": "화면에 맞춤",
      "상자": {
-      "x": 738,
+      "x": 778,
       "y": 130,
       "w": 30,
       "h": 30
@@ -1758,7 +1780,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1768,7 +1790,7 @@
      "종류": "Icon Button",
      "글자": "실행 취소",
      "상자": {
-      "x": 785,
+      "x": 825,
       "y": 130,
       "w": 30,
       "h": 30
@@ -1790,7 +1812,7 @@
      "종류": "Icon Button",
      "글자": "다시 실행",
      "상자": {
-      "x": 819,
+      "x": 859,
       "y": 130,
       "w": 30,
       "h": 30
@@ -1863,7 +1885,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1884,7 +1906,7 @@
       500,
       6,
       "transparent",
-      "#3e3e3e",
+      "#2a2d3e",
       "transparent"
      ],
      "ds": true,
@@ -1941,7 +1963,7 @@
       500,
       0,
       "transparent",
-      "#1b4bb8",
+      "#164abe",
       ""
      ],
      "ds": false
@@ -2249,6 +2271,12 @@
    },
    {
     "글자": "박스",
+    "종류": "button",
+    "비활성": true,
+    "까닭": ""
+   },
+   {
+    "글자": "관계",
     "종류": "button",
     "비활성": true,
     "까닭": ""
