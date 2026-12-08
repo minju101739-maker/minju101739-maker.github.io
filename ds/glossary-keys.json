@@ -1,6 +1,6 @@
 {
- "만든때": "2026-12-07T14:00:07.434Z",
- "용어수": 229,
+ "만든때": "2026-11-28T13:14:25.313Z",
+ "용어수": 228,
  "찾음": 197,
  "못찾음": [
   "상단바",
@@ -14,20 +14,19 @@
   "편집 중",
   "편집자",
   "설계 확인",
-  "추천 아이디어",
-  "자원 점유율",
+  "상용 API 비용",
   "쿼터",
   "오버쿼터",
   "데이터 편집",
   "데이터 유형",
   "소스 노드",
   "설계 롤백",
-  "추론 엔진",
   "평가 회차",
   "만료 기한",
-  "커스텀 MCP·도구",
+  "Custom 도구·MCP",
   "입출력 변수",
   "배포 전 검증",
+  "도구 연동",
   "외부 서비스",
   "권한 유형",
   "권한 항목",
@@ -47,6 +46,7 @@
     "ab-ftm-003",
     "ab-ftm-005",
     "ab-rag-012",
+    "ab-rag-014",
     "ab-set-006",
     "ab-srv-001",
     "ab-srv-002",
@@ -63,18 +63,13 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-svc-002",
-    "ab-svc-005",
-    "ab-svc-018",
-    "ab-svc-025",
-    "ab-svc-036",
     "ab-wfl-004-06",
     "ab-wfl-022"
    ],
    "부품": [
     {
      "종류": "Meta Text",
-     "수": 31
+     "수": 45
     },
     {
      "종류": "comp.form.field",
@@ -89,28 +84,12 @@
      "수": 17
     },
     {
-     "종류": "comp.modal.tabs",
-     "수": 9
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 9
-    },
-    {
-     "종류": "Tab",
-     "수": 9
-    },
-    {
      "종류": "comp.entry.start",
      "수": 4
     },
     {
      "종류": "Helper Text",
      "수": 4
-    },
-    {
-     "종류": "Label",
-     "수": 3
     },
     {
      "종류": "Value",
@@ -121,36 +100,28 @@
      "수": 2
     },
     {
-     "종류": "Select",
-     "수": 2
-    },
-    {
      "종류": "지표 값",
      "수": 1
     },
     {
-     "종류": "Tag",
-     "수": 1
-    },
-    {
-     "종류": "Heading",
+     "종류": "Select",
      "수": 1
     }
-   ],
-   "좌측메뉴": true
+   ]
   },
   "GPUBASE": {
    "화면": [
+    "ab-dpl-004-03-09",
     "ab-dpl-013"
    ],
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 2
+     "수": 9
     },
     {
      "종류": "Select",
-     "수": 2
+     "수": 9
     },
     {
      "종류": "Text Field",
@@ -178,9 +149,7 @@
     "ab-set-004",
     "ab-set-005",
     "ab-set-006",
-    "ab-set-007",
-    "ab-wfl-013",
-    "ab-wfl-014"
+    "ab-set-007"
    ],
    "부품": [
     {
@@ -190,10 +159,6 @@
     {
      "종류": "Tab",
      "수": 15
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 7
     },
     {
      "종류": "Checklist Item",
@@ -261,7 +226,6 @@
     "ab-com-027",
     "ab-com-028",
     "ab-com-029",
-    "ab-com-030",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-003",
@@ -351,6 +315,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -376,6 +341,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -414,20 +380,7 @@
     "ab-dpl-030",
     "ab-dpl-031",
     "ab-dpl-032",
-    "ab-dpl-033",
-    "ab-dpl-034",
-    "ab-dpl-035",
-    "ab-dpl-036",
-    "ab-dpl-037",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -450,6 +403,7 @@
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -587,8 +541,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -624,7 +576,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -660,11 +611,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -697,12 +650,13 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 1447
+     "수": 1419
     }
    ]
   },
   "기간": {
    "화면": [
+    "ab-dpl-030",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -732,11 +686,11 @@
    "부품": [
     {
      "종류": "comp.pane.stat",
-     "수": 22
+     "수": 32
     },
     {
      "종류": "comp.list.table",
-     "수": 18
+     "수": 19
     },
     {
      "종류": "Label",
@@ -752,7 +706,7 @@
     },
     {
      "종류": "comp.state.empty",
-     "수": 10
+     "수": 11
     },
     {
      "종류": "Table Header",
@@ -769,6 +723,14 @@
     {
      "종류": "Value",
      "수": 2
+    },
+    {
+     "종류": "comp.labeling-source-text",
+     "수": 1
+    },
+    {
+     "종류": "comp.pane",
+     "수": 1
     }
    ]
   },
@@ -781,6 +743,7 @@
     "ab-com-010",
     "ab-com-011",
     "ab-com-012",
+    "ab-com-015",
     "ab-com-017",
     "ab-com-018",
     "ab-com-019",
@@ -858,6 +821,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -968,8 +932,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -1005,7 +967,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-004",
     "ab-tol-005",
@@ -1022,11 +983,13 @@
     "ab-wfl-009",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -1052,16 +1015,17 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "Button",
-     "수": 531
+     "수": 532
     },
     {
      "종류": "Helper Text",
-     "수": 86
+     "수": 89
     },
     {
      "종류": "Heading",
@@ -1074,7 +1038,6 @@
     "ab-com-011",
     "ab-com-012",
     "ab-com-027",
-    "ab-dsh-003",
     "ab-rag-031",
     "ab-svc-018",
     "ab-svc-020",
@@ -1091,35 +1054,40 @@
    "부품": [
     {
      "종류": "comp.pane.stat",
-     "수": 55
+     "수": 59
     },
     {
      "종류": "Label",
-     "수": 17
+     "수": 19
+    },
+    {
+     "종류": "Link",
+     "수": 10
     },
     {
      "종류": "Heading",
-     "수": 2
+     "수": 3
     },
     {
      "종류": "comp.list.table",
-     "수": 1
+     "수": 2
     },
     {
      "종류": "Table Header",
-     "수": 1
+     "수": 2
     }
    ]
   },
   "작업": {
    "화면": [
-    "ab-com-001",
     "ab-com-004",
     "ab-com-005",
     "ab-com-006",
     "ab-com-008",
     "ab-com-009",
     "ab-com-010",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-013",
     "ab-com-015",
     "ab-com-017",
@@ -1127,12 +1095,10 @@
     "ab-com-019",
     "ab-com-020",
     "ab-com-022",
-    "ab-com-023",
     "ab-com-024",
     "ab-com-025",
     "ab-com-028",
     "ab-com-029",
-    "ab-com-030",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-003",
@@ -1211,6 +1177,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -1236,6 +1203,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -1267,15 +1235,11 @@
     "ab-dpl-023",
     "ab-dpl-024",
     "ab-dpl-025",
+    "ab-dpl-026",
+    "ab-dpl-029",
+    "ab-dpl-030",
+    "ab-dpl-032",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -1297,6 +1261,7 @@
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -1411,8 +1376,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -1441,7 +1404,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-004",
     "ab-tol-005",
@@ -1473,11 +1435,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -1503,60 +1467,53 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "Tab",
-     "수": 1177
+     "수": 1191
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 1164
-    },
-    {
-     "종류": "Text Button",
-     "수": 159
+     "수": 1177
     },
     {
      "종류": "Table Header",
-     "수": 138
+     "수": 137
     },
     {
      "종류": "Select",
-     "수": 76
+     "수": 93
     },
     {
      "종류": "Helper Text",
-     "수": 56
+     "수": 57
     },
     {
      "종류": "Heading",
-     "수": 33
+     "수": 47
     },
     {
      "종류": "Search Field",
-     "수": 24
+     "수": 33
     },
     {
      "종류": "comp.list.table",
-     "수": 23
+     "수": 25
     },
     {
-     "종류": "comp.state.empty",
-     "수": 19
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 19
-    },
-    {
-     "종류": "Radio Group",
-     "수": 18
+     "종류": "Text Button",
+     "수": 22
     },
     {
      "종류": "Button",
      "수": 13
+    },
+    {
+     "종류": "Link",
+     "수": 12
     },
     {
      "종류": "Card Body",
@@ -1575,7 +1532,11 @@
      "수": 8
     },
     {
-     "종류": "Icon Button",
+     "종류": "comp.form.field",
+     "수": 8
+    },
+    {
+     "종류": "Label",
      "수": 7
     },
     {
@@ -1583,39 +1544,15 @@
      "수": 6
     },
     {
-     "종류": "comp.modal.tabs",
-     "수": 5
-    },
-    {
-     "종류": "Label",
-     "수": 2
-    },
-    {
-     "종류": "Checklist Item",
-     "수": 1
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 1
-    },
-    {
-     "종류": "comp.labeling-toolbar",
-     "수": 1
-    },
-    {
-     "종류": "comp.list.toolbar",
-     "수": 1
-    },
-    {
-     "종류": "펼친 필터",
-     "수": 1
+     "종류": "Value",
+     "수": 3
     },
     {
      "종류": "comp.pane.meta",
-     "수": 1
+     "수": 2
     },
     {
-     "종류": "Value",
+     "종류": "comp.state.empty",
      "수": 1
     }
    ]
@@ -1623,6 +1560,7 @@
   "작업 유형": {
    "화면": [
     "ab-dat-008",
+    "ab-dpl-004-03-07",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -1655,7 +1593,7 @@
    "부품": [
     {
      "종류": "Select",
-     "수": 52
+     "수": 60
     },
     {
      "종류": "Table Header",
@@ -1666,16 +1604,12 @@
      "수": 11
     },
     {
-     "종류": "comp.list.toolbar",
-     "수": 1
+     "종류": "comp.form.field",
+     "수": 7
     },
     {
-     "종류": "comp.detail.tabs",
-     "수": 1
-    },
-    {
-     "종류": "펼친 필터",
-     "수": 1
+     "종류": "Label",
+     "수": 7
     }
    ]
   },
@@ -1686,30 +1620,14 @@
   },
   "생성자": {
    "화면": [
-    "ab-com-001",
-    "ab-com-005",
-    "ab-com-006",
     "ab-com-008",
     "ab-com-010",
     "ab-com-015",
-    "ab-com-023",
-    "ab-com-024",
-    "ab-com-030",
     "ab-dat-008",
     "ab-dpl-001",
     "ab-dpl-019",
     "ab-dpl-020",
     "ab-dpl-021",
-    "ab-dpl-034",
-    "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
     "ab-ftm-004",
     "ab-ftm-005",
@@ -1723,25 +1641,6 @@
     "ab-job-007",
     "ab-job-008",
     "ab-job-009",
-    "ab-ntf-001",
-    "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-013",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
     "ab-rag-001",
     "ab-rag-022",
     "ab-rag-024",
@@ -1778,24 +1677,20 @@
    ],
    "부품": [
     {
-     "종류": "Text Button",
-     "수": 173
-    },
-    {
      "종류": "Table Header",
-     "수": 79
+     "수": 80
     },
     {
      "종류": "Label",
-     "수": 65
+     "수": 64
     },
     {
      "종류": "comp.list.table",
-     "수": 25
+     "수": 23
     },
     {
      "종류": "comp.pane.meta",
-     "수": 10
+     "수": 11
     },
     {
      "종류": "comp.detail.section",
@@ -1804,29 +1699,16 @@
     {
      "종류": "comp.detail.table",
      "수": 2
-    },
-    {
-     "종류": "comp.info.table",
-     "수": 1
-    },
-    {
-     "종류": "comp.info.section",
-     "수": 1
     }
    ]
   },
   "최근 업데이트 일시": {
    "화면": [
-    "ab-com-001",
-    "ab-com-005",
-    "ab-com-006",
     "ab-com-008",
     "ab-com-010",
     "ab-com-015",
     "ab-com-020",
-    "ab-com-023",
     "ab-com-024",
-    "ab-com-030",
     "ab-dat-008",
     "ab-dpl-001",
     "ab-dpl-002",
@@ -1834,15 +1716,6 @@
     "ab-dpl-019",
     "ab-dpl-020",
     "ab-dpl-021",
-    "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -1858,25 +1731,6 @@
     "ab-job-007",
     "ab-job-008",
     "ab-job-009",
-    "ab-ntf-001",
-    "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-013",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -1901,21 +1755,16 @@
     "ab-wfl-025",
     "ab-wfl-026",
     "ab-wfl-027",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
      "종류": "Label",
-     "수": 791
+     "수": 671
     },
     {
      "종류": "Card Body",
-     "수": 55
-    },
-    {
-     "종류": "Text Button",
-     "수": 44
+     "수": 47
     },
     {
      "종류": "Table Header",
@@ -1923,11 +1772,7 @@
     },
     {
      "종류": "comp.pane.meta",
-     "수": 2
-    },
-    {
-     "종류": "comp.info.section",
-     "수": 1
+     "수": 3
     }
    ]
   },
@@ -1953,12 +1798,7 @@
     "ab-ftm-019",
     "ab-ntf-011",
     "ab-ntf-012",
-    "ab-rag-023",
-    "ab-rag-025",
     "ab-rag-032",
-    "ab-rag-042",
-    "ab-rag-043",
-    "ab-rag-044",
     "ab-set-001",
     "ab-set-007",
     "ab-srv-017",
@@ -1991,10 +1831,12 @@
     "ab-wfl-002",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-023",
     "ab-wfl-024",
     "ab-wfl-025",
@@ -2020,31 +1862,31 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 230
-    },
-    {
-     "종류": "Card Body",
-     "수": 178
+     "수": 110
     },
     {
      "종류": "Table Header",
-     "수": 99
+     "수": 101
+    },
+    {
+     "종류": "Card Body",
+     "수": 70
     },
     {
      "종류": "comp.list.table",
-     "수": 61
+     "수": 63
     },
     {
      "종류": "comp.result.card",
      "수": 24
     },
     {
-     "종류": "comp.notice.line",
-     "수": 15
+     "종류": "comp.pane.meta",
+     "수": 19
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 14
+     "종류": "comp.notice.line",
+     "수": 15
     },
     {
      "종류": "Value",
@@ -2060,31 +1902,11 @@
     },
     {
      "종류": "comp.state.empty",
-     "수": 5
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 4
-    },
-    {
-     "종류": "부가 정보",
-     "수": 3
+     "수": 6
     },
     {
      "종류": "Text Area",
      "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "comp.info.table",
-     "수": 1
-    },
-    {
-     "종류": "comp.info.section",
-     "수": 1
     },
     {
      "종류": "comp.form.footer",
@@ -2099,6 +1921,8 @@
     "ab-com-008",
     "ab-com-009",
     "ab-com-010",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-013",
     "ab-com-015",
     "ab-com-017",
@@ -2185,6 +2009,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -2210,6 +2035,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -2342,8 +2168,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -2372,7 +2196,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-004",
     "ab-tol-005",
@@ -2404,11 +2227,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -2434,31 +2259,28 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 1142
+     "수": 1150
     },
     {
      "종류": "Tab",
-     "수": 1142
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 5
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 4
-    },
-    {
-     "종류": "Table Header",
-     "수": 4
+     "수": 1150
     },
     {
      "종류": "Helper Text",
+     "수": 3
+    },
+    {
+     "종류": "Value",
+     "수": 2
+    },
+    {
+     "종류": "comp.pane.meta",
      "수": 1
     }
    ]
@@ -2468,9 +2290,6 @@
     "ab-com-001",
     "ab-com-002",
     "ab-com-021",
-    "ab-com-023",
-    "ab-com-024",
-    "ab-com-026",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-004",
@@ -2481,15 +2300,9 @@
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
     "ab-ftm-001",
     "ab-ftm-002",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -2519,7 +2332,6 @@
     "ab-ntf-019",
     "ab-prm-001",
     "ab-prm-003",
-    "ab-prm-013",
     "ab-prm-016",
     "ab-rag-001",
     "ab-rag-002",
@@ -2555,7 +2367,7 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 71
+     "수": 57
     },
     {
      "종류": "Heading",
@@ -2592,10 +2404,6 @@
     {
      "종류": "Value",
      "수": 1
-    },
-    {
-     "종류": "토글 설명",
-     "수": 1
     }
    ]
   },
@@ -2629,7 +2437,7 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 92
+     "수": 109
     },
     {
      "종류": "Heading",
@@ -2664,78 +2472,20 @@
   },
   "승인 대기": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-015",
-    "ab-com-016",
-    "ab-com-019",
-    "ab-com-027",
-    "ab-com-029",
-    "ab-crd-005",
-    "ab-dpl-024",
     "ab-dsh-001",
-    "ab-dsh-003",
-    "ab-ftm-012",
-    "ab-ftm-015",
-    "ab-job-009",
+    "ab-hom-001",
     "ab-ntf-001",
     "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
-    "ab-prm-010",
-    "ab-prm-014",
-    "ab-prm-015",
-    "ab-rag-038",
     "ab-set-002",
     "ab-set-003",
-    "ab-srv-007",
-    "ab-srv-013",
-    "ab-srv-016",
-    "ab-svc-001",
-    "ab-svc-004",
-    "ab-svc-007",
-    "ab-svc-009",
-    "ab-svc-010",
-    "ab-svc-012",
-    "ab-svc-013",
-    "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-016",
-    "ab-svc-017",
-    "ab-svc-018",
-    "ab-svc-019",
-    "ab-svc-020",
-    "ab-svc-021",
-    "ab-svc-022",
-    "ab-svc-023",
-    "ab-svc-024",
-    "ab-svc-025",
-    "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
-    "ab-svc-035",
-    "ab-svc-036",
-    "ab-tol-011",
     "ab-wfl-001",
     "ab-wfl-002",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -2770,36 +2520,28 @@
    ],
    "부품": [
     {
-     "종류": "Helper Text",
-     "수": 73
-    },
-    {
      "종류": "Subtitle",
-     "수": 45
+     "수": 52
     },
     {
-     "종류": "Heading",
-     "수": 22
+     "종류": "Link",
+     "수": 24
     },
     {
      "종류": "Value",
-     "수": 17
+     "수": 9
+    },
+    {
+     "종류": "Button",
+     "수": 6
     },
     {
      "종류": "Table Header",
      "수": 5
     },
     {
-     "종류": "Label",
+     "종류": "Heading",
      "수": 3
-    },
-    {
-     "종류": "Button",
-     "수": 3
-    },
-    {
-     "종류": "comp.form.footer",
-     "수": 1
     }
    ]
   },
@@ -2816,14 +2558,16 @@
   "뷰어": {
    "화면": [
     "ab-com-005",
+    "ab-com-015",
     "ab-wfl-003",
     "ab-wfl-004",
-    "ab-wfl-009"
+    "ab-wfl-009",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "Tag",
-     "수": 19
+     "수": 27
     }
    ]
   },
@@ -2899,6 +2643,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -2922,6 +2667,7 @@
     "ab-dpl-004-06",
     "ab-dpl-004-06-01",
     "ab-dpl-004-06-03",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -2955,19 +2701,15 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 580
+     "수": 587
     },
     {
-     "종류": "주요 메시지",
+     "종류": "Heading",
      "수": 2
     },
     {
      "종류": "comp.confirm.footer",
      "수": 2
-    },
-    {
-     "종류": "Heading",
-     "수": 1
     }
    ]
   },
@@ -2979,678 +2721,11 @@
     "ab-com-006",
     "ab-com-020",
     "ab-com-024",
-    "ab-com-030",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-004",
     "ab-dat-001",
     "ab-dpl-001",
-    "ab-dpl-004",
-    "ab-dpl-004-01",
-    "ab-dpl-004-01-01",
-    "ab-dpl-004-01-02",
-    "ab-dpl-004-01-03",
-    "ab-dpl-004-01-04",
-    "ab-dpl-004-01-05",
-    "ab-dpl-004-01-06",
-    "ab-dpl-004-01-07",
-    "ab-dpl-004-02",
-    "ab-dpl-004-02-01",
-    "ab-dpl-004-02-02",
-    "ab-dpl-004-02-03",
-    "ab-dpl-004-02-04",
-    "ab-dpl-004-02-05",
-    "ab-dpl-004-02-06",
-    "ab-dpl-004-02-07",
-    "ab-dpl-004-02-08",
-    "ab-dpl-004-02-09",
-    "ab-dpl-004-02-10",
-    "ab-dpl-004-02-11",
-    "ab-dpl-004-02-12",
-    "ab-dpl-004-02-13",
-    "ab-dpl-004-02-14",
-    "ab-dpl-004-02-15",
-    "ab-dpl-004-02-16",
-    "ab-dpl-004-02-17",
-    "ab-dpl-004-02-18",
-    "ab-dpl-004-02-19",
-    "ab-dpl-004-02-20",
-    "ab-dpl-004-02-21",
-    "ab-dpl-004-02-22",
-    "ab-dpl-004-02-23",
-    "ab-dpl-004-02-24",
-    "ab-dpl-004-02-25",
-    "ab-dpl-004-02-26",
-    "ab-dpl-004-02-27",
-    "ab-dpl-004-02-28",
-    "ab-dpl-004-02-29",
-    "ab-dpl-004-02-30",
-    "ab-dpl-004-02-31",
-    "ab-dpl-004-02-32",
-    "ab-dpl-004-02-33",
-    "ab-dpl-004-02-34",
-    "ab-dpl-004-02-35",
-    "ab-dpl-004-02-36",
-    "ab-dpl-004-02-37",
-    "ab-dpl-004-03",
-    "ab-dpl-004-03-01",
-    "ab-dpl-004-03-02",
-    "ab-dpl-004-03-03",
-    "ab-dpl-004-03-04",
-    "ab-dpl-004-03-05",
-    "ab-dpl-004-03-06",
-    "ab-dpl-004-03-07",
-    "ab-dpl-004-03-08",
-    "ab-dpl-004-03-09",
-    "ab-dpl-004-04",
-    "ab-dpl-004-04-01",
-    "ab-dpl-004-04-02",
-    "ab-dpl-004-04-03",
-    "ab-dpl-004-05",
-    "ab-dpl-004-05-01",
-    "ab-dpl-004-05-02",
-    "ab-dpl-004-06",
-    "ab-dpl-004-06-01",
-    "ab-dpl-004-06-02",
-    "ab-dpl-004-06-03",
-    "ab-dpl-004-06-04",
-    "ab-dpl-004-06-06",
-    "ab-dpl-004-07",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-08",
-    "ab-dpl-004-08-01",
-    "ab-dpl-004-08-02",
-    "ab-dpl-014",
-    "ab-dpl-016",
-    "ab-dpl-018",
-    "ab-dpl-019",
-    "ab-dpl-026",
-    "ab-dpl-033",
-    "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-ftm-001",
-    "ab-ftm-004",
-    "ab-ftm-005",
-    "ab-ftm-007",
-    "ab-ftm-013",
-    "ab-ftm-018",
-    "ab-ftm-019",
-    "ab-job-001",
-    "ab-ntf-001",
-    "ab-prm-001",
-    "ab-prm-003",
-    "ab-prm-004",
-    "ab-prm-005",
-    "ab-prm-006",
-    "ab-prm-007",
-    "ab-prm-008",
-    "ab-prm-011",
-    "ab-rag-001",
-    "ab-rag-004",
-    "ab-rag-011",
-    "ab-rag-015",
-    "ab-rag-016",
-    "ab-rag-017",
-    "ab-rag-022",
-    "ab-rag-031",
-    "ab-rag-032",
-    "ab-rag-033",
-    "ab-rpt-001",
-    "ab-set-002",
-    "ab-set-006",
-    "ab-srv-001",
-    "ab-srv-002",
-    "ab-srv-003",
-    "ab-srv-008",
-    "ab-srv-009",
-    "ab-srv-010",
-    "ab-srv-017",
-    "ab-srv-018",
-    "ab-svc-001",
-    "ab-svc-018",
-    "ab-svc-019",
-    "ab-svc-020",
-    "ab-svc-023",
-    "ab-svc-025",
-    "ab-svc-026",
-    "ab-tol-001",
-    "ab-tol-003",
-    "ab-tol-004",
-    "ab-tol-008",
-    "ab-wfl-001",
-    "ab-wfl-004",
-    "ab-wfl-004-01",
-    "ab-wfl-004-02",
-    "ab-wfl-004-03",
-    "ab-wfl-004-04",
-    "ab-wfl-004-05",
-    "ab-wfl-004-06",
-    "ab-wfl-004-07",
-    "ab-wfl-004-08",
-    "ab-wfl-013",
-    "ab-wfl-016",
-    "ab-wfl-022",
-    "ab-wfl-023",
-    "ab-wfl-025"
-   ],
-   "부품": [
-    {
-     "종류": "Icon Button",
-     "수": 673
-    },
-    {
-     "종류": "Heading",
-     "수": 13
-    },
-    {
-     "종류": "Card Body",
-     "수": 11
-    },
-    {
-     "종류": "Title",
-     "수": 11
-    },
-    {
-     "종류": "Description",
-     "수": 11
-    },
-    {
-     "종류": "Text Area",
-     "수": 5
-    },
-    {
-     "종류": "Checklist Item",
-     "수": 4
-    }
-   ]
-  },
-  "오케스트레이션": {
-   "화면": [
-    "ab-com-005",
-    "ab-com-006"
-   ],
-   "부품": [
-    {
-     "종류": "Button",
-     "수": 7
-    },
-    {
-     "종류": "Helper Text",
-     "수": 6
-    }
-   ]
-  },
-  "설계 확인": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
-  },
-  "세션": {
-   "화면": [
-    "ab-com-005",
-    "ab-com-006",
-    "ab-com-030",
-    "ab-wfl-017"
-   ],
-   "부품": [
-    {
-     "종류": "Text Button",
-     "수": 13
-    },
-    {
-     "종류": "Heading",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "comp.confirm.footer",
-     "수": 2
-    },
-    {
-     "종류": "Button",
-     "수": 2
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 2
-    }
-   ]
-  },
-  "위젯": {
-   "화면": [
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009"
-   ],
-   "부품": [
-    {
-     "종류": "Tab",
-     "수": 16
-    },
-    {
-     "종류": "Search Field",
-     "수": 4
-    },
-    {
-     "종류": "부가 정보",
-     "수": 1
-    }
-   ]
-  },
-  "추천 아이디어": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
-  },
-  "상용 API 비용": {
-   "화면": [
-    "ab-dsh-001",
-    "ab-dsh-003",
-    "ab-svc-024"
-   ],
-   "부품": [
-    {
-     "종류": "Label",
-     "수": 4
-    },
-    {
-     "종류": "Heading",
-     "수": 1
-    }
-   ]
-  },
-  "자원 점유율": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
-  },
-  "자원 사용률": {
-   "화면": [
-    "ab-com-009",
-    "ab-com-018",
-    "ab-com-019",
-    "ab-com-028",
-    "ab-com-029",
-    "ab-rag-031",
-    "ab-srv-004",
-    "ab-srv-005",
-    "ab-srv-006",
-    "ab-srv-007",
-    "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
-    "ab-tol-003",
-    "ab-tol-009",
-    "ab-tol-010",
-    "ab-tol-011",
-    "ab-tol-012"
-   ],
-   "부품": [
-    {
-     "종류": "comp.pane.stat",
-     "수": 51
-    },
-    {
-     "종류": "Stat Label",
-     "수": 51
-    }
-   ]
-  },
-  "자원 관리": {
-   "화면": [
-    "ab-dsh-002",
-    "ab-job-001",
-    "ab-job-002",
-    "ab-job-003",
-    "ab-job-004",
-    "ab-job-005",
-    "ab-job-006",
-    "ab-job-007",
-    "ab-job-008",
-    "ab-job-009"
-   ],
-   "부품": [
-    {
-     "종류": "Heading",
-     "수": 33
-    },
-    {
-     "종류": "Icon Button",
-     "수": 1
-    }
-   ],
-   "좌측메뉴": true
-  },
-  "노드 풀": {
-   "화면": [
-    "ab-com-001",
-    "ab-com-004",
-    "ab-com-025",
-    "ab-dpl-008",
-    "ab-dpl-010",
-    "ab-dpl-018",
-    "ab-dpl-019",
-    "ab-dpl-022",
-    "ab-dpl-023",
-    "ab-ftm-007",
-    "ab-ftm-010",
-    "ab-ftm-011",
-    "ab-job-001",
-    "ab-job-002",
-    "ab-job-003",
-    "ab-job-004",
-    "ab-job-005",
-    "ab-job-006",
-    "ab-job-007",
-    "ab-job-008",
-    "ab-job-009",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
-    "ab-rag-032",
-    "ab-rag-033",
-    "ab-rag-034",
-    "ab-rag-036",
-    "ab-rag-037",
-    "ab-srv-005",
-    "ab-srv-006",
-    "ab-srv-017",
-    "ab-srv-018",
-    "ab-srv-020",
-    "ab-srv-032",
-    "ab-svc-001",
-    "ab-svc-002",
-    "ab-svc-003",
-    "ab-svc-004",
-    "ab-svc-005",
-    "ab-svc-006",
-    "ab-svc-007",
-    "ab-svc-008",
-    "ab-svc-009",
-    "ab-svc-010",
-    "ab-svc-011",
-    "ab-svc-012",
-    "ab-svc-013",
-    "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-016",
-    "ab-svc-017",
-    "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
-    "ab-svc-031",
-    "ab-svc-032",
-    "ab-tol-004",
-    "ab-tol-005",
-    "ab-tol-007",
-    "ab-tol-008",
-    "ab-tol-009",
-    "ab-tol-010",
-    "ab-tol-013"
-   ],
-   "부품": [
-    {
-     "종류": "Label",
-     "수": 102
-    },
-    {
-     "종류": "Table Header",
-     "수": 72
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 29
-    },
-    {
-     "종류": "Text Area",
-     "수": 21
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 10
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 9
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 8
-    },
-    {
-     "종류": "comp.entry.ready",
-     "수": 4
-    },
-    {
-     "종류": "Checklist Item",
-     "수": 4
-    },
-    {
-     "종류": "Helper Text",
-     "수": 3
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 3
-    },
-    {
-     "종류": "Select",
-     "수": 1
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 1
-    }
-   ]
-  },
-  "쿼터": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
-  },
-  "오버쿼터": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
-  },
-  "자원 대기 작업": {
-   "화면": [
-    "ab-job-002",
-    "ab-job-006"
-   ],
-   "부품": [
-    {
-     "종류": "comp.form.footer",
-     "수": 8
-    },
-    {
-     "종류": "Button",
-     "수": 8
-    },
-    {
-     "종류": "Heading",
-     "수": 3
-    }
-   ]
-  },
-  "자원 한도 변경 요청": {
-   "화면": [
-    "ab-job-001",
-    "ab-job-002",
-    "ab-job-003",
-    "ab-job-004",
-    "ab-job-005",
-    "ab-job-006",
-    "ab-job-007",
-    "ab-job-008",
-    "ab-job-009"
-   ],
-   "부품": [
-    {
-     "종류": "Button",
-     "수": 33
-    },
-    {
-     "종류": "Heading",
-     "수": 5
-    },
-    {
-     "종류": "Helper Text",
-     "수": 2
-    }
-   ]
-  },
-  "리포트": {
-   "화면": [
-    "ab-dpl-004-08-02",
-    "ab-rpt-001",
-    "ab-rpt-002",
-    "ab-rpt-003"
-   ],
-   "부품": [
-    {
-     "종류": "Heading",
-     "수": 16
-    },
-    {
-     "종류": "Icon Button",
-     "수": 14
-    },
-    {
-     "종류": "Button",
-     "수": 10
-    },
-    {
-     "종류": "Select",
-     "수": 10
-    },
-    {
-     "종류": "Search Field",
-     "수": 10
-    },
-    {
-     "종류": "Table Header",
-     "수": 8
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 7
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 3
-    },
-    {
-     "종류": "부가 정보",
-     "수": 3
-    },
-    {
-     "종류": "Text Field",
-     "수": 3
-    },
-    {
-     "종류": "Text Area",
-     "수": 3
-    }
-   ],
-   "좌측메뉴": true
-  },
-  "수집 기간": {
-   "화면": [
-    "ab-rpt-001",
-    "ab-rpt-002",
-    "ab-rpt-003"
-   ],
-   "부품": [
-    {
-     "종류": "Table Header",
-     "수": 5
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 2
-    },
-    {
-     "종류": "Label",
-     "수": 2
-    }
-   ]
-  },
-  "데이터": {
-   "화면": [
-    "ab-com-001",
-    "ab-com-002",
-    "ab-com-003",
-    "ab-com-004",
-    "ab-com-005",
-    "ab-com-006",
-    "ab-com-007",
-    "ab-com-008",
-    "ab-com-009",
-    "ab-com-010",
-    "ab-com-011",
-    "ab-com-012",
-    "ab-com-013",
-    "ab-com-014",
-    "ab-com-015",
-    "ab-com-016",
-    "ab-com-017",
-    "ab-com-018",
-    "ab-com-019",
-    "ab-com-020",
-    "ab-com-021",
-    "ab-com-022",
-    "ab-com-023",
-    "ab-com-024",
-    "ab-com-025",
-    "ab-com-026",
-    "ab-com-027",
-    "ab-com-028",
-    "ab-com-029",
-    "ab-com-030",
-    "ab-crd-001",
-    "ab-crd-002",
-    "ab-crd-003",
-    "ab-crd-004",
-    "ab-crd-005",
-    "ab-dat-001",
-    "ab-dat-002",
-    "ab-dat-003",
-    "ab-dat-004",
-    "ab-dat-005",
-    "ab-dat-006",
-    "ab-dat-007",
-    "ab-dat-008",
-    "ab-dat-009",
-    "ab-dat-010",
-    "ab-dat-011",
-    "ab-dat-012",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -3720,6 +2795,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -3745,6 +2821,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -3755,70 +2832,268 @@
     "ab-dpl-004-08",
     "ab-dpl-004-08-01",
     "ab-dpl-004-08-02",
-    "ab-dpl-005",
-    "ab-dpl-006",
-    "ab-dpl-007",
-    "ab-dpl-008",
-    "ab-dpl-009",
-    "ab-dpl-010",
-    "ab-dpl-011",
-    "ab-dpl-012",
-    "ab-dpl-013",
     "ab-dpl-014",
-    "ab-dpl-015",
     "ab-dpl-016",
-    "ab-dpl-017",
     "ab-dpl-018",
     "ab-dpl-019",
-    "ab-dpl-020",
-    "ab-dpl-021",
-    "ab-dpl-022",
-    "ab-dpl-023",
-    "ab-dpl-024",
-    "ab-dpl-025",
     "ab-dpl-026",
     "ab-dpl-027",
     "ab-dpl-028",
     "ab-dpl-029",
     "ab-dpl-030",
     "ab-dpl-031",
-    "ab-dpl-032",
-    "ab-dpl-033",
-    "ab-dpl-034",
-    "ab-dpl-035",
-    "ab-dpl-036",
-    "ab-dpl-037",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
-    "ab-ftm-002",
-    "ab-ftm-003",
     "ab-ftm-004",
     "ab-ftm-005",
-    "ab-ftm-006",
     "ab-ftm-007",
-    "ab-ftm-008",
-    "ab-ftm-009",
-    "ab-ftm-010",
-    "ab-ftm-011",
-    "ab-ftm-012",
-    "ab-ftm-013",
-    "ab-ftm-014",
-    "ab-ftm-015",
-    "ab-ftm-016",
-    "ab-ftm-017",
     "ab-ftm-018",
     "ab-ftm-019",
-    "ab-ftm-020",
-    "ab-ftm-021",
-    "ab-ftm-022",
+    "ab-hom-001",
+    "ab-job-001",
+    "ab-prm-001",
+    "ab-prm-003",
+    "ab-prm-004",
+    "ab-prm-005",
+    "ab-prm-006",
+    "ab-prm-007",
+    "ab-prm-008",
+    "ab-prm-011",
+    "ab-rag-001",
+    "ab-rag-004",
+    "ab-rag-011",
+    "ab-rag-015",
+    "ab-rag-016",
+    "ab-rag-017",
+    "ab-rag-022",
+    "ab-rag-031",
+    "ab-rag-032",
+    "ab-rag-033",
+    "ab-rag-045",
+    "ab-rpt-001",
+    "ab-set-001",
+    "ab-set-002",
+    "ab-set-004",
+    "ab-set-006",
+    "ab-srv-001",
+    "ab-srv-002",
+    "ab-srv-003",
+    "ab-srv-008",
+    "ab-srv-009",
+    "ab-srv-010",
+    "ab-srv-017",
+    "ab-srv-018",
+    "ab-svc-001",
+    "ab-svc-018",
+    "ab-svc-019",
+    "ab-svc-020",
+    "ab-svc-022",
+    "ab-svc-023",
+    "ab-svc-025",
+    "ab-svc-026",
+    "ab-tol-001",
+    "ab-tol-003",
+    "ab-tol-004",
+    "ab-tol-008",
+    "ab-wfl-001",
+    "ab-wfl-004",
+    "ab-wfl-004-01",
+    "ab-wfl-004-02",
+    "ab-wfl-004-03",
+    "ab-wfl-004-04",
+    "ab-wfl-004-05",
+    "ab-wfl-004-06",
+    "ab-wfl-004-07",
+    "ab-wfl-004-08",
+    "ab-wfl-013",
+    "ab-wfl-016",
+    "ab-wfl-022",
+    "ab-wfl-023",
+    "ab-wfl-025",
+    "ab-wfl-036",
+    "ab-wfl-038",
+    "ab-wfl-039"
+   ],
+   "부품": [
+    {
+     "종류": "Icon Button",
+     "수": 873
+    },
+    {
+     "종류": "Heading",
+     "수": 11
+    },
+    {
+     "종류": "Card Body",
+     "수": 11
+    },
+    {
+     "종류": "Title",
+     "수": 11
+    },
+    {
+     "종류": "Description",
+     "수": 11
+    },
+    {
+     "종류": "Link",
+     "수": 7
+    },
+    {
+     "종류": "Text Area",
+     "수": 5
+    },
+    {
+     "종류": "Checklist Item",
+     "수": 4
+    }
+   ]
+  },
+  "오케스트레이션": {
+   "화면": [
+    "ab-com-005",
+    "ab-com-006"
+   ],
+   "부품": [
+    {
+     "종류": "Button",
+     "수": 8
+    },
+    {
+     "종류": "Helper Text",
+     "수": 6
+    }
+   ]
+  },
+  "설계 확인": {
+   "화면": [],
+   "부품": [],
+   "못찾음": true
+  },
+  "세션": {
+   "화면": [
+    "ab-com-005",
+    "ab-com-006",
+    "ab-wfl-017"
+   ],
+   "부품": [
+    {
+     "종류": "Text Button",
+     "수": 11
+    },
+    {
+     "종류": "Heading",
+     "수": 2
+    },
+    {
+     "종류": "comp.confirm.footer",
+     "수": 2
+    },
+    {
+     "종류": "Button",
+     "수": 2
+    },
+    {
+     "종류": "comp.notice.line",
+     "수": 2
+    }
+   ]
+  },
+  "위젯": {
+   "화면": [
+    "ab-com-024",
+    "ab-hom-001",
+    "ab-ntf-001"
+   ],
+   "부품": [
+    {
+     "종류": "Text Button",
+     "수": 9
+    }
+   ]
+  },
+  "추천 아이디어": {
+   "화면": [
+    "ab-hom-001"
+   ],
+   "부품": [
+    {
+     "종류": "Icon Button",
+     "수": 1
+    }
+   ]
+  },
+  "상용 API 비용": {
+   "화면": [],
+   "부품": [],
+   "못찾음": true
+  },
+  "자원 사용률": {
+   "화면": [
+    "ab-com-009",
+    "ab-com-017",
+    "ab-com-018",
+    "ab-com-019",
+    "ab-com-028",
+    "ab-com-029",
+    "ab-rag-031",
+    "ab-srv-004",
+    "ab-srv-005",
+    "ab-srv-006",
+    "ab-srv-007",
+    "ab-srv-008",
+    "ab-tol-003",
+    "ab-tol-009",
+    "ab-tol-010",
+    "ab-tol-011",
+    "ab-tol-012"
+   ],
+   "부품": [
+    {
+     "종류": "comp.pane.stat",
+     "수": 51
+    },
+    {
+     "종류": "Stat Label",
+     "수": 51
+    }
+   ]
+  },
+  "시스템 자원 관리": {
+   "화면": [
+    "ab-job-001",
+    "ab-job-002",
+    "ab-job-003",
+    "ab-job-004",
+    "ab-job-005",
+    "ab-job-006",
+    "ab-job-007",
+    "ab-job-008",
+    "ab-job-009"
+   ],
+   "부품": [
+    {
+     "종류": "Heading",
+     "수": 33
+    }
+   ],
+   "좌측메뉴": true
+  },
+  "노드 풀": {
+   "화면": [
+    "ab-com-001",
+    "ab-com-004",
+    "ab-com-024",
+    "ab-com-025",
+    "ab-dpl-010",
+    "ab-dpl-018",
+    "ab-dpl-019",
+    "ab-dpl-022",
+    "ab-dpl-023",
+    "ab-ftm-007",
+    "ab-ftm-010",
+    "ab-ftm-011",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -3829,135 +3104,30 @@
     "ab-job-008",
     "ab-job-009",
     "ab-ntf-001",
-    "ab-ntf-002",
     "ab-ntf-003",
     "ab-ntf-004",
     "ab-ntf-005",
     "ab-ntf-006",
     "ab-ntf-007",
     "ab-ntf-008",
-    "ab-ntf-009",
     "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
-    "ab-ntf-013",
     "ab-ntf-014",
     "ab-ntf-015",
     "ab-ntf-016",
     "ab-ntf-017",
     "ab-ntf-018",
-    "ab-ntf-019",
-    "ab-prm-001",
-    "ab-prm-002",
-    "ab-prm-003",
-    "ab-prm-004",
-    "ab-prm-005",
-    "ab-prm-006",
-    "ab-prm-007",
-    "ab-prm-008",
-    "ab-prm-009",
-    "ab-prm-010",
-    "ab-prm-011",
-    "ab-prm-012",
-    "ab-prm-013",
-    "ab-prm-014",
-    "ab-prm-015",
-    "ab-prm-016",
-    "ab-prm-017",
-    "ab-rag-001",
-    "ab-rag-002",
-    "ab-rag-003",
-    "ab-rag-004",
-    "ab-rag-005",
-    "ab-rag-006",
-    "ab-rag-007",
-    "ab-rag-008",
-    "ab-rag-009",
-    "ab-rag-010",
-    "ab-rag-011",
-    "ab-rag-012",
-    "ab-rag-013",
-    "ab-rag-014",
-    "ab-rag-015",
-    "ab-rag-016",
-    "ab-rag-017",
-    "ab-rag-018",
-    "ab-rag-019",
-    "ab-rag-020",
-    "ab-rag-021",
-    "ab-rag-022",
-    "ab-rag-023",
-    "ab-rag-024",
-    "ab-rag-025",
-    "ab-rag-026",
-    "ab-rag-027",
-    "ab-rag-028",
-    "ab-rag-029",
-    "ab-rag-030",
-    "ab-rag-031",
     "ab-rag-032",
     "ab-rag-033",
     "ab-rag-034",
-    "ab-rag-035",
     "ab-rag-036",
     "ab-rag-037",
-    "ab-rag-038",
-    "ab-rag-039",
-    "ab-rag-040",
-    "ab-rag-041",
-    "ab-rag-042",
-    "ab-rag-043",
-    "ab-rag-044",
-    "ab-rag-045",
-    "ab-rag-046",
-    "ab-rag-047",
-    "ab-rag-048",
-    "ab-rag-049",
-    "ab-rag-050",
-    "ab-rag-051",
-    "ab-rpt-001",
-    "ab-rpt-002",
-    "ab-rpt-003",
-    "ab-set-001",
-    "ab-set-002",
-    "ab-set-003",
-    "ab-set-004",
-    "ab-set-005",
-    "ab-set-006",
-    "ab-set-007",
-    "ab-srv-001",
-    "ab-srv-002",
-    "ab-srv-003",
-    "ab-srv-004",
     "ab-srv-005",
     "ab-srv-006",
-    "ab-srv-007",
-    "ab-srv-008",
-    "ab-srv-009",
-    "ab-srv-010",
-    "ab-srv-011",
-    "ab-srv-012",
-    "ab-srv-013",
-    "ab-srv-014",
-    "ab-srv-015",
-    "ab-srv-016",
     "ab-srv-017",
     "ab-srv-018",
-    "ab-srv-019",
     "ab-srv-020",
-    "ab-srv-021",
-    "ab-srv-022",
-    "ab-srv-023",
-    "ab-srv-024",
-    "ab-srv-025",
-    "ab-srv-026",
-    "ab-srv-027",
-    "ab-srv-028",
-    "ab-srv-029",
-    "ab-srv-030",
-    "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -3975,14 +3145,6 @@
     "ab-svc-015",
     "ab-svc-016",
     "ab-svc-017",
-    "ab-svc-018",
-    "ab-svc-019",
-    "ab-svc-020",
-    "ab-svc-021",
-    "ab-svc-022",
-    "ab-svc-023",
-    "ab-svc-024",
-    "ab-svc-025",
     "ab-svc-026",
     "ab-svc-027",
     "ab-svc-028",
@@ -3990,198 +3152,264 @@
     "ab-svc-030",
     "ab-svc-031",
     "ab-svc-032",
-    "ab-svc-033",
-    "ab-svc-034",
-    "ab-svc-035",
-    "ab-svc-036",
-    "ab-tol-001",
-    "ab-tol-002",
-    "ab-tol-003",
     "ab-tol-004",
     "ab-tol-005",
-    "ab-tol-006",
     "ab-tol-007",
     "ab-tol-008",
     "ab-tol-009",
     "ab-tol-010",
-    "ab-tol-011",
-    "ab-tol-012",
-    "ab-tol-013",
-    "ab-wfl-001",
-    "ab-wfl-002",
-    "ab-wfl-003",
-    "ab-wfl-004",
-    "ab-wfl-004-01",
-    "ab-wfl-004-02",
-    "ab-wfl-004-03",
-    "ab-wfl-004-04",
-    "ab-wfl-004-05",
-    "ab-wfl-004-06",
-    "ab-wfl-004-07",
-    "ab-wfl-004-08",
-    "ab-wfl-005",
-    "ab-wfl-006",
-    "ab-wfl-007",
-    "ab-wfl-008",
-    "ab-wfl-009",
-    "ab-wfl-010",
-    "ab-wfl-011",
-    "ab-wfl-012",
-    "ab-wfl-013",
-    "ab-wfl-014",
-    "ab-wfl-016",
-    "ab-wfl-017",
-    "ab-wfl-018",
-    "ab-wfl-019",
-    "ab-wfl-020",
-    "ab-wfl-022",
-    "ab-wfl-023",
-    "ab-wfl-024",
-    "ab-wfl-025",
-    "ab-wfl-026",
-    "ab-wfl-027",
-    "ab-wfl-028",
-    "ab-wfl-029",
-    "ab-wfl-030",
-    "ab-wfl-031",
-    "ab-wfl-032",
-    "ab-wfl-033",
-    "ab-wfl-034",
-    "ab-wfl-035",
-    "ab-wfl-036",
-    "ab-wfl-037",
-    "ab-wfl-038",
-    "ab-wfl-039",
-    "ab-wfl-040",
-    "ab-wfl-041",
-    "ab-wfl-042",
-    "ab-wfl-043",
-    "ab-wfl-044",
-    "ab-wfl-045",
-    "ab-wfl-046",
-    "ab-wfl-047",
-    "ab-wfl-048",
-    "ab-wfl-049"
+    "ab-tol-013"
    ],
    "부품": [
     {
-     "종류": "Icon Button",
-     "수": 1548
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 149
-    },
-    {
-     "종류": "Tab",
-     "수": 134
-    },
-    {
-     "종류": "Heading",
-     "수": 100
-    },
-    {
-     "종류": "Card Body",
-     "수": 71
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 67
-    },
-    {
-     "종류": "Description",
-     "수": 65
-    },
-    {
      "종류": "Label",
-     "수": 32
-    },
-    {
-     "종류": "Radio Group",
-     "수": 24
-    },
-    {
-     "종류": "comp.tree.item",
-     "수": 23
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 19
-    },
-    {
-     "종류": "Tree Item",
-     "수": 19
-    },
-    {
-     "종류": "Value",
-     "수": 15
-    },
-    {
-     "종류": "Button",
-     "수": 14
-    },
-    {
-     "종류": "Select",
-     "수": 14
-    },
-    {
-     "종류": "Search Field",
-     "수": 14
-    },
-    {
-     "종류": "Helper Text",
-     "수": 12
-    },
-    {
-     "종류": "Text Field",
-     "수": 7
-    },
-    {
-     "종류": "Text Area",
-     "수": 7
+     "수": 99
     },
     {
      "종류": "Table Header",
-     "수": 6
+     "수": 74
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 29
+    },
+    {
+     "종류": "Text Area",
+     "수": 18
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 16
     },
     {
      "종류": "comp.list.table",
+     "수": 9
+    },
+    {
+     "종류": "Button",
+     "수": 6
+    },
+    {
+     "종류": "comp.entry.ready",
      "수": 4
     },
     {
-     "종류": "comp.upload.run",
+     "종류": "Checklist Item",
+     "수": 4
+    },
+    {
+     "종류": "Helper Text",
      "수": 3
     },
     {
+     "종류": "Select",
+     "수": 1
+    },
+    {
      "종류": "comp.notice.line",
+     "수": 1
+    }
+   ]
+  },
+  "쿼터": {
+   "화면": [],
+   "부품": [],
+   "못찾음": true
+  },
+  "오버쿼터": {
+   "화면": [],
+   "부품": [],
+   "못찾음": true
+  },
+  "자원 대기 작업": {
+   "화면": [
+    "ab-hom-001",
+    "ab-job-002",
+    "ab-job-006",
+    "ab-ntf-001"
+   ],
+   "부품": [
+    {
+     "종류": "comp.form.footer",
+     "수": 8
+    },
+    {
+     "종류": "Button",
+     "수": 8
+    },
+    {
+     "종류": "Link",
+     "수": 4
+    },
+    {
+     "종류": "Heading",
+     "수": 3
+    }
+   ]
+  },
+  "자원 한도 변경 요청": {
+   "화면": [
+    "ab-job-001",
+    "ab-job-002",
+    "ab-job-003",
+    "ab-job-004",
+    "ab-job-005",
+    "ab-job-006",
+    "ab-job-007",
+    "ab-job-008",
+    "ab-job-009"
+   ],
+   "부품": [
+    {
+     "종류": "Button",
+     "수": 33
+    },
+    {
+     "종류": "Heading",
+     "수": 5
+    },
+    {
+     "종류": "Helper Text",
+     "수": 2
+    }
+   ]
+  },
+  "리포트": {
+   "화면": [
+    "ab-dpl-004-02-43",
+    "ab-dpl-004-08-02",
+    "ab-rpt-001",
+    "ab-rpt-002",
+    "ab-rpt-003"
+   ],
+   "부품": [
+    {
+     "종류": "Heading",
+     "수": 16
+    },
+    {
+     "종류": "Icon Button",
+     "수": 14
+    },
+    {
+     "종류": "Button",
+     "수": 10
+    },
+    {
+     "종류": "Select",
+     "수": 10
+    },
+    {
+     "종류": "Search Field",
+     "수": 10
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 8
+    },
+    {
+     "종류": "Table Header",
+     "수": 8
+    },
+    {
+     "종류": "Text Field",
+     "수": 3
+    },
+    {
+     "종류": "Text Area",
+     "수": 3
+    },
+    {
+     "종류": "Label",
+     "수": 1
+    }
+   ],
+   "좌측메뉴": true
+  },
+  "수집 기간": {
+   "화면": [
+    "ab-rpt-001",
+    "ab-rpt-002",
+    "ab-rpt-003"
+   ],
+   "부품": [
+    {
+     "종류": "Table Header",
+     "수": 8
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 3
+    },
+    {
+     "종류": "Label",
+     "수": 3
+    }
+   ]
+  },
+  "데이터 관리": {
+   "화면": [
+    "ab-com-002",
+    "ab-com-003",
+    "ab-com-014",
+    "ab-com-015",
+    "ab-com-016",
+    "ab-com-021",
+    "ab-com-024",
+    "ab-com-026",
+    "ab-dat-001",
+    "ab-dat-002",
+    "ab-dat-003",
+    "ab-dat-004",
+    "ab-dat-005",
+    "ab-dat-006",
+    "ab-dat-007",
+    "ab-dat-008",
+    "ab-dat-009",
+    "ab-dat-010",
+    "ab-dat-011",
+    "ab-dat-012",
+    "ab-hom-001",
+    "ab-job-005",
+    "ab-ntf-001",
+    "ab-ntf-010",
+    "ab-rag-030",
+    "ab-rag-046",
+    "ab-rpt-002",
+    "ab-set-003",
+    "ab-set-005"
+   ],
+   "부품": [
+    {
+     "종류": "Heading",
+     "수": 56
+    },
+    {
+     "종류": "Button",
+     "수": 6
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 6
+    },
+    {
+     "종류": "Icon Button",
+     "수": 3
+    },
+    {
+     "종류": "comp.pane.meta",
      "수": 2
     },
     {
-     "종류": "comp.modal.lead",
+     "종류": "Value",
+     "수": 2
+    },
+    {
+     "종류": "Link",
      "수": 1
     },
     {
-     "종류": "주요 메시지",
-     "수": 1
-    },
-    {
-     "종류": "부가 정보",
-     "수": 1
-    },
-    {
-     "종류": "comp.info.section",
-     "수": 1
-    },
-    {
-     "종류": "comp.form.footer",
-     "수": 1
-    },
-    {
-     "종류": "comp.pipe-rail-item",
-     "수": 1
-    },
-    {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.list.table",
      "수": 1
     }
    ],
@@ -4190,7 +3418,9 @@
   "스토리지": {
    "화면": [
     "ab-com-001",
-    "ab-dsh-003",
+    "ab-com-005",
+    "ab-com-006",
+    "ab-dsh-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -4230,20 +3460,16 @@
    ],
    "부품": [
     {
+     "종류": "Value",
+     "수": 53
+    },
+    {
      "종류": "Table Header",
      "수": 33
     },
     {
      "종류": "합계",
      "수": 33
-    },
-    {
-     "종류": "Value",
-     "수": 30
-    },
-    {
-     "종류": "Label",
-     "수": 28
     },
     {
      "종류": "Heading",
@@ -4254,16 +3480,24 @@
      "수": 4
     },
     {
+     "종류": "Link",
+     "수": 4
+    },
+    {
      "종류": "Stat Label",
      "수": 4
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 2
+     "종류": "Label",
+     "수": 3
     },
     {
      "종류": "comp.form.field",
-     "수": 1
+     "수": 2
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 2
     },
     {
      "종류": "Text Area",
@@ -4273,35 +3507,29 @@
   },
   "원본 데이터": {
    "화면": [
-    "ab-com-002",
-    "ab-com-003",
     "ab-com-015",
-    "ab-com-017",
-    "ab-com-021",
     "ab-com-024",
-    "ab-com-026",
     "ab-dat-001",
     "ab-dat-002",
     "ab-dat-003",
-    "ab-dat-004",
     "ab-dat-006",
     "ab-dat-008",
-    "ab-dpl-001",
     "ab-dpl-002",
-    "ab-dpl-003",
-    "ab-dpl-004-01",
+    "ab-dpl-004-01-01",
     "ab-dpl-004-01-02",
-    "ab-dpl-004-03-04",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
-    "ab-dpl-004-07-05",
+    "ab-dpl-004-01-03",
+    "ab-dpl-004-01-04",
+    "ab-dpl-004-01-05",
+    "ab-dpl-004-01-07",
+    "ab-dpl-004-01-08",
+    "ab-dpl-004-04-02",
     "ab-dpl-016",
     "ab-dpl-017",
     "ab-dpl-019",
     "ab-dpl-020",
     "ab-dpl-021",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-rag-005",
     "ab-rag-006",
     "ab-rag-039"
@@ -4309,58 +3537,42 @@
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 96
+     "수": 141
     },
     {
      "종류": "Icon Button",
-     "수": 41
-    },
-    {
-     "종류": "Radio Group",
-     "수": 24
-    },
-    {
-     "종류": "comp.tree.item",
-     "수": 23
+     "수": 66
     },
     {
      "종류": "Tree Item",
-     "수": 19
+     "수": 65
     },
     {
      "종류": "comp.pane.meta",
-     "수": 16
+     "수": 19
     },
     {
      "종류": "Label",
-     "수": 14
-    },
-    {
-     "종류": "Description",
-     "수": 8
+     "수": 16
     },
     {
      "종류": "Value",
      "수": 7
     },
     {
-     "종류": "Card Body",
+     "종류": "Radio Group",
      "수": 7
+    },
+    {
+     "종류": "Button",
+     "수": 6
     },
     {
      "종류": "Text Field",
      "수": 4
     },
     {
-     "종류": "comp.upload.run",
-     "수": 3
-    },
-    {
      "종류": "comp.list.table",
-     "수": 2
-    },
-    {
-     "종류": "comp.info.section",
      "수": 1
     }
    ]
@@ -4381,15 +3593,11 @@
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 35
+     "수": 37
     },
     {
      "종류": "Tab",
-     "수": 35
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 3
+     "수": 37
     },
     {
      "종류": "comp.form.field",
@@ -4432,7 +3640,6 @@
     "ab-com-027",
     "ab-com-028",
     "ab-com-029",
-    "ab-com-030",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-003",
@@ -4522,6 +3729,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -4547,6 +3755,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -4585,20 +3794,7 @@
     "ab-dpl-030",
     "ab-dpl-031",
     "ab-dpl-032",
-    "ab-dpl-033",
-    "ab-dpl-034",
-    "ab-dpl-035",
-    "ab-dpl-036",
-    "ab-dpl-037",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -4621,6 +3817,7 @@
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -4758,8 +3955,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -4795,7 +3990,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -4831,11 +4025,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -4868,11 +4064,11 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 1438
+     "수": 1411
     },
     {
      "종류": "Heading",
-     "수": 20
+     "수": 19
     },
     {
      "종류": "Button",
@@ -4887,58 +4083,39 @@
   },
   "데이터 파이프라인": {
    "화면": [
-    "ab-com-002",
-    "ab-com-003",
-    "ab-com-014",
-    "ab-com-015",
-    "ab-com-016",
-    "ab-com-020",
-    "ab-com-021",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-024",
-    "ab-com-026",
-    "ab-dat-001",
-    "ab-dat-002",
-    "ab-dat-003",
-    "ab-dat-004",
-    "ab-dat-005",
-    "ab-dat-006",
-    "ab-dat-007",
-    "ab-dat-008",
-    "ab-dat-009",
-    "ab-dat-010",
-    "ab-dat-011",
-    "ab-dat-012",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
     "ab-dpl-020",
     "ab-dpl-021",
-    "ab-dpl-022",
+    "ab-dsh-001",
     "ab-ftm-008",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-rpt-002",
-    "ab-srv-001",
-    "ab-srv-002",
-    "ab-srv-003",
     "ab-srv-018",
     "ab-srv-019",
     "ab-srv-020"
    ],
    "부품": [
     {
-     "종류": "comp.detail.tabs",
-     "수": 67
+     "종류": "Link",
+     "수": 23
     },
     {
-     "종류": "Tab",
-     "수": 67
+     "종류": "Heading",
+     "수": 19
+    },
+    {
+     "종류": "Button",
+     "수": 16
     },
     {
      "종류": "Label",
      "수": 11
-    },
-    {
-     "종류": "Button",
-     "수": 10
     },
     {
      "종류": "Select",
@@ -4949,20 +4126,8 @@
      "수": 10
     },
     {
-     "종류": "Heading",
-     "수": 10
-    },
-    {
-     "종류": "Card Body",
-     "수": 7
-    },
-    {
-     "종류": "Description",
-     "수": 7
-    },
-    {
      "종류": "Value",
-     "수": 4
+     "수": 5
     },
     {
      "종류": "Text Field",
@@ -4987,10 +4152,6 @@
     {
      "종류": "Table Header",
      "수": 1
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 1
     }
    ],
    "좌측메뉴": true
@@ -5002,18 +4163,34 @@
   },
   "데이터셋": {
    "화면": [
+    "ab-com-002",
+    "ab-com-003",
     "ab-com-004",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-008",
     "ab-com-010",
     "ab-com-013",
+    "ab-com-014",
+    "ab-com-015",
+    "ab-com-016",
+    "ab-com-021",
     "ab-com-022",
     "ab-com-024",
     "ab-com-025",
     "ab-com-026",
+    "ab-dat-001",
     "ab-dat-002",
     "ab-dat-003",
     "ab-dat-004",
+    "ab-dat-005",
     "ab-dat-006",
+    "ab-dat-007",
+    "ab-dat-008",
+    "ab-dat-009",
+    "ab-dat-010",
+    "ab-dat-011",
+    "ab-dat-012",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
@@ -5086,6 +4263,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -5111,6 +4289,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -5149,11 +4328,7 @@
     "ab-dpl-030",
     "ab-dpl-031",
     "ab-dpl-032",
-    "ab-dpl-033",
-    "ab-dpl-034",
-    "ab-dpl-035",
-    "ab-dpl-036",
-    "ab-dpl-037",
+    "ab-dsh-001",
     "ab-ftm-004",
     "ab-ftm-005",
     "ab-ftm-006",
@@ -5173,6 +4348,17 @@
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
+    "ab-job-001",
+    "ab-job-002",
+    "ab-job-003",
+    "ab-job-004",
+    "ab-job-005",
+    "ab-job-006",
+    "ab-job-008",
+    "ab-job-009",
+    "ab-ntf-001",
+    "ab-ntf-014",
     "ab-ntf-019",
     "ab-rag-004",
     "ab-rag-005",
@@ -5220,71 +4406,79 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 687
+     "수": 692
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Tab",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Helper Text",
-     "수": 478
-    },
-    {
-     "종류": "Label",
-     "수": 152
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 102
+     "수": 479
     },
     {
      "종류": "Tree Item",
-     "수": 98
+     "수": 161
+    },
+    {
+     "종류": "Label",
+     "수": 137
+    },
+    {
+     "종류": "Link",
+     "수": 129
     },
     {
      "종류": "Card Body",
-     "수": 91
+     "수": 105
     },
     {
      "종류": "Title",
-     "수": 91
+     "수": 105
     },
     {
      "종류": "Description",
-     "수": 87
+     "수": 105
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 69
+    },
+    {
+     "종류": "Button",
+     "수": 63
     },
     {
      "종류": "Icon Button",
-     "수": 55
+     "수": 62
     },
     {
      "종류": "comp.list.table",
      "수": 51
     },
     {
-     "종류": "Button",
-     "수": 50
+     "종류": "Legend",
+     "수": 49
     },
     {
      "종류": "Value",
-     "수": 36
+     "수": 40
     },
     {
      "종류": "comp.notice.line",
      "수": 32
     },
     {
-     "종류": "Radio Group",
-     "수": 30
+     "종류": "Table Header",
+     "수": 31
     },
     {
-     "종류": "Table Header",
-     "수": 23
+     "종류": "comp.pane.stat",
+     "수": 24
     },
     {
      "종류": "Select",
@@ -5292,10 +4486,10 @@
     },
     {
      "종류": "Stat Label",
-     "수": 19
+     "수": 21
     },
     {
-     "종류": "comp.pane.stat",
+     "종류": "comp.pane.meta",
      "수": 18
     },
     {
@@ -5303,15 +4497,11 @@
      "수": 18
     },
     {
-     "종류": "comp.detail.back",
-     "수": 15
+     "종류": "Radio Group",
+     "수": 13
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 15
-    },
-    {
-     "종류": "comp.tree.item",
+     "종류": "comp.list.card",
      "수": 7
     },
     {
@@ -5319,35 +4509,23 @@
      "수": 6
     },
     {
-     "종류": "comp.list.card",
-     "수": 4
-    },
-    {
      "종류": "Text Area",
-     "수": 3
-    },
-    {
-     "종류": "부가 정보",
-     "수": 3
-    },
-    {
-     "종류": "comp.form.footer",
-     "수": 2
+     "수": 4
     },
     {
      "종류": "Search Field",
      "수": 2
     },
     {
-     "종류": "주요 메시지",
-     "수": 1
-    },
-    {
      "종류": "Text Button",
-     "수": 1
+     "수": 2
     },
     {
      "종류": "comp.form.add-row",
+     "수": 2
+    },
+    {
+     "종류": "comp.form.footer",
      "수": 1
     }
    ]
@@ -5428,6 +4606,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -5453,6 +4632,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -5490,15 +4670,15 @@
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Tab",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Helper Text",
-     "수": 440
+     "수": 441
     },
     {
      "종류": "Label",
@@ -5506,51 +4686,38 @@
     },
     {
      "종류": "Tree Item",
-     "수": 25
+     "수": 44
     },
     {
      "종류": "Heading",
      "수": 10
     },
     {
-     "종류": "Table Header",
-     "수": 7
+     "종류": "comp.form.field",
+     "수": 8
     },
     {
-     "종류": "comp.form.field",
+     "종류": "Table Header",
      "수": 7
     },
     {
      "종류": "comp.notice.line",
      "수": 5
-    },
-    {
-     "종류": "부가 정보",
-     "수": 2
     }
    ]
   },
   "캔버스": {
    "화면": [
-    "ab-dpl-004-05",
-    "ab-dsh-006"
+    "ab-dpl-004-05-01"
    ],
    "부품": [
     {
      "종류": "comp.branch-paths",
-     "수": 8
+     "수": 7
     },
     {
      "종류": "comp.notice.line",
-     "수": 8
-    },
-    {
-     "종류": "Heading",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 1
+     "수": 7
     }
    ]
   },
@@ -5559,8 +4726,9 @@
     "ab-com-001",
     "ab-com-004",
     "ab-com-005",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-013",
-    "ab-com-015",
     "ab-com-020",
     "ab-com-024",
     "ab-com-025",
@@ -5636,6 +4804,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -5659,6 +4828,7 @@
     "ab-dpl-004-06",
     "ab-dpl-004-06-01",
     "ab-dpl-004-06-03",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -5684,6 +4854,7 @@
     "ab-ftm-007",
     "ab-ftm-010",
     "ab-ftm-011",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -5693,13 +4864,13 @@
     "ab-job-007",
     "ab-job-008",
     "ab-job-009",
+    "ab-ntf-001",
     "ab-ntf-003",
     "ab-ntf-004",
     "ab-ntf-005",
     "ab-ntf-006",
     "ab-ntf-007",
     "ab-ntf-008",
-    "ab-ntf-009",
     "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
@@ -5708,7 +4879,6 @@
     "ab-ntf-016",
     "ab-ntf-017",
     "ab-ntf-018",
-    "ab-ntf-019",
     "ab-rag-032",
     "ab-rag-033",
     "ab-rag-034",
@@ -5722,7 +4892,6 @@
     "ab-srv-017",
     "ab-srv-018",
     "ab-srv-020",
-    "ab-srv-032",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -5780,88 +4949,84 @@
     "ab-wfl-026",
     "ab-wfl-027",
     "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-044"
    ],
    "부품": [
     {
      "종류": "Button",
-     "수": 591
+     "수": 604
     },
     {
      "종류": "Label",
-     "수": 243
-    },
-    {
-     "종류": "Meta Text",
-     "수": 195
+     "수": 242
     },
     {
      "종류": "Table Header",
-     "수": 83
+     "수": 86
+    },
+    {
+     "종류": "Meta Text",
+     "수": 75
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 60
     },
     {
      "종류": "comp.form.field",
      "수": 53
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 49
-    },
-    {
      "종류": "Value",
-     "수": 49
+     "수": 52
     },
     {
      "종류": "Helper Text",
      "수": 37
     },
     {
-     "종류": "Card Body",
-     "수": 31
+     "종류": "Select",
+     "수": 25
     },
     {
-     "종류": "Select",
-     "수": 27
+     "종류": "Card Body",
+     "수": 23
     },
     {
      "종류": "Text Area",
-     "수": 21
+     "수": 18
     },
     {
      "종류": "Description",
-     "수": 18
+     "수": 17
     },
     {
      "종류": "comp.notice.line",
-     "수": 18
+     "수": 15
     },
     {
-     "종류": "comp.list.card",
-     "수": 13
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 10
+     "종류": "Heading",
+     "수": 11
     },
     {
      "종류": "comp.list.table",
      "수": 9
     },
     {
-     "종류": "comp.branch-paths",
-     "수": 8
-    },
-    {
-     "종류": "토글 설명",
-     "수": 8
-    },
-    {
      "종류": "Text Button",
      "수": 8
     },
     {
-     "종류": "Heading",
+     "종류": "comp.pane",
      "수": 7
+    },
+    {
+     "종류": "comp.branch-paths",
+     "수": 7
+    },
+    {
+     "종류": "comp.list.card",
+     "수": 5
     },
     {
      "종류": "comp.entry.ready",
@@ -5872,30 +5037,18 @@
      "수": 4
     },
     {
-     "종류": "부가 정보",
-     "수": 4
-    },
-    {
-     "종류": "comp.pane",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.lead",
+     "종류": "Text Field",
      "수": 1
     }
    ]
   },
   "단계": {
    "화면": [
-    "ab-com-001",
     "ab-com-005",
     "ab-com-006",
     "ab-com-007",
     "ab-com-013",
-    "ab-com-020",
-    "ab-com-023",
     "ab-com-024",
-    "ab-com-030",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
@@ -5968,6 +5121,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -5993,6 +5147,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -6016,35 +5171,8 @@
     "ab-dpl-020",
     "ab-dpl-021",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
     "ab-ftm-005",
     "ab-ftm-008",
-    "ab-ntf-001",
-    "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-013",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
     "ab-rag-006",
     "ab-rag-022",
     "ab-rag-023",
@@ -6062,9 +5190,6 @@
     "ab-rag-049",
     "ab-rag-050",
     "ab-rag-051",
-    "ab-srv-001",
-    "ab-srv-002",
-    "ab-srv-003",
     "ab-srv-008",
     "ab-srv-021",
     "ab-wfl-016",
@@ -6091,27 +5216,23 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 714
+     "수": 1105
     },
     {
      "종류": "Label",
-     "수": 603
+     "수": 614
     },
     {
      "종류": "comp.form.field",
-     "수": 565
+     "수": 573
     },
     {
      "종류": "Character Counter",
-     "수": 563
+     "수": 570
     },
     {
      "종류": "comp.form.add-row",
-     "수": 541
-    },
-    {
-     "종류": "Text Button",
-     "수": 50
+     "수": 548
     },
     {
      "종류": "Table Header",
@@ -6123,39 +5244,47 @@
     },
     {
      "종류": "comp.pane.meta",
-     "수": 17
+     "수": 20
     },
     {
      "종류": "Value",
-     "수": 17
-    },
-    {
-     "종류": "Card Body",
-     "수": 14
-    },
-    {
-     "종류": "Description",
-     "수": 14
-    },
-    {
-     "종류": "comp.pipe-rail-item",
-     "수": 12
+     "수": 20
     },
     {
      "종류": "Tree Item",
+     "수": 11
+    },
+    {
+     "종류": "Description",
+     "수": 8
+    },
+    {
+     "종류": "Card Body",
      "수": 7
+    },
+    {
+     "종류": "Text Button",
+     "수": 6
+    },
+    {
+     "종류": "comp.list.card",
+     "수": 6
     },
     {
      "종류": "Heading",
      "수": 6
     },
     {
-     "종류": "comp.tree.item",
+     "종류": "Link",
      "수": 4
     },
     {
-     "종류": "comp.pipe-rail-group",
-     "수": 3
+     "종류": "comp.run.progress",
+     "수": 2
+    },
+    {
+     "종류": "Stepper",
+     "수": 1
     },
     {
      "종류": "comp.detail.table",
@@ -6163,10 +5292,6 @@
     },
     {
      "종류": "comp.pane.stat",
-     "수": 1
-    },
-    {
-     "종류": "comp.run.progress",
      "수": 1
     },
     {
@@ -6191,11 +5316,11 @@
    "부품": [
     {
      "종류": "Value",
-     "수": 11
+     "수": 12
     },
     {
      "종류": "comp.pane.meta",
-     "수": 10
+     "수": 11
     },
     {
      "종류": "Text Button",
@@ -6275,6 +5400,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -6300,6 +5426,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -6330,7 +5457,7 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 561
+     "수": 568
     },
     {
      "종류": "Helper Text",
@@ -6339,10 +5466,6 @@
     {
      "종류": "Heading",
      "수": 4
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
     }
    ]
   },
@@ -6418,6 +5541,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -6443,6 +5567,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
@@ -6474,7 +5599,7 @@
    "부품": [
     {
      "종류": "Helper Text",
-     "수": 513
+     "수": 518
     },
     {
      "종류": "Button",
@@ -6482,7 +5607,7 @@
     },
     {
      "종류": "Table Header",
-     "수": 5
+     "수": 6
     },
     {
      "종류": "Heading",
@@ -6492,15 +5617,28 @@
   },
   "실행 일정": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-dpl-004",
+    "ab-dpl-004-01-07",
+    "ab-dpl-004-01-08",
     "ab-dpl-010",
     "ab-dpl-019",
     "ab-dpl-020",
-    "ab-dpl-021"
+    "ab-dpl-021",
+    "ab-dsh-001"
    ],
    "부품": [
     {
      "종류": "Label",
+     "수": 16
+    },
+    {
+     "종류": "Link",
+     "수": 8
+    },
+    {
+     "종류": "comp.form.field",
      "수": 8
     },
     {
@@ -6581,6 +5719,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -6636,11 +5775,11 @@
    "부품": [
     {
      "종류": "Helper Text",
-     "수": 439
+     "수": 440
     },
     {
      "종류": "Button",
-     "수": 84
+     "수": 83
     },
     {
      "종류": "comp.list.table",
@@ -6659,27 +5798,21 @@
      "수": 2
     },
     {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
      "종류": "comp.confirm.footer",
      "수": 2
     },
     {
      "종류": "Text Button",
-     "수": 1
+     "수": 2
     }
    ]
   },
   "라벨링": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-013",
     "ab-com-024",
-    "ab-dat-001",
-    "ab-dat-002",
-    "ab-dat-004",
-    "ab-dat-006",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
@@ -6752,6 +5885,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -6777,6 +5911,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -6809,67 +5944,54 @@
     "ab-dpl-024",
     "ab-dpl-025",
     "ab-dpl-032",
-    "ab-dsh-003",
-    "ab-rag-006",
+    "ab-dsh-001",
     "ab-set-002",
     "ab-set-003"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Tab",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Text Button",
-     "수": 536
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 82
+     "수": 537
     },
     {
      "종류": "Meta Text",
-     "수": 80
+     "수": 103
     },
     {
-     "종류": "Icon Button",
-     "수": 40
+     "종류": "Link",
+     "수": 60
     },
     {
      "종류": "Helper Text",
-     "수": 36
+     "수": 35
     },
     {
-     "종류": "Label",
-     "수": 20
+     "종류": "Icon Button",
+     "수": 24
     },
     {
-     "종류": "Tree Item",
-     "수": 19
-    },
-    {
-     "종류": "comp.tree.item",
-     "수": 10
-    },
-    {
-     "종류": "Card Body",
-     "수": 7
-    },
-    {
-     "종류": "Description",
-     "수": 7
-    },
-    {
-     "종류": "Button",
-     "수": 6
+     "종류": "comp.form.field",
+     "수": 17
     },
     {
      "종류": "Value",
-     "수": 5
+     "수": 7
+    },
+    {
+     "종류": "comp.list.card",
+     "수": 6
+    },
+    {
+     "종류": "Card Body",
+     "수": 6
     },
     {
      "종류": "Table Header",
@@ -6880,6 +6002,10 @@
      "수": 5
     },
     {
+     "종류": "Button",
+     "수": 4
+    },
+    {
      "종류": "Heading",
      "수": 1
     }
@@ -6887,7 +6013,13 @@
   },
   "검수": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-013",
+    "ab-com-024",
+    "ab-dpl-001",
+    "ab-dpl-002",
+    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -6957,6 +6089,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -6982,6 +6115,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -7020,11 +6154,7 @@
     "ab-dpl-030",
     "ab-dpl-031",
     "ab-dpl-032",
-    "ab-dpl-033",
-    "ab-dpl-034",
-    "ab-dpl-035",
-    "ab-dpl-036",
-    "ab-dpl-037",
+    "ab-dsh-001",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -7034,63 +6164,55 @@
    "부품": [
     {
      "종류": "Tab",
-     "수": 637
+     "수": 636
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 622
+     "수": 628
     },
     {
-     "종류": "Radio Group",
-     "수": 54
+     "종류": "Description",
+     "수": 61
+    },
+    {
+     "종류": "Card Body",
+     "수": 53
     },
     {
      "종류": "Helper Text",
      "수": 29
     },
     {
-     "종류": "Label",
-     "수": 25
+     "종류": "Link",
+     "수": 28
     },
     {
      "종류": "Table Header",
-     "수": 20
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 18
-    },
-    {
-     "종류": "Card Body",
-     "수": 12
-    },
-    {
-     "종류": "Description",
-     "수": 12
+     "수": 19
     },
     {
      "종류": "comp.list.table",
      "수": 8
     },
     {
-     "종류": "Text Button",
-     "수": 7
-    },
-    {
      "종류": "Value",
      "수": 7
     },
     {
-     "종류": "Button",
+     "종류": "Text Button",
      "수": 6
     },
     {
-     "종류": "comp.labeling-review-mark",
-     "수": 5
+     "종류": "Label",
+     "수": 6
     },
     {
      "종류": "Switch",
      "수": 5
+    },
+    {
+     "종류": "Button",
+     "수": 4
     }
    ]
   },
@@ -7102,7 +6224,7 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 6
+     "수": 8
     }
    ]
   },
@@ -7113,11 +6235,15 @@
   },
   "파운데이션 모델": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-020",
+    "ab-dsh-001",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
     "ab-job-005",
+    "ab-ntf-007",
     "ab-rpt-002",
     "ab-srv-001",
     "ab-srv-002",
@@ -7125,39 +6251,39 @@
    ],
    "부품": [
     {
-     "종류": "comp.detail.tabs",
-     "수": 16
-    },
-    {
-     "종류": "Tab",
-     "수": 16
-    },
-    {
-     "종류": "Button",
-     "수": 8
+     "종류": "Link",
+     "수": 55
     },
     {
      "종류": "Card Body",
-     "수": 7
+     "수": 11
     },
     {
      "종류": "Description",
-     "수": 7
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 4
+     "수": 11
     },
     {
      "종류": "Heading",
-     "수": 2
+     "수": 9
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 3
     },
     {
      "종류": "Icon Button",
-     "수": 2
+     "수": 3
     },
     {
      "종류": "comp.list.table",
+     "수": 1
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 1
+    },
+    {
+     "종류": "Value",
      "수": 1
     }
    ],
@@ -7210,10 +6336,6 @@
      "수": 6
     },
     {
-     "종류": "Tag",
-     "수": 6
-    },
-    {
      "종류": "Table Header",
      "수": 2
     }
@@ -7259,7 +6381,26 @@
   },
   "체크포인트": {
    "화면": [
+    "ab-com-002",
+    "ab-com-003",
     "ab-com-010",
+    "ab-com-014",
+    "ab-com-015",
+    "ab-com-016",
+    "ab-com-021",
+    "ab-com-026",
+    "ab-dat-001",
+    "ab-dat-002",
+    "ab-dat-003",
+    "ab-dat-004",
+    "ab-dat-005",
+    "ab-dat-006",
+    "ab-dat-007",
+    "ab-dat-008",
+    "ab-dat-009",
+    "ab-dat-010",
+    "ab-dat-011",
+    "ab-dat-012",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -7269,6 +6410,10 @@
     "ab-ftm-022"
    ],
    "부품": [
+    {
+     "종류": "Legend",
+     "수": 49
+    },
     {
      "종류": "Card Body",
      "수": 6
@@ -7306,12 +6451,14 @@
   "커밋": {
    "화면": [
     "ab-com-004",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-008",
     "ab-com-010",
     "ab-com-020",
     "ab-com-022",
     "ab-com-025",
-    "ab-dsh-003",
+    "ab-dsh-001",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -7338,6 +6485,7 @@
     "ab-srv-002",
     "ab-srv-003",
     "ab-srv-020",
+    "ab-srv-027",
     "ab-wfl-049"
    ],
    "부품": [
@@ -7358,39 +6506,47 @@
      "수": 38
     },
     {
-     "종류": "Icon Button",
-     "수": 32
-    },
-    {
      "종류": "Card Body",
-     "수": 27
+     "수": 34
     },
     {
      "종류": "Description",
-     "수": 27
+     "수": 34
+    },
+    {
+     "종류": "Icon Button",
+     "수": 32
     },
     {
      "종류": "Table Header",
      "수": 25
     },
     {
-     "종류": "Label",
-     "수": 15
+     "종류": "comp.form.field",
+     "수": 16
     },
     {
-     "종류": "comp.form.field",
-     "수": 15
+     "종류": "Label",
+     "수": 14
+    },
+    {
+     "종류": "Link",
+     "수": 8
     },
     {
      "종류": "Heading",
      "수": 8
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 4
+     "종류": "Text Field",
+     "수": 5
     },
     {
      "종류": "comp.list.table",
+     "수": 5
+    },
+    {
+     "종류": "comp.pane.meta",
      "수": 4
     },
     {
@@ -7398,23 +6554,15 @@
      "수": 3
     },
     {
-     "종류": "Text Area",
-     "수": 3
-    },
-    {
-     "종류": "Text Field",
-     "수": 2
-    },
-    {
      "종류": "comp.detail.back",
      "수": 2
     },
     {
-     "종류": "부가 정보",
-     "수": 2
+     "종류": "comp.form.footer",
+     "수": 1
     },
     {
-     "종류": "comp.form.footer",
+     "종류": "Text Area",
      "수": 1
     }
    ]
@@ -7423,13 +6571,16 @@
    "화면": [
     "ab-ftm-005",
     "ab-ftm-007",
+    "ab-ftm-009",
+    "ab-ftm-012",
     "ab-ftm-013",
+    "ab-ftm-014",
     "ab-ftm-015"
    ],
    "부품": [
     {
      "종류": "Tag",
-     "수": 4
+     "수": 10
     }
    ]
   },
@@ -7468,7 +6619,6 @@
    "화면": [
     "ab-com-008",
     "ab-com-010",
-    "ab-com-017",
     "ab-com-020",
     "ab-com-022",
     "ab-crd-001",
@@ -7476,89 +6626,26 @@
     "ab-crd-005",
     "ab-dpl-004-02",
     "ab-dpl-004-02-01",
-    "ab-dpl-004-03",
-    "ab-dpl-004-03-04",
     "ab-dpl-004-04-03",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
-    "ab-dpl-004-07-05",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
     "ab-ftm-004",
     "ab-ftm-005",
     "ab-ftm-006",
-    "ab-rag-004",
-    "ab-rag-005",
-    "ab-rag-006",
-    "ab-rag-007",
-    "ab-rag-008",
-    "ab-rag-009",
-    "ab-rag-010",
-    "ab-rag-011",
     "ab-rag-012",
     "ab-rag-013",
     "ab-rag-014",
-    "ab-rag-015",
-    "ab-rag-016",
-    "ab-rag-018",
-    "ab-rag-019",
-    "ab-rag-020",
-    "ab-rag-021",
-    "ab-rag-022",
-    "ab-rag-023",
-    "ab-rag-024",
-    "ab-rag-025",
-    "ab-rag-026",
-    "ab-rag-027",
-    "ab-rag-028",
-    "ab-rag-029",
-    "ab-rag-030",
-    "ab-rag-036",
-    "ab-rag-037",
-    "ab-rag-038",
-    "ab-rag-039",
-    "ab-rag-040",
-    "ab-rag-041",
-    "ab-rag-042",
-    "ab-rag-043",
-    "ab-rag-044",
-    "ab-rag-045",
-    "ab-rag-046",
-    "ab-rag-047",
-    "ab-rag-048",
-    "ab-rag-049",
-    "ab-rag-050",
-    "ab-rag-051",
     "ab-srv-001",
     "ab-srv-002",
     "ab-srv-003",
-    "ab-srv-009",
     "ab-srv-018",
     "ab-srv-019",
     "ab-srv-020",
-    "ab-srv-021",
-    "ab-srv-022",
-    "ab-srv-024",
-    "ab-srv-025",
-    "ab-srv-026",
-    "ab-srv-027",
-    "ab-srv-028",
-    "ab-srv-029",
-    "ab-srv-030",
-    "ab-srv-031",
-    "ab-svc-002",
-    "ab-wfl-004-03",
-    "ab-wfl-004-07",
-    "ab-wfl-004-08",
     "ab-wfl-005",
     "ab-wfl-006",
     "ab-wfl-007",
     "ab-wfl-008",
-    "ab-wfl-011",
-    "ab-wfl-012",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -7583,7 +6670,7 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 331
+     "수": 292
     },
     {
      "종류": "Card Body",
@@ -7591,19 +6678,11 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 97
-    },
-    {
-     "종류": "Button",
-     "수": 86
-    },
-    {
-     "종류": "rag.settings.model",
-     "수": 55
+     "수": 65
     },
     {
      "종류": "Table Header",
-     "수": 36
+     "수": 35
     },
     {
      "종류": "Icon Button",
@@ -7614,24 +6693,20 @@
      "수": 27
     },
     {
-     "종류": "rag.settings.models",
-     "수": 26
-    },
-    {
      "종류": "comp.list.table",
      "수": 26
     },
     {
-     "종류": "Text Button",
-     "수": 25
+     "종류": "Button",
+     "수": 18
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 11
+     "종류": "Text Button",
+     "수": 9
     },
     {
      "종류": "comp.pane.meta",
-     "수": 8
+     "수": 6
     }
    ]
   },
@@ -7673,7 +6748,7 @@
     },
     {
      "종류": "Table Header",
-     "수": 10
+     "수": 9
     },
     {
      "종류": "comp.form.field",
@@ -7683,54 +6758,43 @@
   },
   "모델 배포": {
    "화면": [
-    "ab-com-001",
     "ab-com-005",
     "ab-com-006",
     "ab-com-020",
     "ab-com-022",
-    "ab-com-023",
     "ab-com-024",
-    "ab-com-030",
     "ab-crd-001",
     "ab-crd-002",
     "ab-crd-003",
     "ab-crd-005",
+    "ab-dpl-004-02-59",
+    "ab-dpl-004-03-01",
+    "ab-dpl-004-03-02",
+    "ab-dpl-004-03-03",
+    "ab-dpl-004-03-04",
+    "ab-dpl-004-03-05",
+    "ab-dpl-004-03-06",
+    "ab-dpl-004-03-07",
+    "ab-dpl-004-03-08",
+    "ab-dpl-004-03-10",
+    "ab-dpl-004-03-11",
+    "ab-dpl-004-03-12",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
-    "ab-ftm-001",
-    "ab-ftm-002",
-    "ab-ftm-003",
     "ab-ftm-018",
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
     "ab-job-002",
     "ab-job-003",
+    "ab-job-004",
     "ab-ntf-001",
-    "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
     "ab-ntf-008",
     "ab-ntf-009",
-    "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
-    "ab-ntf-013",
-    "ab-ntf-014",
     "ab-ntf-015",
-    "ab-ntf-016",
     "ab-ntf-017",
-    "ab-ntf-018",
     "ab-ntf-019",
     "ab-rag-012",
     "ab-rag-013",
@@ -7739,7 +6803,6 @@
     "ab-srv-001",
     "ab-srv-002",
     "ab-srv-003",
-    "ab-srv-005",
     "ab-srv-009",
     "ab-srv-019",
     "ab-srv-020",
@@ -7750,9 +6813,6 @@
     "ab-srv-026",
     "ab-srv-027",
     "ab-srv-028",
-    "ab-srv-029",
-    "ab-srv-030",
-    "ab-srv-031",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -7797,59 +6857,59 @@
    ],
    "부품": [
     {
-     "종류": "comp.list.table",
-     "수": 53
+     "종류": "Link",
+     "수": 84
     },
     {
-     "종류": "Heading",
-     "수": 46
+     "종류": "Select",
+     "수": 74
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 63
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 54
     },
     {
      "종류": "Label",
-     "수": 45
-    },
-    {
-     "종류": "Text Button",
      "수": 43
     },
     {
-     "종류": "Tab",
-     "수": 35
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 23
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 18
+     "종류": "Heading",
+     "수": 34
     },
     {
      "종류": "Button",
-     "수": 18
+     "수": 20
     },
     {
      "종류": "Search Field",
      "수": 18
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 18
-    },
-    {
      "종류": "Table Header",
-     "수": 17
+     "수": 16
     },
     {
-     "종류": "Select",
+     "종류": "comp.pane.stat",
      "수": 15
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "Tab",
+     "수": 12
+    },
+    {
+     "종류": "comp.pane.meta",
      "수": 7
     },
     {
      "종류": "Value",
+     "수": 6
+    },
+    {
+     "종류": "comp.notice.line",
      "수": 6
     },
     {
@@ -7861,32 +6921,28 @@
      "수": 6
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 3
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 3
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 3
-    },
-    {
      "종류": "Icon Button",
      "수": 3
+    },
+    {
+     "종류": "comp.state.empty",
+     "수": 1
     }
    ],
    "좌측메뉴": true
   },
   "엔드포인트": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-020",
+    "ab-dsh-001",
     "ab-srv-001",
     "ab-srv-002",
     "ab-srv-003",
     "ab-srv-020",
     "ab-tol-002",
+    "ab-tol-007",
     "ab-wfl-025",
     "ab-wfl-026",
     "ab-wfl-027"
@@ -7894,7 +6950,7 @@
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 16
+     "수": 19
     },
     {
      "종류": "Radio Group",
@@ -7902,30 +6958,34 @@
     },
     {
      "종류": "Label",
-     "수": 11
+     "수": 13
     },
     {
      "종류": "Description",
-     "수": 8
+     "수": 12
     },
     {
      "종류": "Card Body",
-     "수": 7
+     "수": 11
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 3
+     "종류": "Button",
+     "수": 5
+    },
+    {
+     "종류": "Link",
+     "수": 4
+    },
+    {
+     "종류": "comp.notice.line",
+     "수": 4
     },
     {
      "종류": "Value",
      "수": 3
     },
     {
-     "종류": "comp.notice.line",
-     "수": 2
-    },
-    {
-     "종류": "Button",
+     "종류": "comp.pane.meta",
      "수": 2
     },
     {
@@ -7935,39 +6995,43 @@
    ]
   },
   "추론 엔진": {
-   "화면": [],
-   "부품": [],
-   "못찾음": true
+   "화면": [
+    "ab-srv-005"
+   ],
+   "부품": [
+    {
+     "종류": "comp.form.field",
+     "수": 4
+    },
+    {
+     "종류": "Label",
+     "수": 4
+    }
+   ]
   },
   "레플리카": {
    "화면": [
-    "ab-com-009",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-017",
     "ab-com-018",
-    "ab-com-019",
     "ab-com-028",
-    "ab-com-029",
+    "ab-dsh-001",
     "ab-ntf-009",
     "ab-ntf-015",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
-    "ab-rag-031",
     "ab-rag-033",
     "ab-rag-034",
     "ab-rag-035",
     "ab-rag-036",
-    "ab-rag-039",
     "ab-srv-004",
     "ab-srv-005",
-    "ab-srv-006",
-    "ab-srv-007",
     "ab-srv-008",
     "ab-srv-018",
     "ab-srv-019",
     "ab-srv-020",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -7992,49 +7056,37 @@
     "ab-svc-030",
     "ab-svc-031",
     "ab-svc-032",
-    "ab-tol-003",
     "ab-tol-004",
     "ab-tol-005",
     "ab-tol-006",
     "ab-tol-007",
     "ab-tol-009",
-    "ab-tol-010",
-    "ab-tol-011",
-    "ab-tol-012",
     "ab-tol-013"
    ],
    "부품": [
     {
      "종류": "Value",
-     "수": 120
+     "수": 118
+    },
+    {
+     "종류": "Link",
+     "수": 72
     },
     {
      "종류": "Label",
-     "수": 59
+     "수": 56
     },
     {
      "종류": "comp.form.field",
-     "수": 29
-    },
-    {
-     "종류": "Heading",
-     "수": 23
+     "수": 24
     },
     {
      "종류": "Select",
      "수": 15
     },
     {
-     "종류": "토글 줄",
-     "수": 14
-    },
-    {
-     "종류": "토글 설명",
-     "수": 14
-    },
-    {
      "종류": "comp.pane.meta",
-     "수": 9
+     "수": 14
     },
     {
      "종류": "Card Body",
@@ -8045,23 +7097,7 @@
      "수": 8
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 4
-    },
-    {
-     "종류": "comp.run.resource",
-     "수": 3
-    },
-    {
      "종류": "Text Area",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "부가 정보",
      "수": 2
     }
    ]
@@ -8145,8 +7181,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -8185,11 +7219,11 @@
    "부품": [
     {
      "종류": "Switch",
-     "수": 214
+     "수": 206
     },
     {
      "종류": "Icon Button",
-     "수": 214
+     "수": 206
     },
     {
      "종류": "Value",
@@ -8197,118 +7231,64 @@
     },
     {
      "종류": "Label",
-     "수": 26
+     "수": 27
     },
     {
      "종류": "comp.form.field",
-     "수": 14
-    },
-    {
-     "종류": "토글 줄",
-     "수": 13
-    },
-    {
-     "종류": "Heading",
-     "수": 8
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 4
+     "수": 15
     },
     {
      "종류": "comp.pane.meta",
-     "수": 4
+     "수": 8
+    },
+    {
+     "종류": "Heading",
+     "수": 7
     },
     {
      "종류": "Helper Text",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
      "수": 2
     }
    ]
   },
   "롤링 업데이트": {
    "화면": [
-    "ab-com-009",
-    "ab-com-018",
-    "ab-com-019",
-    "ab-com-028",
-    "ab-com-029",
-    "ab-srv-004",
     "ab-srv-005",
-    "ab-srv-006",
-    "ab-srv-007",
-    "ab-srv-008",
-    "ab-srv-009",
-    "ab-srv-017",
     "ab-srv-018",
     "ab-srv-019",
-    "ab-srv-020",
-    "ab-srv-021",
-    "ab-srv-022",
-    "ab-srv-023",
-    "ab-srv-024",
-    "ab-srv-025",
-    "ab-srv-026",
-    "ab-srv-027",
-    "ab-srv-028",
-    "ab-srv-029",
-    "ab-srv-030",
-    "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033"
+    "ab-srv-020"
    ],
    "부품": [
     {
-     "종류": "Switch",
-     "수": 69
-    },
-    {
-     "종류": "Icon Button",
-     "수": 69
-    },
-    {
      "종류": "Label",
-     "수": 10
+     "수": 13
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 4
     },
     {
      "종류": "comp.pane.meta",
      "수": 4
-    },
-    {
-     "종류": "Heading",
-     "수": 1
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 1
-    },
-    {
-     "종류": "토글 줄",
-     "수": 1
     }
    ]
   },
   "상용 API": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
-    "ab-com-015",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-020",
+    "ab-com-024",
     "ab-com-027",
-    "ab-dpl-014",
+    "ab-dpl-001",
+    "ab-dpl-002",
+    "ab-dpl-003",
     "ab-dpl-019",
-    "ab-dpl-027",
-    "ab-dpl-028",
-    "ab-dpl-029",
     "ab-dsh-001",
-    "ab-dsh-003",
+    "ab-hom-001",
+    "ab-ntf-001",
+    "ab-ntf-002",
+    "ab-ntf-010",
     "ab-ntf-011",
     "ab-rag-022",
     "ab-rag-023",
@@ -8334,32 +7314,35 @@
     "ab-srv-008",
     "ab-srv-020",
     "ab-svc-018",
-    "ab-svc-024",
+    "ab-svc-019",
     "ab-svc-027",
     "ab-svc-030",
     "ab-wfl-001",
     "ab-wfl-002",
     "ab-wfl-003",
     "ab-wfl-009",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
      "종류": "Card Body",
-     "수": 69
-    },
-    {
-     "종류": "Title",
-     "수": 69
+     "수": 43
     },
     {
      "종류": "Description",
-     "수": 69
+     "수": 43
+    },
+    {
+     "종류": "Link",
+     "수": 38
+    },
+    {
+     "종류": "Title",
+     "수": 36
     },
     {
      "종류": "Label",
-     "수": 37
+     "수": 29
     },
     {
      "종류": "comp.form.field",
@@ -8370,31 +7353,27 @@
      "수": 14
     },
     {
-     "종류": "Value",
-     "수": 9
+     "종류": "Button",
+     "수": 12
+    },
+    {
+     "종류": "Meta Text",
+     "수": 11
     },
     {
      "종류": "Heading",
-     "수": 9
-    },
-    {
-     "종류": "Stat Label",
      "수": 8
     },
     {
-     "종류": "Button",
-     "수": 6
+     "종류": "Value",
+     "수": 8
     },
     {
      "종류": "comp.pane.meta",
      "수": 5
     },
     {
-     "종류": "Meta Text",
-     "수": 4
-    },
-    {
-     "종류": "comp.labeling-auto-model",
+     "종류": "Stat Label",
      "수": 4
     },
     {
@@ -8406,23 +7385,15 @@
      "수": 3
     },
     {
-     "종류": "Text Area",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
      "종류": "지표 값",
      "수": 1
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "Text Field",
      "수": 1
     },
     {
-     "종류": "Text Field",
+     "종류": "Text Area",
      "수": 1
     }
    ]
@@ -8435,6 +7406,8 @@
     "ab-srv-010",
     "ab-srv-011",
     "ab-srv-012",
+    "ab-srv-014",
+    "ab-srv-015",
     "ab-srv-021",
     "ab-srv-022",
     "ab-srv-023",
@@ -8450,59 +7423,47 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 40
+     "수": 36
     },
     {
      "종류": "comp.notice.line",
-     "수": 23
+     "수": 22
     },
     {
      "종류": "Button",
-     "수": 21
+     "수": 20
     },
     {
      "종류": "comp.pane.stat",
-     "수": 18
+     "수": 15
     },
     {
      "종류": "Tree Item",
-     "수": 10
+     "수": 12
     },
     {
      "종류": "Value",
-     "수": 8
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 7
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 7
-    },
-    {
-     "종류": "comp.tree.item",
-     "수": 5
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 3
-    },
-    {
-     "종류": "부가 정보",
-     "수": 2
-    },
-    {
-     "종류": "Helper Text",
-     "수": 1
+     "수": 9
     },
     {
      "종류": "comp.pane.meta",
-     "수": 1
+     "수": 6
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 6
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 6
+    },
+    {
+     "종류": "Helper Text",
+     "수": 4
     },
     {
      "종류": "comp.run.progress",
-     "수": 1
+     "수": 2
     },
     {
      "종류": "Text Area",
@@ -8517,39 +7478,11 @@
   },
   "리더보드": {
    "화면": [
-    "ab-com-001",
     "ab-com-005",
     "ab-com-006",
-    "ab-com-023",
-    "ab-com-024",
-    "ab-com-030",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
-    "ab-dsh-009",
-    "ab-ntf-001",
-    "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
-    "ab-ntf-009",
-    "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
-    "ab-ntf-013",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
     "ab-ntf-019",
     "ab-set-002",
     "ab-set-003",
@@ -8575,16 +7508,16 @@
    ],
    "부품": [
     {
-     "종류": "Heading",
-     "수": 65
-    },
-    {
      "종류": "Button",
      "수": 24
     },
     {
-     "종류": "comp.notice.line",
+     "종류": "Heading",
      "수": 21
+    },
+    {
+     "종류": "comp.notice.line",
+     "수": 20
     },
     {
      "종류": "Table Header",
@@ -8603,43 +7536,29 @@
      "수": 5
     },
     {
-     "종류": "주요 메시지",
+     "종류": "Link",
      "수": 4
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 3
     },
     {
      "종류": "Value",
      "수": 3
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 1
     }
    ]
   },
-  "RAG·지식베이스": {
+  "지식베이스": {
    "화면": [
     "ab-com-005",
-    "ab-com-011",
-    "ab-com-012",
-    "ab-com-017",
-    "ab-com-026",
+    "ab-com-006",
+    "ab-com-022",
+    "ab-com-024",
     "ab-com-027",
-    "ab-com-030",
-    "ab-dat-001",
-    "ab-dat-002",
-    "ab-dat-003",
-    "ab-dat-004",
-    "ab-dat-006",
-    "ab-dpl-004-01",
-    "ab-dpl-004-03-04",
+    "ab-dat-008",
+    "ab-dpl-004",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -8647,7 +7566,8 @@
     "ab-dpl-004-07-05",
     "ab-dpl-010",
     "ab-dsh-001",
-    "ab-dsh-003",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-prm-001",
     "ab-prm-002",
     "ab-prm-003",
@@ -8664,20 +7584,18 @@
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
-    "ab-rag-005",
-    "ab-rag-006",
     "ab-rag-014",
     "ab-rag-016",
+    "ab-rag-022",
     "ab-rag-024",
     "ab-rag-030",
     "ab-rag-033",
     "ab-rag-034",
     "ab-rag-035",
-    "ab-rag-036",
     "ab-rag-039",
     "ab-rag-046",
     "ab-rpt-002",
-    "ab-rpt-003",
+    "ab-srv-008",
     "ab-srv-018",
     "ab-srv-019",
     "ab-srv-020",
@@ -8705,7 +7623,6 @@
     "ab-svc-022",
     "ab-svc-023",
     "ab-svc-024",
-    "ab-svc-025",
     "ab-svc-027",
     "ab-svc-028",
     "ab-svc-029",
@@ -8725,116 +7642,107 @@
     "ab-wfl-025",
     "ab-wfl-026",
     "ab-wfl-027",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
-     "종류": "Tab",
-     "수": 48
+     "종류": "Label",
+     "수": 91
     },
     {
-     "종류": "Label",
-     "수": 46
+     "종류": "Tab",
+     "수": 84
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 33
-    },
-    {
-     "종류": "Icon Button",
-     "수": 16
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 16
+     "수": 49
     },
     {
      "종류": "Heading",
-     "수": 14
+     "수": 35
     },
     {
      "종류": "Table Header",
-     "수": 14
+     "수": 33
     },
     {
-     "종류": "comp.tree.item",
-     "수": 13
+     "종류": "Link",
+     "수": 31
     },
     {
-     "종류": "Helper Text",
-     "수": 10
+     "종류": "Value",
+     "수": 29
     },
     {
      "종류": "Button",
-     "수": 7
+     "수": 23
     },
     {
-     "종류": "Card Body",
-     "수": 7
-    },
-    {
-     "종류": "Description",
-     "수": 7
-    },
-    {
-     "종류": "Select",
-     "수": 6
-    },
-    {
-     "종류": "Search Field",
-     "수": 5
+     "종류": "Helper Text",
+     "수": 23
     },
     {
      "종류": "comp.form.field",
+     "수": 17
+    },
+    {
+     "종류": "Select",
+     "수": 17
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 16
+    },
+    {
+     "종류": "Icon Button",
+     "수": 15
+    },
+    {
+     "종류": "Description",
+     "수": 15
+    },
+    {
+     "종류": "Card Body",
+     "수": 13
+    },
+    {
+     "종류": "Search Field",
+     "수": 11
+    },
+    {
+     "종류": "Text Area",
+     "수": 10
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 5
+    },
+    {
+     "종류": "Text Field",
      "수": 5
     },
     {
      "종류": "comp.list.card",
+     "수": 5
+    },
+    {
+     "종류": "Stat Label",
      "수": 4
     },
     {
-     "종류": "Text Area",
-     "수": 3
-    },
-    {
-     "종류": "Value",
-     "수": 3
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 2
-    },
-    {
-     "종류": "문서 구역 제목",
+     "종류": "comp.state.empty",
      "수": 2
     },
     {
      "종류": "comp.pane",
-     "수": 1
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 1
-    },
-    {
-     "종류": "Text Field",
-     "수": 1
-    },
-    {
-     "종류": "부가 정보",
-     "수": 1
-    },
-    {
-     "종류": "Stat Label",
-     "수": 1
+     "수": 2
     }
    ],
    "좌측메뉴": true
   },
-  "Simple RAG": {
+  "Simple": {
    "화면": [
-    "ab-com-017",
+    "ab-prm-002",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -8887,35 +7795,35 @@
    "부품": [
     {
      "종류": "Tag",
-     "수": 46
-    },
-    {
-     "종류": "Meta Text",
-     "수": 21
-    },
-    {
-     "종류": "comp.list.card",
-     "수": 3
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 3
+     "수": 103
     },
     {
      "종류": "Value",
-     "수": 3
+     "수": 65
+    },
+    {
+     "종류": "Card Body",
+     "수": 48
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 9
     },
     {
      "종류": "Radio Group",
+     "수": 4
+    },
+    {
+     "종류": "comp.list.table",
      "수": 2
     },
     {
      "종류": "comp.pane.meta",
-     "수": 1
+     "수": 2
     }
    ]
   },
-  "Graph RAG": {
+  "Graph": {
    "화면": [
     "ab-rag-001",
     "ab-rag-002",
@@ -8927,27 +7835,31 @@
    ],
    "부품": [
     {
-     "종류": "Meta Text",
-     "수": 6
+     "종류": "Card Body",
+     "수": 16
     },
     {
-     "종류": "Tag",
-     "수": 3
+     "종류": "Value",
+     "수": 16
     },
     {
      "종류": "comp.form.field",
-     "수": 2
+     "수": 9
+    },
+    {
+     "종류": "Tag",
+     "수": 5
     },
     {
      "종류": "Radio Group",
-     "수": 2
+     "수": 4
     }
    ]
   },
   "메타데이터": {
    "화면": [
-    "ab-com-017",
     "ab-dpl-004",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -8979,39 +7891,31 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 95
+     "수": 92
     },
     {
      "종류": "comp.list.table",
-     "수": 50
+     "수": 48
     },
     {
      "종류": "Table Header",
-     "수": 50
+     "수": 48
     },
     {
      "종류": "Helper Text",
-     "수": 12
+     "수": 16
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 8
+    },
+    {
+     "종류": "Label",
+     "수": 8
     },
     {
      "종류": "Heading",
      "수": 4
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 2
-    },
-    {
-     "종류": "Label",
-     "수": 2
-    },
-    {
-     "종류": "comp.toggle-row",
-     "수": 1
-    },
-    {
-     "종류": "Switch",
-     "수": 1
     }
    ]
   },
@@ -9022,12 +7926,14 @@
   },
   "임베딩 모델": {
    "화면": [
-    "ab-com-017",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-020",
     "ab-com-024",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
+    "ab-dsh-001",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -9107,23 +8013,27 @@
      "수": 60
     },
     {
-     "종류": "rag.settings.model",
-     "수": 50
+     "종류": "rag.settings.models",
+     "수": 48
     },
     {
-     "종류": "rag.settings.models",
-     "수": 47
+     "종류": "rag.settings.model",
+     "수": 48
     },
     {
      "종류": "Button",
-     "수": 35
-    },
-    {
-     "종류": "Text Button",
-     "수": 18
+     "수": 48
     },
     {
      "종류": "Card Body",
+     "수": 29
+    },
+    {
+     "종류": "Title",
+     "수": 22
+    },
+    {
+     "종류": "Link",
      "수": 15
     },
     {
@@ -9131,30 +8041,29 @@
      "수": 9
     },
     {
-     "종류": "Title",
-     "수": 8
-    },
-    {
      "종류": "Description",
      "수": 7
     },
     {
      "종류": "comp.form.field",
-     "수": 7
+     "수": 4
     },
     {
      "종류": "Heading",
-     "수": 2
+     "수": 3
     },
     {
      "종류": "comp.notice.line",
+     "수": 2
+    },
+    {
+     "종류": "Text Button",
      "수": 1
     }
    ]
   },
   "청킹": {
    "화면": [
-    "ab-com-017",
     "ab-dpl-004-02-20",
     "ab-dpl-016",
     "ab-rag-004",
@@ -9183,21 +8092,24 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 67
+     "수": 63
     },
     {
      "종류": "comp.form.field",
-     "수": 14
+     "수": 13
     },
     {
      "종류": "Value",
+     "수": 1
+    },
+    {
+     "종류": "Label",
      "수": 1
     }
    ]
   },
   "검색 결과 수": {
    "화면": [
-    "ab-com-017",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -9215,9 +8127,6 @@
     "ab-rag-019",
     "ab-rag-020",
     "ab-rag-021",
-    "ab-rag-033",
-    "ab-rag-034",
-    "ab-rag-035",
     "ab-rag-036",
     "ab-rag-037",
     "ab-rag-038",
@@ -9227,21 +8136,16 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 53
-    },
-    {
-     "종류": "Value",
-     "수": 9
+     "수": 49
     },
     {
      "종류": "comp.form.field",
-     "수": 3
+     "수": 2
     }
    ]
   },
   "리랭커": {
    "화면": [
-    "ab-com-017",
     "ab-com-024",
     "ab-dpl-001",
     "ab-dpl-002",
@@ -9256,9 +8160,7 @@
     "ab-rag-011",
     "ab-rag-012",
     "ab-rag-013",
-    "ab-rag-014",
     "ab-rag-015",
-    "ab-rag-016",
     "ab-rag-017",
     "ab-rag-018",
     "ab-rag-019",
@@ -9266,6 +8168,7 @@
     "ab-rag-021",
     "ab-rag-022",
     "ab-rag-023",
+    "ab-rag-025",
     "ab-rag-027",
     "ab-rag-028",
     "ab-rag-030",
@@ -9275,7 +8178,6 @@
     "ab-rag-036",
     "ab-rag-037",
     "ab-rag-038",
-    "ab-rag-039",
     "ab-rag-042",
     "ab-rag-043",
     "ab-rag-044",
@@ -9308,23 +8210,23 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 63
-    },
-    {
-     "종류": "rag.settings.model",
-     "수": 48
+     "수": 61
     },
     {
      "종류": "Button",
-     "수": 23
+     "수": 45
     },
     {
      "종류": "rag.settings.models",
-     "수": 22
+     "수": 43
+    },
+    {
+     "종류": "rag.settings.model",
+     "수": 43
     },
     {
      "종류": "Heading",
-     "수": 15
+     "수": 16
     },
     {
      "종류": "comp.pane.meta",
@@ -9344,7 +8246,7 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 4
+     "수": 3
     },
     {
      "종류": "Text Area",
@@ -9352,13 +8254,23 @@
     },
     {
      "종류": "comp.notice.line",
-     "수": 1
+     "수": 2
+    },
+    {
+     "종류": "Text Field",
+     "수": 2
     }
    ]
   },
   "검색 DB": {
    "화면": [
-    "ab-com-017",
+    "ab-com-005",
+    "ab-com-006",
+    "ab-com-024",
+    "ab-dsh-001",
+    "ab-hom-001",
+    "ab-ntf-001",
+    "ab-prm-002",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -9409,37 +8321,36 @@
     "ab-rag-048",
     "ab-rag-049",
     "ab-rag-050",
-    "ab-rag-051",
-    "ab-svc-002"
+    "ab-rag-051"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 111
+     "수": 108
     },
     {
      "종류": "Tab",
-     "수": 111
-    },
-    {
-     "종류": "Label",
-     "수": 106
+     "수": 108
     },
     {
      "종류": "Helper Text",
      "수": 93
     },
     {
-     "종류": "Card Body",
-     "수": 64
+     "종류": "Meta Text",
+     "수": 72
     },
     {
      "종류": "Heading",
-     "수": 58
+     "수": 56
     },
     {
      "종류": "Button",
-     "수": 45
+     "수": 48
+    },
+    {
+     "종류": "Label",
+     "수": 31
     },
     {
      "종류": "comp.notice.line",
@@ -9447,23 +8358,27 @@
     },
     {
      "종류": "Table Header",
-     "수": 18
+     "수": 21
     },
     {
      "종류": "comp.list.table",
-     "수": 11
+     "수": 13
     },
     {
-     "종류": "부가 정보",
-     "수": 5
+     "종류": "comp.list.card",
+     "수": 8
     },
     {
-     "종류": "주요 메시지",
+     "종류": "Link",
      "수": 4
     },
     {
-     "종류": "comp.form.field",
-     "수": 3
+     "종류": "Text Area",
+     "수": 2
+    },
+    {
+     "종류": "Text Field",
+     "수": 1
     },
     {
      "종류": "comp.detail.section",
@@ -9531,7 +8446,7 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 111
+     "수": 93
     },
     {
      "종류": "Heading",
@@ -9539,7 +8454,7 @@
     },
     {
      "종류": "Tab",
-     "수": 67
+     "수": 66
     },
     {
      "종류": "Button",
@@ -9554,8 +8469,8 @@
      "수": 15
     },
     {
-     "종류": "부가 정보",
-     "수": 5
+     "종류": "Tree Item",
+     "수": 7
     },
     {
      "종류": "Search Field",
@@ -9566,15 +8481,11 @@
      "수": 5
     },
     {
-     "종류": "Tree Item",
-     "수": 5
-    },
-    {
-     "종류": "Text Area",
+     "종류": "Text Field",
      "수": 4
     },
     {
-     "종류": "Text Field",
+     "종류": "Text Area",
      "수": 3
     },
     {
@@ -9592,18 +8503,6 @@
     {
      "종류": "comp.detail.table",
      "수": 2
-    },
-    {
-     "종류": "run.frame",
-     "수": 1
-    },
-    {
-     "종류": "comp.state.running",
-     "수": 1
-    },
-    {
-     "종류": "comp.tree.item",
-     "수": 1
     }
    ]
   },
@@ -9634,7 +8533,7 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 37
+     "수": 36
     },
     {
      "종류": "Table Header",
@@ -9665,9 +8564,9 @@
   "테스트": {
    "화면": [
     "ab-com-005",
-    "ab-com-017",
-    "ab-dpl-004-06",
-    "ab-dpl-004-06-01",
+    "ab-com-011",
+    "ab-com-012",
+    "ab-com-015",
     "ab-dpl-019",
     "ab-ftm-008",
     "ab-ftm-018",
@@ -9691,35 +8590,8 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-svc-001",
-    "ab-svc-002",
-    "ab-svc-003",
-    "ab-svc-004",
-    "ab-svc-005",
-    "ab-svc-006",
-    "ab-svc-007",
-    "ab-svc-008",
-    "ab-svc-009",
-    "ab-svc-010",
-    "ab-svc-011",
     "ab-svc-012",
-    "ab-svc-013",
     "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-016",
-    "ab-svc-017",
-    "ab-svc-025",
-    "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
-    "ab-svc-031",
-    "ab-svc-032",
-    "ab-svc-033",
-    "ab-svc-034",
-    "ab-svc-035",
-    "ab-svc-036",
     "ab-wfl-003",
     "ab-wfl-004",
     "ab-wfl-004-01",
@@ -9740,11 +8612,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -9770,56 +8644,49 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 146
+     "수": 131
     },
     {
      "종류": "Tab",
-     "수": 146
-    },
-    {
-     "종류": "Button",
-     "수": 13
+     "수": 131
     },
     {
      "종류": "comp.pane",
-     "수": 11
+     "수": 18
     },
     {
-     "종류": "Helper Text",
+     "종류": "Button",
+     "수": 17
+    },
+    {
+     "종류": "Table Header",
      "수": 8
     },
     {
-     "종류": "Label",
-     "수": 5
+     "종류": "Helper Text",
+     "수": 7
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 4
     },
     {
      "종류": "Value",
      "수": 4
     },
     {
-     "종류": "Table Header",
-     "수": 4
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 4
-    },
-    {
      "종류": "Heading",
+     "수": 4
+    },
+    {
+     "종류": "Label",
      "수": 3
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 2
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 2
     },
     {
      "종류": "Tree Item",
@@ -9832,23 +8699,22 @@
     {
      "종류": "Text Area",
      "수": 2
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 1
     }
    ]
   },
-  "MCP·도구": {
+  "도구·MCP": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-005",
+    "ab-com-006",
+    "ab-com-022",
+    "ab-com-024",
     "ab-com-027",
     "ab-crd-001",
     "ab-crd-002",
     "ab-dsh-001",
-    "ab-dsh-003",
     "ab-ftm-008",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-prm-001",
     "ab-prm-002",
     "ab-prm-003",
@@ -9887,7 +8753,6 @@
     "ab-svc-022",
     "ab-svc-023",
     "ab-svc-024",
-    "ab-svc-025",
     "ab-svc-027",
     "ab-svc-028",
     "ab-svc-029",
@@ -9896,126 +8761,126 @@
     "ab-svc-032",
     "ab-tol-001",
     "ab-tol-002",
+    "ab-tol-003",
+    "ab-tol-004",
     "ab-tol-005",
     "ab-tol-006",
     "ab-tol-007",
     "ab-tol-009",
     "ab-tol-010",
     "ab-tol-011",
+    "ab-tol-012",
     "ab-tol-013",
     "ab-wfl-004-03",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
+    "ab-wfl-021",
     "ab-wfl-023",
     "ab-wfl-024",
     "ab-wfl-025",
     "ab-wfl-026",
-    "ab-wfl-027",
-    "ab-wfl-035",
-    "ab-wfl-039"
+    "ab-wfl-027"
    ],
    "부품": [
     {
      "종류": "Tab",
-     "수": 45
+     "수": 85
     },
     {
      "종류": "Label",
-     "수": 41
+     "수": 70
+    },
+    {
+     "종류": "Link",
+     "수": 52
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 33
+     "수": 49
     },
     {
      "종류": "Heading",
-     "수": 17
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 16
-    },
-    {
-     "종류": "Table Header",
-     "수": 15
+     "수": 37
     },
     {
      "종류": "Button",
-     "수": 7
+     "수": 34
     },
     {
-     "종류": "Select",
-     "수": 5
+     "종류": "Table Header",
+     "수": 33
     },
     {
      "종류": "Search Field",
-     "수": 5
+     "수": 14
+    },
+    {
+     "종류": "Value",
+     "수": 13
     },
     {
      "종류": "Tag",
+     "수": 11
+    },
+    {
+     "종류": "Select",
+     "수": 9
+    },
+    {
+     "종류": "Description",
+     "수": 9
+    },
+    {
+     "종류": "comp.state.empty",
+     "수": 8
+    },
+    {
+     "종류": "comp.list.card",
+     "수": 8
+    },
+    {
+     "종류": "Card Body",
+     "수": 8
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 5
+    },
+    {
+     "종류": "Text Field",
+     "수": 5
+    },
+    {
+     "종류": "Text Area",
+     "수": 5
+    },
+    {
+     "종류": "Helper Text",
+     "수": 5
+    },
+    {
+     "종류": "Stat Label",
      "수": 4
     },
     {
      "종류": "comp.notice.line",
-     "수": 3
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 3
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 2
-    },
-    {
-     "종류": "문서 구역 제목",
-     "수": 2
-    },
-    {
-     "종류": "Card Body",
-     "수": 2
-    },
-    {
-     "종류": "Description",
-     "수": 2
-    },
-    {
-     "종류": "Value",
-     "수": 2
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 2
-    },
-    {
-     "종류": "Icon Button",
-     "수": 1
-    },
-    {
-     "종류": "Stat Label",
-     "수": 1
-    },
-    {
-     "종류": "Text Field",
-     "수": 1
-    },
-    {
-     "종류": "Text Area",
-     "수": 1
+     "수": 4
     },
     {
      "종류": "comp.pane.meta",
-     "수": 1
+     "수": 4
     },
     {
-     "종류": "부가 정보",
-     "수": 1
+     "종류": "Icon Button",
+     "수": 3
     }
    ],
    "좌측메뉴": true
   },
-  "제공 MCP·도구": {
+  "제공 도구·MCP": {
    "화면": [
+    "ab-tol-004",
     "ab-tol-005",
     "ab-tol-009",
     "ab-tol-010",
@@ -10024,26 +8889,31 @@
    "부품": [
     {
      "종류": "Tag",
-     "수": 4
+     "수": 11
     },
     {
      "종류": "comp.pane.meta",
-     "수": 1
+     "수": 4
     },
     {
      "종류": "Value",
-     "수": 1
+     "수": 4
     }
    ]
   },
-  "커스텀 MCP·도구": {
+  "Custom 도구·MCP": {
    "화면": [],
    "부품": [],
    "못찾음": true
   },
   "MCP 서버": {
    "화면": [
-    "ab-svc-025",
+    "ab-com-005",
+    "ab-com-006",
+    "ab-com-024",
+    "ab-dsh-001",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-tol-002",
     "ab-tol-003",
     "ab-tol-004",
@@ -10052,6 +8922,10 @@
     "ab-wfl-004-03"
    ],
    "부품": [
+    {
+     "종류": "Link",
+     "수": 28
+    },
     {
      "종류": "Tag",
      "수": 18
@@ -10073,14 +8947,13 @@
      "수": 7
     },
     {
-     "종류": "문서 구역 제목",
-     "수": 1
+     "종류": "Button",
+     "수": 6
     }
    ]
   },
   "REST API": {
    "화면": [
-    "ab-svc-025",
     "ab-tol-002",
     "ab-tol-006",
     "ab-tol-007",
@@ -10108,10 +8981,6 @@
     {
      "종류": "Value",
      "수": 4
-    },
-    {
-     "종류": "문서 구역 제목",
-     "수": 1
     }
    ]
   },
@@ -10123,7 +8992,6 @@
     "ab-svc-019",
     "ab-svc-021",
     "ab-svc-022",
-    "ab-svc-024",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -10132,25 +9000,17 @@
     "ab-tol-006",
     "ab-tol-007",
     "ab-tol-008",
-    "ab-tol-009",
-    "ab-tol-010",
-    "ab-tol-011",
-    "ab-tol-012",
     "ab-tol-013",
     "ab-wfl-004-03"
    ],
    "부품": [
     {
      "종류": "Label",
-     "수": 105
+     "수": 104
     },
     {
      "종류": "Card Body",
-     "수": 98
-    },
-    {
-     "종류": "Table Header",
-     "수": 22
+     "수": 92
     },
     {
      "종류": "Heading",
@@ -10161,19 +9021,11 @@
      "수": 15
     },
     {
+     "종류": "Table Header",
+     "수": 14
+    },
+    {
      "종류": "comp.list.table",
-     "수": 11
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 4
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 4
-    },
-    {
-     "종류": "부가 정보",
      "수": 4
     },
     {
@@ -10181,15 +9033,11 @@
      "수": 4
     },
     {
-     "종류": "comp.form.add-row",
-     "수": 3
+     "종류": "comp.notice.line",
+     "수": 1
     },
     {
-     "종류": "comp.list.card",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
+     "종류": "comp.form.field",
      "수": 1
     },
     {
@@ -10205,17 +9053,14 @@
   "에이전트": {
    "화면": [
     "ab-com-005",
-    "ab-com-011",
+    "ab-com-006",
     "ab-com-012",
-    "ab-com-015",
     "ab-com-020",
     "ab-com-022",
-    "ab-com-030",
-    "ab-crd-001",
-    "ab-crd-002",
+    "ab-com-024",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-ntf-006",
     "ab-ntf-014",
     "ab-prm-001",
@@ -10237,7 +9082,6 @@
     "ab-rag-034",
     "ab-rag-035",
     "ab-rag-037",
-    "ab-rag-039",
     "ab-rpt-002",
     "ab-srv-001",
     "ab-srv-002",
@@ -10275,7 +9119,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -10283,7 +9126,6 @@
     "ab-tol-005",
     "ab-tol-006",
     "ab-tol-007",
-    "ab-tol-012",
     "ab-tol-013",
     "ab-wfl-001",
     "ab-wfl-002",
@@ -10303,8 +9145,7 @@
     "ab-wfl-011",
     "ab-wfl-012",
     "ab-wfl-013",
-    "ab-wfl-014",
-    "ab-wfl-018",
+    "ab-wfl-015",
     "ab-wfl-022",
     "ab-wfl-024",
     "ab-wfl-025",
@@ -10319,103 +9160,87 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 191
-    },
-    {
-     "종류": "Heading",
-     "수": 122
+     "수": 188
     },
     {
      "종류": "Card Body",
-     "수": 103
+     "수": 114
+    },
+    {
+     "종류": "Heading",
+     "수": 108
     },
     {
      "종류": "Table Header",
-     "수": 95
+     "수": 93
     },
     {
      "종류": "comp.list.table",
-     "수": 66
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 58
+     "수": 64
     },
     {
      "종류": "Select",
-     "수": 53
+     "수": 45
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 39
     },
     {
      "종류": "Button",
-     "수": 33
+     "수": 28
     },
     {
-     "종류": "comp.state.empty",
-     "수": 26
+     "종류": "Text Button",
+     "수": 25
     },
     {
-     "종류": "Tab",
-     "수": 22
+     "종류": "Description",
+     "수": 23
     },
     {
      "종류": "Value",
-     "수": 21
+     "수": 23
     },
     {
      "종류": "Helper Text",
      "수": 21
     },
     {
-     "종류": "comp.form.field",
+     "종류": "comp.state.empty",
+     "수": 21
+    },
+    {
+     "종류": "Tab",
      "수": 19
     },
     {
-     "종류": "Search Field",
-     "수": 16
+     "종류": "comp.form.field",
+     "수": 14
     },
     {
-     "종류": "comp.notice.line",
-     "수": 15
-    },
-    {
-     "종류": "Text Button",
-     "수": 13
-    },
-    {
-     "종류": "Description",
+     "종류": "Link",
      "수": 12
     },
     {
-     "종류": "부가 정보",
+     "종류": "comp.list.card",
      "수": 11
     },
     {
      "종류": "Text Area",
-     "수": 10
-    },
-    {
-     "종류": "comp.list.card",
      "수": 9
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 6
+     "종류": "comp.notice.line",
+     "수": 8
+    },
+    {
+     "종류": "Search Field",
+     "수": 8
     },
     {
      "종류": "Text Field",
      "수": 6
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 4
-    },
-    {
-     "종류": "문서 구역 제목",
-     "수": 4
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 3
     },
     {
      "종류": "Icon Button",
@@ -10424,10 +9249,6 @@
     {
      "종류": "Radio Group",
      "수": 3
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 1
     },
     {
      "종류": "comp.form.footer",
@@ -10468,15 +9289,15 @@
    "부품": [
     {
      "종류": "Card Body",
-     "수": 4
+     "수": 11
     },
     {
      "종류": "Description",
-     "수": 4
+     "수": 11
     }
    ]
   },
-  "빌트인 에이전트": {
+  "Built-in 에이전트": {
    "화면": [
     "ab-wfl-010",
     "ab-wfl-025",
@@ -10485,15 +9306,15 @@
    "부품": [
     {
      "종류": "comp.pane.meta",
-     "수": 2
+     "수": 7
     },
     {
      "종류": "Value",
-     "수": 2
+     "수": 7
     },
     {
      "종류": "Heading",
-     "수": 1
+     "수": 2
     }
    ]
   },
@@ -10502,20 +9323,25 @@
     "ab-wfl-004-07",
     "ab-wfl-010",
     "ab-wfl-016",
+    "ab-wfl-035",
     "ab-wfl-049"
    ],
    "부품": [
+    {
+     "종류": "Tree Item",
+     "수": 5
+    },
     {
      "종류": "comp.form.field",
      "수": 4
     },
     {
-     "종류": "Tree Item",
-     "수": 4
-    },
-    {
      "종류": "comp.pane.stat",
      "수": 3
+    },
+    {
+     "종류": "Text Field",
+     "수": 1
     }
    ]
   },
@@ -10532,8 +9358,6 @@
   },
   "외부 에이전트": {
    "화면": [
-    "ab-crd-001",
-    "ab-crd-002",
     "ab-wfl-004",
     "ab-wfl-004-06",
     "ab-wfl-005",
@@ -10549,10 +9373,6 @@
     {
      "종류": "Helper Text",
      "수": 17
-    },
-    {
-     "종류": "Tab",
-     "수": 2
     },
     {
      "종류": "comp.pane.meta",
@@ -10586,22 +9406,20 @@
   },
   "사용자 검토 노드": {
    "화면": [
-    "ab-com-015",
     "ab-wfl-001",
     "ab-wfl-002",
     "ab-wfl-004",
     "ab-wfl-025",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
      "종류": "Description",
-     "수": 14
+     "수": 6
     },
     {
      "종류": "Card Body",
-     "수": 13
+     "수": 5
     },
     {
      "종류": "Text Button",
@@ -10619,6 +9437,7 @@
   },
   "프롬프트": {
    "화면": [
+    "ab-dpl-004-03-10",
     "ab-wfl-004",
     "ab-wfl-004-01",
     "ab-wfl-004-02",
@@ -10661,11 +9480,11 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 18
+     "수": 20
     },
     {
      "종류": "Label",
-     "수": 18
+     "수": 20
     },
     {
      "종류": "Tab",
@@ -10677,7 +9496,7 @@
     },
     {
      "종류": "Tree Item",
-     "수": 3
+     "수": 5
     },
     {
      "종류": "Heading",
@@ -10697,7 +9516,6 @@
   },
   "배포 회차": {
    "화면": [
-    "ab-com-015",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -10750,11 +9568,11 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 214
+     "수": 94
     },
     {
      "종류": "Card Body",
-     "수": 178
+     "수": 70
     },
     {
      "종류": "Table Header",
@@ -10770,7 +9588,7 @@
     },
     {
      "종류": "comp.pane.meta",
-     "수": 10
+     "수": 12
     },
     {
      "종류": "comp.form.field",
@@ -10779,34 +9597,20 @@
     {
      "종류": "comp.notice.line",
      "수": 4
-    },
-    {
-     "종류": "부가 정보",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 2
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 1
     }
    ]
   },
   "테스트 권한": {
    "화면": [
     "ab-wfl-013",
-    "ab-wfl-014"
+    "ab-wfl-014",
+    "ab-wfl-015",
+    "ab-wfl-021"
    ],
    "부품": [
     {
      "종류": "Button",
-     "수": 7
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 4
+     "수": 11
     },
     {
      "종류": "Heading",
@@ -10814,25 +9618,16 @@
     }
    ]
   },
-  "MCP·도구 연동": {
-   "화면": [
-    "ab-wfl-013",
-    "ab-wfl-014"
-   ],
-   "부품": [
-    {
-     "종류": "Button",
-     "수": 2
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 1
-    }
-   ]
+  "도구 연동": {
+   "화면": [],
+   "부품": [],
+   "못찾음": true
   },
   "보안 평가": {
    "화면": [
     "ab-com-005",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-015",
     "ab-svc-001",
     "ab-svc-002",
@@ -10879,11 +9674,13 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -10915,20 +9712,20 @@
    ],
    "부품": [
     {
-     "종류": "Label",
-     "수": 198
-    },
-    {
-     "종류": "Card Body",
-     "수": 156
-    },
-    {
      "종류": "comp.detail.tabs",
-     "수": 117
+     "수": 131
     },
     {
      "종류": "Tab",
-     "수": 117
+     "수": 131
+    },
+    {
+     "종류": "Label",
+     "수": 78
+    },
+    {
+     "종류": "Card Body",
+     "수": 60
     },
     {
      "종류": "Table Header",
@@ -10941,10 +9738,6 @@
     {
      "종류": "Text Area",
      "수": 3
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
     },
     {
      "종류": "Helper Text",
@@ -11047,16 +9840,11 @@
     {
      "종류": "comp.detail.table",
      "수": 2
-    },
-    {
-     "종류": "부가 정보",
-     "수": 1
     }
    ]
   },
   "방어율": {
    "화면": [
-    "ab-com-015",
     "ab-svc-012",
     "ab-svc-014",
     "ab-wfl-001",
@@ -11085,17 +9873,16 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048",
-    "ab-wfl-049"
+    "ab-wfl-048"
    ],
    "부품": [
     {
      "종류": "Value",
-     "수": 160
+     "수": 63
     },
     {
      "종류": "Card Body",
-     "수": 101
+     "수": 40
     },
     {
      "종류": "Table Header",
@@ -11118,6 +9905,10 @@
      "수": 2
     },
     {
+     "종류": "Link",
+     "수": 1
+    },
+    {
      "종류": "Heading",
      "수": 1
     },
@@ -11129,11 +9920,17 @@
   },
   "서비스 API": {
    "화면": [
+    "ab-com-011",
+    "ab-com-012",
+    "ab-com-015",
+    "ab-hom-001",
+    "ab-ntf-001",
+    "ab-ntf-002",
     "ab-ntf-003",
+    "ab-ntf-004",
     "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-014",
-    "ab-prm-016",
+    "ab-ntf-010",
+    "ab-ntf-018",
     "ab-rag-019",
     "ab-rpt-002",
     "ab-set-002",
@@ -11167,9 +9964,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
-    "ab-wfl-001",
-    "ab-wfl-002",
     "ab-wfl-003",
     "ab-wfl-004",
     "ab-wfl-004-01",
@@ -11180,16 +9974,17 @@
     "ab-wfl-009",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-025",
     "ab-wfl-026",
     "ab-wfl-027",
-    "ab-wfl-028",
     "ab-wfl-029",
     "ab-wfl-030",
     "ab-wfl-031",
@@ -11214,28 +10009,28 @@
    ],
    "부품": [
     {
-     "종류": "Label",
-     "수": 77
-    },
-    {
      "종류": "Heading",
-     "수": 75
+     "수": 70
     },
     {
      "종류": "Helper Text",
-     "수": 52
+     "수": 66
     },
     {
      "종류": "Subtitle",
-     "수": 25
+     "수": 34
     },
     {
      "종류": "comp.result.card",
      "수": 24
     },
     {
-     "종류": "Card Body",
-     "수": 12
+     "종류": "Label",
+     "수": 13
+    },
+    {
+     "종류": "Link",
+     "수": 11
     },
     {
      "종류": "Value",
@@ -11243,19 +10038,7 @@
     },
     {
      "종류": "Button",
-     "수": 10
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 6
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 6
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 5
+     "수": 8
     },
     {
      "종류": "Table Header",
@@ -11266,7 +10049,7 @@
      "수": 5
     },
     {
-     "종류": "주요 메시지",
+     "종류": "comp.notice.line",
      "수": 4
     },
     {
@@ -11274,11 +10057,7 @@
      "수": 3
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 2
-    },
-    {
-     "종류": "Text Field",
+     "종류": "comp.pane.meta",
      "수": 2
     },
     {
@@ -11290,11 +10069,13 @@
   },
   "서비스 API 오픈": {
    "화면": [
+    "ab-ntf-001",
+    "ab-ntf-002",
     "ab-ntf-003",
+    "ab-ntf-004",
     "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-014",
-    "ab-prm-016",
+    "ab-ntf-010",
+    "ab-ntf-018",
     "ab-rag-019",
     "ab-rpt-002",
     "ab-set-002",
@@ -11327,9 +10108,6 @@
     "ab-svc-033",
     "ab-svc-034",
     "ab-svc-035",
-    "ab-svc-036",
-    "ab-wfl-001",
-    "ab-wfl-002",
     "ab-wfl-003",
     "ab-wfl-009",
     "ab-wfl-016",
@@ -11338,7 +10116,6 @@
     "ab-wfl-020",
     "ab-wfl-025",
     "ab-wfl-026",
-    "ab-wfl-028",
     "ab-wfl-029",
     "ab-wfl-030",
     "ab-wfl-031",
@@ -11352,17 +10129,12 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048",
-    "ab-wfl-049"
+    "ab-wfl-048"
    ],
    "부품": [
     {
      "종류": "Heading",
-     "수": 74
-    },
-    {
-     "종류": "Label",
-     "수": 60
+     "수": 70
     },
     {
      "종류": "comp.result.card",
@@ -11370,22 +10142,14 @@
     },
     {
      "종류": "Button",
-     "수": 10
-    },
-    {
-     "종류": "Card Body",
      "수": 8
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 6
+     "종류": "Link",
+     "수": 7
     },
     {
      "종류": "Value",
-     "수": 5
-    },
-    {
-     "종류": "comp.notice.line",
      "수": 5
     },
     {
@@ -11397,7 +10161,7 @@
      "수": 5
     },
     {
-     "종류": "주요 메시지",
+     "종류": "comp.notice.line",
      "수": 4
     },
     {
@@ -11409,7 +10173,7 @@
      "수": 3
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 2
     },
     {
@@ -11425,29 +10189,26 @@
   },
   "에이전트 오픈": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
+    "ab-dsh-001",
     "ab-ntf-006",
     "ab-svc-011",
     "ab-svc-012",
     "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-016",
     "ab-svc-017"
    ],
    "부품": [
     {
      "종류": "Heading",
-     "수": 7
+     "수": 6
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 3
+     "종류": "Link",
+     "수": 4
     },
     {
-     "종류": "주요 메시지",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 1
     },
     {
@@ -11463,7 +10224,6 @@
     "ab-dpl-005",
     "ab-dpl-006",
     "ab-dpl-008",
-    "ab-dpl-010",
     "ab-dpl-014",
     "ab-dpl-016",
     "ab-dpl-017",
@@ -11474,11 +10234,9 @@
     "ab-dpl-022",
     "ab-dpl-023",
     "ab-ftm-010",
-    "ab-ntf-003",
     "ab-rag-004",
     "ab-rag-018",
     "ab-rag-019",
-    "ab-rag-022",
     "ab-rag-031",
     "ab-rag-032",
     "ab-rag-033",
@@ -11490,7 +10248,6 @@
     "ab-srv-018",
     "ab-srv-019",
     "ab-srv-020",
-    "ab-srv-032",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -11525,127 +10282,95 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 167
+     "수": 195
     },
     {
      "종류": "Helper Text",
-     "수": 58
+     "수": 56
     },
     {
      "종류": "comp.form.field",
-     "수": 15
+     "수": 23
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 11
+     "수": 12
     },
     {
      "종류": "Tab",
-     "수": 11
+     "수": 12
     },
     {
      "종류": "Heading",
      "수": 9
     },
     {
-     "종류": "comp.modal.tabs",
-     "수": 9
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 4
-    },
-    {
      "종류": "comp.pane.meta",
-     "수": 4
+     "수": 6
     },
     {
      "종류": "Stat Label",
      "수": 4
     },
     {
-     "종류": "comp.run.resource",
+     "종류": "comp.notice.line",
      "수": 2
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 1
     }
    ]
   },
   "API Key": {
    "화면": [
     "ab-dpl-013",
-    "ab-prm-012",
-    "ab-prm-013",
-    "ab-prm-015",
-    "ab-prm-016",
-    "ab-prm-017",
     "ab-srv-002",
     "ab-srv-020",
     "ab-svc-002",
     "ab-svc-005",
-    "ab-svc-018",
     "ab-svc-025",
-    "ab-svc-033",
-    "ab-svc-034",
-    "ab-svc-036",
     "ab-tol-002",
     "ab-tol-006",
     "ab-tol-007",
-    "ab-tol-013"
+    "ab-tol-013",
+    "ab-wfl-044"
    ],
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 29
-    },
-    {
-     "종류": "Label",
-     "수": 22
+     "수": 14
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 11
+     "수": 12
     },
     {
      "종류": "Tab",
-     "수": 11
+     "수": 12
     },
     {
-     "종류": "Text Field",
-     "수": 9
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 9
+     "종류": "Label",
+     "수": 7
     },
     {
      "종류": "Radio Group",
-     "수": 4
+     "수": 6
+    },
+    {
+     "종류": "Text Field",
+     "수": 6
     },
     {
      "종류": "Value",
      "수": 4
     },
     {
-     "종류": "Select",
-     "수": 2
-    },
-    {
      "종류": "Heading",
-     "수": 2
+     "수": 3
     },
     {
      "종류": "comp.state.empty",
      "수": 2
     },
     {
-     "종류": "호출 결과 본문",
+     "종류": "Select",
      "수": 1
     }
    ]
@@ -11679,17 +10404,16 @@
     "ab-svc-032",
     "ab-svc-033",
     "ab-svc-034",
-    "ab-svc-035",
-    "ab-svc-036"
+    "ab-svc-035"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 67
+     "수": 63
     },
     {
      "종류": "Tab",
-     "수": 67
+     "수": 63
     },
     {
      "종류": "Heading",
@@ -11708,13 +10432,7 @@
   },
   "서비스 사용자": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
     "ab-com-027",
-    "ab-dsh-003",
-    "ab-ntf-016",
-    "ab-ntf-018",
-    "ab-prm-009",
     "ab-svc-018",
     "ab-svc-019",
     "ab-svc-020",
@@ -11723,54 +10441,41 @@
     "ab-svc-023",
     "ab-svc-024",
     "ab-svc-025",
-    "ab-svc-030",
-    "ab-wfl-004-01"
+    "ab-svc-030"
    ],
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 34
+     "수": 30
     },
     {
      "종류": "Tab",
-     "수": 34
-    },
-    {
-     "종류": "Label",
-     "수": 4
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 3
+     "수": 30
     },
     {
      "종류": "comp.form.field",
      "수": 3
     },
     {
-     "종류": "Select",
-     "수": 1
+     "종류": "Label",
+     "수": 3
     },
     {
      "종류": "Radio",
-     "수": 1
+     "수": 2
     },
     {
-     "종류": "토글 줄",
-     "수": 1
-    },
-    {
-     "종류": "토글 설명",
+     "종류": "Select",
      "수": 1
     }
    ]
   },
-  "서비스 RAG·지식베이스": {
+  "개인 지식베이스": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-027",
-    "ab-prm-002",
+    "ab-dsh-001",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -11805,44 +10510,52 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 34
+     "수": 56
     },
     {
      "종류": "comp.detail.tabs",
-     "수": 33
+     "수": 49
     },
     {
      "종류": "Tab",
-     "수": 33
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 16
+     "수": 49
     },
     {
      "종류": "Table Header",
-     "수": 7
+     "수": 11
+    },
+    {
+     "종류": "Heading",
+     "수": 9
+    },
+    {
+     "종류": "Stat Label",
+     "수": 4
+    },
+    {
+     "종류": "Link",
+     "수": 3
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 2
     },
     {
      "종류": "Text Area",
      "수": 1
     },
     {
-     "종류": "Stat Label",
-     "수": 1
-    },
-    {
-     "종류": "Heading",
+     "종류": "comp.state.empty",
      "수": 1
     }
    ]
   },
-  "서비스 MCP·도구": {
+  "개인 도구·MCP": {
    "화면": [
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-027",
-    "ab-prm-002",
+    "ab-dsh-001",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -11867,7 +10580,6 @@
     "ab-svc-022",
     "ab-svc-023",
     "ab-svc-024",
-    "ab-svc-025",
     "ab-svc-027",
     "ab-svc-028",
     "ab-svc-029",
@@ -11877,39 +10589,35 @@
    ],
    "부품": [
     {
+     "종류": "Label",
+     "수": 55
+    },
+    {
      "종류": "comp.detail.tabs",
-     "수": 33
+     "수": 49
     },
     {
      "종류": "Tab",
-     "수": 33
-    },
-    {
-     "종류": "Label",
-     "수": 33
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 16
-    },
-    {
-     "종류": "Table Header",
-     "수": 7
+     "수": 49
     },
     {
      "종류": "Heading",
-     "수": 4
+     "수": 9
+    },
+    {
+     "종류": "Table Header",
+     "수": 9
     },
     {
      "종류": "Stat Label",
-     "수": 1
+     "수": 4
+    },
+    {
+     "종류": "Link",
+     "수": 3
     },
     {
      "종류": "comp.state.empty",
-     "수": 1
-    },
-    {
-     "종류": "문서 구역 제목",
      "수": 1
     }
    ]
@@ -11917,6 +10625,7 @@
   "권한 설정": {
    "화면": [
     "ab-com-022",
+    "ab-ntf-016",
     "ab-prm-001",
     "ab-prm-002",
     "ab-prm-003",
@@ -11929,19 +10638,40 @@
     "ab-prm-010",
     "ab-prm-011",
     "ab-prm-012",
+    "ab-prm-013",
+    "ab-prm-014",
     "ab-prm-015",
     "ab-prm-016",
     "ab-prm-017",
+    "ab-rag-033",
+    "ab-rag-034",
+    "ab-rag-035",
     "ab-set-002",
-    "ab-set-003"
+    "ab-set-003",
+    "ab-tol-004",
+    "ab-tol-005",
+    "ab-tol-006",
+    "ab-tol-007",
+    "ab-tol-013",
+    "ab-wfl-025",
+    "ab-wfl-026",
+    "ab-wfl-027"
    ],
    "부품": [
+    {
+     "종류": "Heading",
+     "수": 42
+    },
     {
      "종류": "comp.detail.tabs",
      "수": 33
     },
     {
      "종류": "Tab",
+     "수": 33
+    },
+    {
+     "종류": "Value",
      "수": 33
     },
     {
@@ -11953,7 +10683,7 @@
      "수": 5
     },
     {
-     "종류": "Heading",
+     "종류": "Link",
      "수": 1
     }
    ],
@@ -12013,13 +10743,10 @@
   "관리자": {
    "화면": [
     "ab-com-001",
-    "ab-com-011",
-    "ab-com-012",
     "ab-com-015",
     "ab-com-016",
     "ab-com-019",
     "ab-com-020",
-    "ab-com-027",
     "ab-com-029",
     "ab-crd-001",
     "ab-crd-002",
@@ -12055,7 +10782,6 @@
     "ab-svc-010",
     "ab-svc-012",
     "ab-svc-013",
-    "ab-svc-014",
     "ab-svc-015",
     "ab-svc-016",
     "ab-svc-017",
@@ -12068,16 +10794,12 @@
     "ab-svc-024",
     "ab-svc-025",
     "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-011",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -12105,12 +10827,13 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "Helper Text",
-     "수": 122
+     "수": 106
     },
     {
      "종류": "Card Body",
@@ -12125,10 +10848,6 @@
      "수": 4
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 4
-    },
-    {
      "종류": "comp.form.footer",
      "수": 2
     }
@@ -12136,28 +10855,19 @@
   },
   "AI 개발자": {
    "화면": [
-    "ab-com-001",
     "ab-com-005",
     "ab-com-006",
-    "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-ntf-001",
-    "ab-ntf-002"
+    "ab-dsh-001"
    ],
    "부품": [
     {
-     "종류": "Button",
-     "수": 6
-    },
-    {
-     "종류": "Icon Button",
-     "수": 1
+     "종류": "Heading",
+     "수": 4
     }
    ]
   },
   "구분": {
    "화면": [
-    "ab-com-017",
     "ab-crd-004",
     "ab-ftm-008",
     "ab-job-002",
@@ -12188,29 +10898,28 @@
     "ab-rag-039",
     "ab-set-002",
     "ab-set-003",
-    "ab-svc-024",
     "ab-wfl-004-03"
    ],
    "부품": [
     {
      "종류": "Table Header",
-     "수": 65
+     "수": 62
     },
     {
      "종류": "comp.list.table",
-     "수": 55
+     "수": 52
     },
     {
      "종류": "Select",
-     "수": 12
+     "수": 11
     },
     {
      "종류": "comp.form.field",
-     "수": 7
+     "수": 8
     },
     {
      "종류": "Button",
-     "수": 3
+     "수": 4
     }
    ]
   },
@@ -12268,12 +10977,7 @@
   },
   "생성됨": {
    "화면": [
-    "ab-com-015",
     "ab-com-020",
-    "ab-com-024",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -12343,6 +11047,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -12357,7 +11062,6 @@
     "ab-rag-002",
     "ab-rag-003",
     "ab-rag-004",
-    "ab-rag-022",
     "ab-rag-031",
     "ab-rag-032",
     "ab-rag-033",
@@ -12366,7 +11070,6 @@
     "ab-srv-002",
     "ab-srv-003",
     "ab-srv-008",
-    "ab-srv-009",
     "ab-srv-018",
     "ab-tol-001",
     "ab-tol-002",
@@ -12374,20 +11077,14 @@
     "ab-tol-004",
     "ab-wfl-001",
     "ab-wfl-002",
-    "ab-wfl-004-03",
     "ab-wfl-023",
     "ab-wfl-025",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
      "종류": "comp.status.chip",
-     "수": 174
-    },
-    {
-     "종류": "Label",
-     "수": 1
+     "수": 150
     },
     {
      "종류": "comp.pane.meta",
@@ -12402,21 +11099,13 @@
   "대기": {
    "화면": [
     "ab-com-004",
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-015",
-    "ab-com-016",
+    "ab-com-017",
     "ab-com-018",
-    "ab-com-019",
     "ab-com-020",
-    "ab-com-024",
-    "ab-com-027",
     "ab-com-028",
-    "ab-com-029",
-    "ab-crd-005",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -12486,11 +11175,6 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-07",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
-    "ab-dpl-004-07-05",
     "ab-dpl-004-08",
     "ab-dpl-004-08-01",
     "ab-dpl-004-08-02",
@@ -12505,42 +11189,19 @@
     "ab-dpl-019",
     "ab-dpl-024",
     "ab-dpl-025",
-    "ab-dpl-033",
-    "ab-dpl-037",
     "ab-dsh-001",
-    "ab-dsh-003",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
     "ab-ftm-007",
-    "ab-ftm-012",
     "ab-ftm-013",
-    "ab-ftm-015",
+    "ab-hom-001",
     "ab-job-002",
     "ab-job-005",
     "ab-job-006",
-    "ab-job-009",
     "ab-ntf-001",
     "ab-ntf-002",
-    "ab-ntf-003",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-006",
-    "ab-ntf-007",
-    "ab-ntf-008",
     "ab-ntf-009",
-    "ab-ntf-010",
-    "ab-ntf-011",
-    "ab-ntf-012",
-    "ab-ntf-014",
-    "ab-ntf-015",
-    "ab-ntf-016",
-    "ab-ntf-017",
-    "ab-ntf-018",
-    "ab-ntf-019",
-    "ab-prm-010",
-    "ab-prm-014",
-    "ab-prm-015",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -12555,46 +11216,16 @@
     "ab-srv-005",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-013",
-    "ab-srv-016",
     "ab-srv-017",
     "ab-srv-023",
-    "ab-srv-032",
-    "ab-srv-033",
-    "ab-svc-001",
-    "ab-svc-004",
-    "ab-svc-007",
-    "ab-svc-009",
-    "ab-svc-010",
-    "ab-svc-012",
-    "ab-svc-013",
-    "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-016",
-    "ab-svc-017",
-    "ab-svc-018",
-    "ab-svc-019",
-    "ab-svc-020",
-    "ab-svc-021",
-    "ab-svc-022",
-    "ab-svc-023",
-    "ab-svc-024",
-    "ab-svc-025",
-    "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
-    "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-011",
     "ab-wfl-001",
     "ab-wfl-002",
-    "ab-wfl-004-03",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -12630,70 +11261,62 @@
    "부품": [
     {
      "종류": "Text Button",
-     "수": 238
+     "수": 236
     },
     {
      "종류": "comp.status.chip",
-     "수": 231
+     "수": 230
     },
     {
-     "종류": "Helper Text",
-     "수": 123
+     "종류": "Link",
+     "수": 132
     },
     {
      "종류": "Subtitle",
-     "수": 45
+     "수": 52
     },
     {
-     "종류": "Heading",
-     "수": 27
-    },
-    {
-     "종류": "Radio Group",
-     "수": 18
-    },
-    {
-     "종류": "Value",
-     "수": 17
-    },
-    {
-     "종류": "Label",
-     "수": 12
-    },
-    {
-     "종류": "comp.form.footer",
-     "수": 11
+     "종류": "Helper Text",
+     "수": 43
     },
     {
      "종류": "Button",
-     "수": 11
+     "수": 14
     },
     {
      "종류": "Table Header",
      "수": 11
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 4
+     "종류": "Value",
+     "수": 9
+    },
+    {
+     "종류": "Heading",
+     "수": 8
+    },
+    {
+     "종류": "comp.form.footer",
+     "수": 8
+    },
+    {
+     "종류": "Label",
+     "수": 6
     },
     {
      "종류": "comp.list.table",
      "수": 4
     },
     {
-     "종류": "comp.list.card",
+     "종류": "comp.run.progress",
+     "수": 4
+    },
+    {
+     "종류": "comp.form.field",
      "수": 3
     },
     {
-     "종류": "Select",
-     "수": 2
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 2
-    },
-    {
-     "종류": "comp.run.progress",
+     "종류": "Radio Group",
      "수": 2
     }
    ]
@@ -12701,6 +11324,8 @@
   "배포중": {
    "화면": [
     "ab-com-009",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-015",
     "ab-com-017",
     "ab-com-018",
@@ -12710,6 +11335,9 @@
     "ab-com-024",
     "ab-com-028",
     "ab-com-029",
+    "ab-dpl-001",
+    "ab-dpl-002",
+    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -12728,6 +11356,7 @@
     "ab-dpl-004-04",
     "ab-dpl-004-05",
     "ab-dpl-004-06-02",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -12790,8 +11419,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -12811,11 +11438,13 @@
     "ab-wfl-004-06",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-025",
@@ -12846,11 +11475,11 @@
    "부품": [
     {
      "종류": "comp.status.chip",
-     "수": 576
+     "수": 493
     },
     {
      "종류": "comp.list.card",
-     "수": 31
+     "수": 25
     },
     {
      "종류": "comp.list.table",
@@ -12863,14 +11492,6 @@
     {
      "종류": "Value",
      "수": 6
-    },
-    {
-     "종류": "comp.run.resource",
-     "수": 2
-    },
-    {
-     "종류": "Helper Text",
-     "수": 1
     }
    ]
   },
@@ -12884,7 +11505,6 @@
     "ab-dpl-004",
     "ab-dpl-004-07",
     "ab-dpl-007",
-    "ab-dpl-014",
     "ab-dpl-015",
     "ab-ftm-001",
     "ab-ftm-002",
@@ -12892,6 +11512,8 @@
     "ab-ftm-007",
     "ab-ftm-014",
     "ab-ftm-021",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -12930,11 +11552,15 @@
    "부품": [
     {
      "종류": "comp.status.chip",
-     "수": 175
+     "수": 192
     },
     {
      "종류": "comp.list.card",
-     "수": 8
+     "수": 14
+    },
+    {
+     "종류": "Link",
+     "수": 4
     }
    ]
   },
@@ -12947,7 +11573,8 @@
     "ab-com-022",
     "ab-com-024",
     "ab-com-025",
-    "ab-dpl-018",
+    "ab-dpl-004-02-29",
+    "ab-dpl-022",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
@@ -12966,9 +11593,12 @@
     "ab-ftm-018",
     "ab-ftm-020",
     "ab-ftm-022",
+    "ab-rag-036",
     "ab-rpt-001",
     "ab-rpt-002",
     "ab-rpt-003",
+    "ab-srv-005",
+    "ab-tol-009",
     "ab-wfl-004-04",
     "ab-wfl-004-05",
     "ab-wfl-013"
@@ -12979,16 +11609,20 @@
      "수": 68
     },
     {
+     "종류": "comp.form.field",
+     "수": 15
+    },
+    {
      "종류": "Label",
-     "수": 7
+     "수": 11
     },
     {
      "종류": "comp.list.card",
      "수": 6
     },
     {
-     "종류": "comp.form.field",
-     "수": 5
+     "종류": "Button",
+     "수": 4
     },
     {
      "종류": "comp.notice.line",
@@ -12997,14 +11631,6 @@
     {
      "종류": "Value",
      "수": 4
-    },
-    {
-     "종류": "Button",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 1
     }
    ]
   },
@@ -13012,7 +11638,8 @@
    "화면": [
     "ab-com-003",
     "ab-com-004",
-    "ab-com-015",
+    "ab-com-005",
+    "ab-com-006",
     "ab-dpl-004",
     "ab-dpl-004-01",
     "ab-dpl-004-01-01",
@@ -13070,6 +11697,9 @@
     "ab-dpl-004-03-07",
     "ab-dpl-004-03-08",
     "ab-dpl-004-03-09",
+    "ab-dpl-004-03-10",
+    "ab-dpl-004-03-11",
+    "ab-dpl-004-03-12",
     "ab-dpl-004-04",
     "ab-dpl-004-04-01",
     "ab-dpl-004-04-02",
@@ -13082,6 +11712,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -13089,9 +11720,11 @@
     "ab-dpl-004-08-01",
     "ab-dpl-004-08-02",
     "ab-dpl-013",
+    "ab-dsh-001",
     "ab-ftm-007",
+    "ab-hom-001",
     "ab-job-007",
-    "ab-prm-016",
+    "ab-ntf-001",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -13127,7 +11760,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-svc-034",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -13135,8 +11767,6 @@
     "ab-wfl-001",
     "ab-wfl-002",
     "ab-wfl-004",
-    "ab-wfl-004-03",
-    "ab-wfl-004-07",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -13157,21 +11787,20 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048",
-    "ab-wfl-049"
+    "ab-wfl-048"
    ],
    "부품": [
     {
      "종류": "Text Button",
-     "수": 123
+     "수": 116
     },
     {
      "종류": "comp.status.chip",
-     "수": 123
+     "수": 116
     },
     {
      "종류": "Helper Text",
-     "수": 86
+     "수": 89
     },
     {
      "종류": "Table Header",
@@ -13180,6 +11809,14 @@
     {
      "종류": "comp.list.table",
      "수": 72
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 68
+    },
+    {
+     "종류": "Label",
+     "수": 68
     },
     {
      "종류": "Heading",
@@ -13195,6 +11832,10 @@
     },
     {
      "종류": "Select",
+     "수": 25
+    },
+    {
+     "종류": "Link",
      "수": 24
     },
     {
@@ -13206,16 +11847,8 @@
      "수": 23
     },
     {
-     "종류": "Label",
-     "수": 11
-    },
-    {
      "종류": "comp.pane",
-     "수": 11
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 10
+     "수": 18
     },
     {
      "종류": "comp.detail.table",
@@ -13224,18 +11857,6 @@
     {
      "종류": "comp.notice.line",
      "수": 5
-    },
-    {
-     "종류": "문서 구역 제목",
-     "수": 2
-    },
-    {
-     "종류": "펼친 필터",
-     "수": 1
-    },
-    {
-     "종류": "토글 설명",
-     "수": 1
     }
    ]
   },
@@ -13246,6 +11867,8 @@
     "ab-com-005",
     "ab-com-006",
     "ab-com-009",
+    "ab-com-011",
+    "ab-com-012",
     "ab-com-013",
     "ab-com-015",
     "ab-com-017",
@@ -13325,6 +11948,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -13350,6 +11974,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -13453,8 +12078,6 @@
     "ab-srv-029",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -13468,7 +12091,6 @@
     "ab-svc-011",
     "ab-svc-012",
     "ab-svc-013",
-    "ab-svc-014",
     "ab-svc-015",
     "ab-svc-016",
     "ab-svc-017",
@@ -13476,11 +12098,9 @@
     "ab-svc-026",
     "ab-svc-027",
     "ab-svc-028",
-    "ab-svc-029",
     "ab-svc-030",
     "ab-svc-031",
     "ab-svc-032",
-    "ab-svc-036",
     "ab-tol-001",
     "ab-tol-002",
     "ab-tol-003",
@@ -13496,14 +12116,15 @@
     "ab-wfl-002",
     "ab-wfl-003",
     "ab-wfl-004",
-    "ab-wfl-004-03",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
     "ab-wfl-019",
     "ab-wfl-020",
+    "ab-wfl-021",
     "ab-wfl-022",
     "ab-wfl-023",
     "ab-wfl-024",
@@ -13536,11 +12157,11 @@
    "부품": [
     {
      "종류": "Button",
-     "수": 393
+     "수": 363
     },
     {
      "종류": "comp.status.chip",
-     "수": 358
+     "수": 353
     },
     {
      "종류": "Heading",
@@ -13552,39 +12173,23 @@
     },
     {
      "종류": "Helper Text",
-     "수": 16
+     "수": 18
     },
     {
      "종류": "comp.form.footer",
-     "수": 12
-    },
-    {
-     "종류": "Icon Button",
-     "수": 10
+     "수": 11
     },
     {
      "종류": "Value",
      "수": 9
     },
     {
+     "종류": "Icon Button",
+     "수": 8
+    },
+    {
      "종류": "comp.pane.meta",
-     "수": 4
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 3
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "Label",
-     "수": 1
+     "수": 7
     }
    ]
   },
@@ -13592,6 +12197,7 @@
    "화면": [
     "ab-com-001",
     "ab-com-005",
+    "ab-com-006",
     "ab-com-008",
     "ab-com-009",
     "ab-com-010",
@@ -13599,6 +12205,7 @@
     "ab-com-012",
     "ab-com-015",
     "ab-com-016",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-020",
@@ -13612,10 +12219,6 @@
     "ab-crd-005",
     "ab-dat-001",
     "ab-dpl-004",
-    "ab-dpl-004-03-04",
-    "ab-dpl-004-06",
-    "ab-dpl-004-06-01",
-    "ab-dpl-004-07-01",
     "ab-dpl-005",
     "ab-dpl-006",
     "ab-dpl-016",
@@ -13641,6 +12244,7 @@
     "ab-ftm-020",
     "ab-ftm-021",
     "ab-ftm-022",
+    "ab-hom-001",
     "ab-job-001",
     "ab-job-002",
     "ab-job-003",
@@ -13712,6 +12316,7 @@
     "ab-srv-001",
     "ab-srv-002",
     "ab-srv-003",
+    "ab-srv-004",
     "ab-srv-005",
     "ab-srv-006",
     "ab-srv-007",
@@ -13727,8 +12332,6 @@
     "ab-srv-022",
     "ab-srv-030",
     "ab-srv-031",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-001",
     "ab-svc-002",
     "ab-svc-003",
@@ -13761,12 +12364,12 @@
     "ab-svc-032",
     "ab-svc-033",
     "ab-svc-035",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-006",
     "ab-tol-009",
     "ab-tol-010",
     "ab-tol-011",
+    "ab-tol-012",
     "ab-wfl-004",
     "ab-wfl-004-06",
     "ab-wfl-004-07",
@@ -13780,6 +12383,7 @@
     "ab-wfl-012",
     "ab-wfl-013",
     "ab-wfl-014",
+    "ab-wfl-015",
     "ab-wfl-016",
     "ab-wfl-017",
     "ab-wfl-018",
@@ -13810,12 +12414,13 @@
     "ab-wfl-045",
     "ab-wfl-046",
     "ab-wfl-047",
-    "ab-wfl-048"
+    "ab-wfl-048",
+    "ab-wfl-049"
    ],
    "부품": [
     {
      "종류": "Button",
-     "수": 272
+     "수": 246
     },
     {
      "종류": "Helper Text",
@@ -13823,26 +12428,38 @@
     },
     {
      "종류": "Label",
-     "수": 146
+     "수": 153
     },
     {
      "종류": "Heading",
-     "수": 107
+     "수": 111
     },
     {
      "종류": "Subtitle",
-     "수": 83
+     "수": 90
     },
     {
      "종류": "comp.pane.stat",
-     "수": 53
+     "수": 72
+    },
+    {
+     "종류": "Link",
+     "수": 65
     },
     {
      "종류": "Table Header",
-     "수": 40
+     "수": 53
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 53
     },
     {
      "종류": "comp.form.field",
+     "수": 46
+    },
+    {
+     "종류": "comp.list.table",
      "수": 40
     },
     {
@@ -13850,20 +12467,8 @@
      "수": 37
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 33
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 28
-    },
-    {
      "종류": "comp.confirm.footer",
-     "수": 28
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 25
+     "수": 27
     },
     {
      "종류": "comp.result.card",
@@ -13882,8 +12487,8 @@
      "수": 17
     },
     {
-     "종류": "comp.pane.meta",
-     "수": 17
+     "종류": "comp.state.empty",
+     "수": 13
     },
     {
      "종류": "Title",
@@ -13894,31 +12499,19 @@
      "수": 10
     },
     {
-     "종류": "comp.state.empty",
-     "수": 6
-    },
-    {
      "종류": "Icon Button",
-     "수": 5
-    },
-    {
-     "종류": "문서 구역 제목",
-     "수": 5
+     "수": 6
     },
     {
      "종류": "comp.list.toolbar",
      "수": 4
     },
     {
-     "종류": "부가 정보",
-     "수": 3
-    },
-    {
-     "종류": "Text Button",
+     "종류": "Checklist Item",
      "수": 2
     },
     {
-     "종류": "comp.modal.lead",
+     "종류": "Radio Group",
      "수": 2
     },
     {
@@ -13926,28 +12519,29 @@
      "수": 2
     },
     {
-     "종류": "Checklist Item",
+     "종류": "Text Field",
+     "수": 2
+    },
+    {
+     "종류": "comp.pane",
      "수": 1
     },
     {
      "종류": "Text Area",
-     "수": 1
-    },
-    {
-     "종류": "Text Field",
      "수": 1
     }
    ]
   },
   "호출": {
    "화면": [
-    "ab-com-001",
     "ab-com-005",
+    "ab-com-006",
     "ab-com-009",
+    "ab-com-011",
+    "ab-com-012",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
-    "ab-com-023",
-    "ab-com-024",
     "ab-com-027",
     "ab-com-028",
     "ab-com-029",
@@ -13955,44 +12549,22 @@
     "ab-dpl-004-03-09",
     "ab-dpl-013",
     "ab-dsh-001",
-    "ab-dsh-002",
-    "ab-dsh-003",
-    "ab-dsh-004",
-    "ab-dsh-005",
-    "ab-dsh-006",
-    "ab-dsh-007",
-    "ab-dsh-008",
     "ab-ftm-008",
+    "ab-hom-001",
     "ab-ntf-001",
-    "ab-ntf-004",
-    "ab-ntf-005",
-    "ab-ntf-010",
-    "ab-ntf-014",
     "ab-prm-005",
     "ab-prm-006",
-    "ab-prm-016",
-    "ab-rag-002",
-    "ab-rag-003",
     "ab-rag-031",
-    "ab-rag-033",
-    "ab-rag-034",
-    "ab-rag-035",
-    "ab-rpt-003",
     "ab-srv-004",
     "ab-srv-005",
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-019",
     "ab-svc-020",
     "ab-svc-021",
     "ab-svc-022",
-    "ab-svc-024",
     "ab-svc-025",
-    "ab-svc-034",
-    "ab-svc-036",
     "ab-tol-002",
     "ab-tol-003",
     "ab-tol-004",
@@ -14013,7 +12585,11 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 75
+     "수": 81
+    },
+    {
+     "종류": "Label",
+     "수": 71
     },
     {
      "종류": "Table Header",
@@ -14021,62 +12597,54 @@
     },
     {
      "종류": "comp.list.table",
-     "수": 60
-    },
-    {
-     "종류": "Label",
      "수": 59
     },
     {
-     "종류": "Text Button",
-     "수": 51
-    },
-    {
      "종류": "Select",
-     "수": 38
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 23
+     "수": 42
     },
     {
      "종류": "comp.pane.stat",
-     "수": 23
+     "수": 24
     },
     {
      "종류": "Stat Label",
-     "수": 23
+     "수": 24
     },
     {
      "종류": "Icon Button",
      "수": 18
     },
     {
-     "종류": "comp.state.empty",
+     "종류": "comp.form.field",
+     "수": 17
+    },
+    {
+     "종류": "Text Button",
      "수": 10
     },
     {
-     "종류": "comp.notice.line",
-     "수": 5
+     "종류": "Link",
+     "수": 8
+    },
+    {
+     "종류": "comp.pane",
+     "수": 7
     },
     {
      "종류": "Button",
      "수": 5
     },
     {
+     "종류": "comp.notice.line",
+     "수": 4
+    },
+    {
      "종류": "Value",
      "수": 4
     },
     {
-     "종류": "문서 구역 제목",
-     "수": 3
-    },
-    {
-     "종류": "comp.pane.meta",
-     "수": 3
-    },
-    {
-     "종류": "comp.pane",
+     "종류": "시험 호출 결과",
      "수": 3
     },
     {
@@ -14088,31 +12656,11 @@
      "수": 2
     },
     {
-     "종류": "부가 정보",
-     "수": 2
-    },
-    {
-     "종류": "시험 호출 결과",
+     "종류": "comp.state.empty",
      "수": 2
     },
     {
      "종류": "지표 값",
-     "수": 1
-    },
-    {
-     "종류": "comp.pipe-rail-item",
-     "수": 1
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 1
-    },
-    {
-     "종류": "토글 줄",
-     "수": 1
-    },
-    {
-     "종류": "토글 설명",
      "수": 1
     }
    ]
@@ -14122,12 +12670,12 @@
     "ab-com-009",
     "ab-com-011",
     "ab-com-012",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-027",
     "ab-com-028",
     "ab-com-029",
-    "ab-dsh-003",
     "ab-rag-022",
     "ab-rag-023",
     "ab-rag-025",
@@ -14149,14 +12697,11 @@
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-018",
     "ab-svc-019",
     "ab-svc-020",
     "ab-svc-021",
     "ab-svc-022",
-    "ab-svc-036",
     "ab-tol-003",
     "ab-tol-009",
     "ab-tol-010",
@@ -14166,12 +12711,12 @@
    ],
    "부품": [
     {
-     "종류": "Stat Label",
-     "수": 94
+     "종류": "comp.pane.stat",
+     "수": 98
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 92
+     "종류": "Stat Label",
+     "수": 94
     },
     {
      "종류": "Table Header",
@@ -14187,23 +12732,15 @@
     },
     {
      "종류": "Label",
-     "수": 6
+     "수": 8
+    },
+    {
+     "종류": "comp.pane",
+     "수": 7
     },
     {
      "종류": "comp.detail.table",
      "수": 3
-    },
-    {
-     "종류": "comp.pane",
-     "수": 3
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 2
-    },
-    {
-     "종류": "호출 결과 본문",
-     "수": 1
     }
    ]
   },
@@ -14212,6 +12749,7 @@
     "ab-com-009",
     "ab-com-011",
     "ab-com-012",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-027",
@@ -14238,8 +12776,6 @@
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-018",
     "ab-svc-019",
     "ab-svc-020",
@@ -14255,7 +12791,7 @@
    "부품": [
     {
      "종류": "comp.pane.stat",
-     "수": 150
+     "수": 164
     },
     {
      "종류": "comp.detail.table",
@@ -14267,11 +12803,11 @@
     },
     {
      "종류": "Label",
-     "수": 15
+     "수": 19
     },
     {
      "종류": "comp.pane",
-     "수": 3
+     "수": 7
     }
    ]
   },
@@ -14280,6 +12816,7 @@
     "ab-com-009",
     "ab-com-011",
     "ab-com-012",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-027",
@@ -14290,8 +12827,6 @@
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-018",
     "ab-wfl-022"
    ],
@@ -14302,11 +12837,7 @@
     },
     {
      "종류": "comp.pane.stat",
-     "수": 27
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 2
+     "수": 31
     }
    ]
   },
@@ -14325,7 +12856,7 @@
     },
     {
      "종류": "comp.pane.stat",
-     "수": 3
+     "수": 7
     }
    ]
   },
@@ -14340,9 +12871,10 @@
     "ab-com-027",
     "ab-com-028",
     "ab-com-029",
-    "ab-crd-001",
-    "ab-crd-003",
-    "ab-crd-005",
+    "ab-dpl-004-02-20",
+    "ab-dpl-004-02-55",
+    "ab-dpl-004-03-02",
+    "ab-dpl-004-03-05",
     "ab-ntf-017",
     "ab-rag-004",
     "ab-rag-005",
@@ -14385,8 +12917,6 @@
     "ab-rag-051",
     "ab-srv-008",
     "ab-srv-020",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-002",
     "ab-svc-018",
     "ab-svc-024",
@@ -14398,11 +12928,11 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 106
+     "수": 98
     },
     {
      "종류": "comp.pane.stat",
-     "수": 68
+     "수": 71
     },
     {
      "종류": "Stat Label",
@@ -14410,7 +12940,15 @@
     },
     {
      "종류": "Value",
-     "수": 44
+     "수": 42
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 39
+    },
+    {
+     "종류": "Stepper",
+     "수": 29
     },
     {
      "종류": "Heading",
@@ -14421,27 +12959,23 @@
      "수": 23
     },
     {
-     "종류": "comp.form.field",
-     "수": 5
+     "종류": "Select",
+     "수": 7
     },
     {
-     "종류": "comp.notice.line",
-     "수": 3
+     "종류": "comp.list.table",
+     "수": 7
+    },
+    {
+     "종류": "Table Header",
+     "수": 7
     },
     {
      "종류": "Label",
      "수": 2
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 1
-    },
-    {
-     "종류": "comp.list.table",
-     "수": 1
-    },
-    {
-     "종류": "Table Header",
+     "종류": "comp.pane.meta",
      "수": 1
     }
    ]
@@ -14470,20 +13004,20 @@
    ],
    "부품": [
     {
+     "종류": "comp.pane.stat",
+     "수": 44
+    },
+    {
      "종류": "Stat Label",
      "수": 40
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 38
-    },
-    {
      "종류": "comp.list.table",
-     "수": 1
+     "수": 2
     },
     {
      "종류": "Table Header",
-     "수": 1
+     "수": 2
     }
    ]
   },
@@ -14492,8 +13026,6 @@
     "ab-com-011",
     "ab-com-012",
     "ab-com-027",
-    "ab-dsh-001",
-    "ab-dsh-003",
     "ab-svc-018",
     "ab-wfl-022"
    ],
@@ -14503,32 +13035,25 @@
      "수": 11
     },
     {
-     "종류": "Heading",
-     "수": 5
-    },
-    {
      "종류": "Label",
-     "수": 5
+     "수": 7
     },
     {
      "종류": "comp.pane.stat",
-     "수": 3
+     "수": 7
     }
    ]
   },
   "설치중": {
    "화면": [
-    "ab-com-015",
     "ab-com-020",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01-06",
     "ab-dpl-004-04-03",
     "ab-dpl-004-06-01",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-016",
     "ab-dpl-018",
@@ -14559,30 +13084,20 @@
     "ab-tol-013",
     "ab-wfl-001",
     "ab-wfl-002",
-    "ab-wfl-004-03",
-    "ab-wfl-028",
-    "ab-wfl-049"
+    "ab-wfl-028"
    ],
    "부품": [
     {
      "종류": "comp.status.chip",
-     "수": 80
+     "수": 72
     },
     {
      "종류": "Card Body",
-     "수": 12
-    },
-    {
-     "종류": "Value",
-     "수": 12
-    },
-    {
-     "종류": "comp.list.card",
      "수": 5
     },
     {
-     "종류": "Label",
-     "수": 1
+     "종류": "Value",
+     "수": 5
     }
    ]
   },
@@ -14640,7 +13155,7 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 122
+     "수": 119
     }
    ]
   },
@@ -14649,6 +13164,8 @@
     "ab-dpl-019",
     "ab-dpl-020",
     "ab-dpl-021",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-rag-033",
     "ab-rag-034",
     "ab-rag-035",
@@ -14660,12 +13177,17 @@
     {
      "종류": "Heading",
      "수": 28
+    },
+    {
+     "종류": "Link",
+     "수": 4
     }
    ]
   },
   "호출자": {
    "화면": [
     "ab-com-009",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-028",
@@ -14676,11 +13198,6 @@
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
-    "ab-svc-020",
-    "ab-svc-021",
-    "ab-svc-022",
     "ab-tol-003",
     "ab-tol-009",
     "ab-tol-010",
@@ -14689,19 +13206,19 @@
    ],
    "부품": [
     {
-     "종류": "comp.list.table",
-     "수": 56
-    },
-    {
-     "종류": "Table Header",
-     "수": 56
-    },
-    {
      "종류": "Select",
      "수": 53
     },
     {
      "종류": "Search Field",
+     "수": 53
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 53
+    },
+    {
+     "종류": "Table Header",
      "수": 53
     }
    ]
@@ -14746,7 +13263,7 @@
    "부품": [
     {
      "종류": "Table Header",
-     "수": 75
+     "수": 74
     },
     {
      "종류": "Select",
@@ -14758,7 +13275,7 @@
     },
     {
      "종류": "comp.list.table",
-     "수": 27
+     "수": 26
     },
     {
      "종류": "comp.pane.meta",
@@ -14818,23 +13335,15 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 57
+     "수": 56
     },
     {
      "종류": "comp.form.field",
-     "수": 34
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 17
+     "수": 33
     },
     {
      "종류": "comp.pane.meta",
-     "수": 6
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 1
+     "수": 23
     }
    ]
   },
@@ -14844,9 +13353,7 @@
     "ab-ntf-004",
     "ab-ntf-005",
     "ab-ntf-006",
-    "ab-ntf-007",
     "ab-ntf-008",
-    "ab-ntf-009",
     "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
@@ -14855,53 +13362,64 @@
     "ab-ntf-016",
     "ab-ntf-017",
     "ab-ntf-018",
-    "ab-ntf-019",
     "ab-svc-014"
    ],
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 23
+     "수": 20
     },
     {
      "종류": "Label",
-     "수": 23
+     "수": 20
     }
    ]
   },
   "대화 기록": {
    "화면": [
     "ab-com-005",
-    "ab-com-006",
-    "ab-com-030"
+    "ab-com-006"
    ],
    "부품": [
     {
      "종류": "Text Button",
-     "수": 13
-    },
-    {
-     "종류": "Heading",
-     "수": 1
+     "수": 11
     }
    ]
   },
   "잔여": {
    "화면": [
     "ab-com-002",
+    "ab-com-003",
     "ab-com-004",
+    "ab-com-014",
+    "ab-com-015",
+    "ab-com-016",
     "ab-com-021",
+    "ab-com-026",
+    "ab-dat-001",
+    "ab-dat-002",
+    "ab-dat-003",
+    "ab-dat-004",
+    "ab-dat-005",
+    "ab-dat-006",
+    "ab-dat-007",
+    "ab-dat-008",
+    "ab-dat-009",
+    "ab-dat-010",
+    "ab-dat-011",
+    "ab-dat-012",
     "ab-dpl-022",
     "ab-ftm-007",
     "ab-ftm-013",
+    "ab-hom-001",
     "ab-job-006",
+    "ab-ntf-001",
     "ab-ntf-003",
     "ab-ntf-004",
     "ab-ntf-005",
     "ab-ntf-006",
-    "ab-ntf-007",
     "ab-ntf-008",
-    "ab-ntf-009",
     "ab-ntf-010",
     "ab-ntf-011",
     "ab-ntf-012",
@@ -14910,33 +13428,37 @@
     "ab-ntf-016",
     "ab-ntf-017",
     "ab-ntf-018",
-    "ab-ntf-019",
-    "ab-rag-036",
     "ab-srv-005",
-    "ab-srv-032",
-    "ab-svc-002",
-    "ab-svc-024",
-    "ab-tol-009"
+    "ab-srv-006",
+    "ab-svc-002"
    ],
    "부품": [
     {
-     "종류": "comp.form.field",
-     "수": 50
+     "종류": "Stat Label",
+     "수": 56
     },
     {
      "종류": "Text Area",
-     "수": 21
+     "수": 18
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 17
     },
     {
      "종류": "Select",
-     "수": 13
+     "수": 7
+    },
+    {
+     "종류": "Stepper",
+     "수": 6
     },
     {
      "종류": "Helper Text",
      "수": 5
     },
     {
-     "종류": "Stepper",
+     "종류": "Link",
      "수": 4
     },
     {
@@ -14948,19 +13470,11 @@
      "수": 3
     },
     {
-     "종류": "comp.upload.run",
-     "수": 2
-    },
-    {
-     "종류": "comp.form.footer",
-     "수": 2
-    },
-    {
      "종류": "comp.pane.meta",
      "수": 1
     },
     {
-     "종류": "Label",
+     "종류": "Value",
      "수": 1
     }
    ]
@@ -14968,41 +13482,49 @@
   "열": {
    "화면": [
     "ab-com-013",
-    "ab-com-024",
-    "ab-crd-001",
-    "ab-crd-003",
-    "ab-crd-005",
     "ab-dat-002",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
-    "ab-dpl-004-01",
-    "ab-dpl-004-01-02",
+    "ab-dpl-004-01-01",
+    "ab-dpl-004-01-07",
     "ab-dpl-004-02",
     "ab-dpl-004-02-01",
     "ab-dpl-004-02-02",
     "ab-dpl-004-02-03",
     "ab-dpl-004-02-04",
+    "ab-dpl-004-02-05",
+    "ab-dpl-004-02-06",
     "ab-dpl-004-02-07",
     "ab-dpl-004-02-08",
     "ab-dpl-004-02-09",
+    "ab-dpl-004-02-10",
+    "ab-dpl-004-02-11",
     "ab-dpl-004-02-12",
+    "ab-dpl-004-02-13",
     "ab-dpl-004-02-14",
     "ab-dpl-004-02-15",
     "ab-dpl-004-02-16",
+    "ab-dpl-004-02-17",
+    "ab-dpl-004-02-18",
     "ab-dpl-004-02-19",
+    "ab-dpl-004-02-20",
+    "ab-dpl-004-02-21",
+    "ab-dpl-004-02-22",
     "ab-dpl-004-02-23",
     "ab-dpl-004-02-24",
     "ab-dpl-004-02-25",
     "ab-dpl-004-02-26",
     "ab-dpl-004-02-27",
+    "ab-dpl-004-02-28",
     "ab-dpl-004-02-29",
     "ab-dpl-004-02-30",
     "ab-dpl-004-02-31",
     "ab-dpl-004-02-32",
     "ab-dpl-004-02-33",
     "ab-dpl-004-02-34",
+    "ab-dpl-004-02-35",
+    "ab-dpl-004-02-36",
+    "ab-dpl-004-02-37",
     "ab-dpl-004-02-38",
+    "ab-dpl-004-02-39",
     "ab-dpl-004-02-40",
     "ab-dpl-004-02-41",
     "ab-dpl-004-02-42",
@@ -15010,25 +13532,35 @@
     "ab-dpl-004-02-44",
     "ab-dpl-004-02-45",
     "ab-dpl-004-02-46",
+    "ab-dpl-004-02-47",
     "ab-dpl-004-02-48",
+    "ab-dpl-004-02-49",
     "ab-dpl-004-02-50",
     "ab-dpl-004-02-51",
+    "ab-dpl-004-02-52",
     "ab-dpl-004-02-54",
     "ab-dpl-004-02-55",
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
-    "ab-dpl-004-03",
+    "ab-dpl-004-02-59",
+    "ab-dpl-004-03-01",
+    "ab-dpl-004-03-02",
+    "ab-dpl-004-03-03",
     "ab-dpl-004-03-04",
+    "ab-dpl-004-03-05",
+    "ab-dpl-004-03-06",
+    "ab-dpl-004-03-07",
+    "ab-dpl-004-03-08",
     "ab-dpl-004-03-09",
+    "ab-dpl-004-03-10",
     "ab-dpl-004-03-11",
+    "ab-dpl-004-03-12",
     "ab-dpl-004-04-02",
     "ab-dpl-004-04-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
     "ab-dpl-004-08",
     "ab-dpl-004-08-01",
     "ab-dpl-013",
@@ -15055,71 +13587,73 @@
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 292
+     "수": 764
     },
     {
      "종류": "Label",
-     "수": 68
+     "수": 540
+    },
+    {
+     "종류": "Select",
+     "수": 428
     },
     {
      "종류": "Icon Button",
      "수": 66
     },
     {
-     "종류": "Select",
-     "수": 36
-    },
-    {
      "종류": "comp.notice.line",
-     "수": 27
+     "수": 38
     },
     {
      "종류": "Text Button",
      "수": 12
     },
     {
-     "종류": "Card Body",
-     "수": 7
-    },
-    {
-     "종류": "Description",
+     "종류": "Button",
      "수": 7
     },
     {
      "종류": "Text Field",
-     "수": 4
-    },
-    {
-     "종류": "토글 줄",
-     "수": 1
-    },
-    {
-     "종류": "토글 설명",
-     "수": 1
+     "수": 7
     }
    ]
   },
-  "실행 및 종료 예약": {
+  "실행 시점": {
    "화면": [
+    "ab-dpl-022",
+    "ab-dpl-023",
+    "ab-ftm-007",
     "ab-ftm-010",
-    "ab-ftm-011"
+    "ab-ftm-011",
+    "ab-ntf-007",
+    "ab-rag-036",
+    "ab-rag-037",
+    "ab-srv-005",
+    "ab-srv-006",
+    "ab-tol-009",
+    "ab-tol-010"
    ],
    "부품": [
     {
      "종류": "Label",
-     "수": 2
+     "수": 23
     },
     {
      "종류": "comp.form.field",
-     "수": 1
+     "수": 17
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
+     "수": 4
+    },
+    {
+     "종류": "Helper Text",
      "수": 1
     }
    ]
   },
-  "피크 외 시간": {
+  "피크외 시간": {
    "화면": [
     "ab-dpl-022",
     "ab-ftm-010",
@@ -15130,11 +13664,11 @@
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 5
+     "수": 17
     },
     {
      "종류": "Radio Group",
-     "수": 5
+     "수": 17
     }
    ]
   },
@@ -15210,6 +13744,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -15235,6 +13770,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -15270,11 +13806,11 @@
    "부품": [
     {
      "종류": "comp.detail.tabs",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Tab",
-     "수": 622
+     "수": 628
     },
     {
      "종류": "Helper Text",
@@ -15284,59 +13820,51 @@
   },
   "작업자": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
     "ab-com-024",
     "ab-dpl-001",
     "ab-dpl-002",
     "ab-dpl-003",
-    "ab-dpl-004-03-04",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
-    "ab-dpl-004-07-05",
     "ab-dpl-014",
     "ab-dpl-015",
     "ab-dpl-019",
     "ab-dpl-020",
     "ab-dpl-021",
-    "ab-dpl-034"
+    "ab-dsh-001"
    ],
    "부품": [
     {
-     "종류": "Card Body",
-     "수": 49
+     "종류": "Link",
+     "수": 60
     },
     {
      "종류": "Description",
-     "수": 49
+     "수": 55
     },
     {
-     "종류": "comp.form.field",
-     "수": 36
-    },
-    {
-     "종류": "Label",
-     "수": 25
-    },
-    {
-     "종류": "Radio Group",
-     "수": 18
+     "종류": "Card Body",
+     "수": 47
     },
     {
      "종류": "Value",
-     "수": 8
+     "수": 7
+    },
+    {
+     "종류": "Label",
+     "수": 6
     },
     {
      "종류": "Table Header",
-     "수": 7
+     "수": 6
     },
     {
      "종류": "comp.pane.meta",
-     "수": 7
+     "수": 6
     },
     {
      "종류": "Select",
-     "수": 6
+     "수": 4
     },
     {
      "종류": "Text Area",
@@ -15346,47 +13874,28 @@
   },
   "검수자": {
    "화면": [
-    "ab-com-024",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
-    "ab-dpl-004-03-04",
-    "ab-dpl-004-07-01",
-    "ab-dpl-004-07-02",
-    "ab-dpl-004-07-03",
-    "ab-dpl-004-07-04",
-    "ab-dpl-004-07-05",
+    "ab-com-005",
+    "ab-com-006",
     "ab-dpl-014",
-    "ab-dpl-015"
+    "ab-dpl-015",
+    "ab-dsh-001"
    ],
    "부품": [
     {
+     "종류": "Link",
+     "수": 8
+    },
+    {
      "종류": "Label",
-     "수": 25
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 18
-    },
-    {
-     "종류": "Select",
-     "수": 17
-    },
-    {
-     "종류": "comp.form.choice-menu",
-     "수": 11
-    },
-    {
-     "종류": "Card Body",
-     "수": 7
-    },
-    {
-     "종류": "Description",
-     "수": 7
+     "수": 6
     },
     {
      "종류": "Table Header",
-     "수": 7
+     "수": 6
+    },
+    {
+     "종류": "Select",
+     "수": 4
     }
    ]
   },
@@ -15462,6 +13971,7 @@
     "ab-dpl-004-02-56",
     "ab-dpl-004-02-57",
     "ab-dpl-004-02-58",
+    "ab-dpl-004-02-59",
     "ab-dpl-004-03",
     "ab-dpl-004-03-01",
     "ab-dpl-004-03-02",
@@ -15487,6 +13997,7 @@
     "ab-dpl-004-06-02",
     "ab-dpl-004-06-03",
     "ab-dpl-004-06-04",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-06-06",
     "ab-dpl-004-07",
     "ab-dpl-004-07-01",
@@ -15506,11 +14017,11 @@
    "부품": [
     {
      "종류": "comp.form.field",
-     "수": 563
+     "수": 570
     },
     {
      "종류": "Label",
-     "수": 563
+     "수": 570
     }
    ]
   },
@@ -15551,10 +14062,6 @@
      "수": 6
     },
     {
-     "종류": "부가 정보",
-     "수": 2
-    },
-    {
      "종류": "comp.pane.meta",
      "수": 2
     },
@@ -15588,8 +14095,7 @@
     "ab-svc-029",
     "ab-svc-030",
     "ab-svc-031",
-    "ab-svc-032",
-    "ab-svc-036"
+    "ab-svc-032"
    ],
    "부품": [
     {
@@ -15607,10 +14113,6 @@
     {
      "종류": "Label",
      "수": 2
-    },
-    {
-     "종류": "호출 결과 본문",
-     "수": 1
     }
    ]
   },
@@ -15644,19 +14146,19 @@
     },
     {
      "종류": "Stat Label",
-     "수": 26
+     "수": 24
     },
     {
      "종류": "comp.notice.line",
-     "수": 21
-    },
-    {
-     "종류": "comp.pane.stat",
-     "수": 18
+     "수": 20
     },
     {
      "종류": "comp.pane",
      "수": 18
+    },
+    {
+     "종류": "comp.pane.stat",
+     "수": 15
     },
     {
      "종류": "comp.list.table",
@@ -15668,15 +14170,11 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 3
+     "수": 4
     },
     {
      "종류": "comp.pane.meta",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.detail-box",
-     "수": 1
+     "수": 3
     },
     {
      "종류": "Value",
@@ -15686,12 +14184,44 @@
   },
   "측정한 데이터셋": {
    "화면": [
-    "ab-ntf-019"
+    "ab-ntf-019",
+    "ab-srv-009",
+    "ab-srv-011",
+    "ab-srv-021",
+    "ab-srv-022",
+    "ab-srv-024",
+    "ab-srv-025",
+    "ab-srv-026",
+    "ab-srv-027",
+    "ab-srv-028",
+    "ab-srv-029",
+    "ab-srv-030",
+    "ab-srv-031"
    ],
    "부품": [
     {
+     "종류": "comp.pane.stat",
+     "수": 18
+    },
+    {
+     "종류": "Stat Label",
+     "수": 18
+    },
+    {
+     "종류": "comp.list.table",
+     "수": 8
+    },
+    {
+     "종류": "Table Header",
+     "수": 8
+    },
+    {
      "종류": "Label",
-     "수": 1
+     "수": 3
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 2
     }
    ]
   },
@@ -15719,7 +14249,7 @@
    "부품": [
     {
      "종류": "comp.pane",
-     "수": 29
+     "수": 36
     },
     {
      "종류": "Stat Label",
@@ -15731,7 +14261,7 @@
     },
     {
      "종류": "Heading",
-     "수": 20
+     "수": 27
     },
     {
      "종류": "comp.pane.stat",
@@ -15742,6 +14272,7 @@
   "포화도": {
    "화면": [
     "ab-com-009",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-028",
@@ -15751,9 +14282,7 @@
     "ab-srv-005",
     "ab-srv-006",
     "ab-srv-007",
-    "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033"
+    "ab-srv-008"
    ],
    "부품": [
     {
@@ -15769,26 +14298,27 @@
      "수": 9
     },
     {
+     "종류": "comp.form.field",
+     "수": 3
+    },
+    {
+     "종류": "comp.pane.meta",
+     "수": 3
+    },
+    {
      "종류": "Heading",
      "수": 2
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "Radio Group",
      "수": 2
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 1
-    },
-    {
-     "종류": "Select",
-     "수": 1
     }
    ]
   },
   "TPOT": {
    "화면": [
     "ab-com-009",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-028",
@@ -15797,9 +14327,7 @@
     "ab-srv-005",
     "ab-srv-006",
     "ab-srv-007",
-    "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033"
+    "ab-srv-008"
    ],
    "부품": [
     {
@@ -15809,16 +14337,17 @@
     {
      "종류": "Stat Label",
      "수": 24
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 2
     }
    ]
   },
   "청크": {
    "화면": [
-    "ab-com-017",
+    "ab-com-024",
+    "ab-dpl-001",
+    "ab-dpl-002",
+    "ab-dpl-003",
+    "ab-dpl-004-02-20",
+    "ab-dpl-004-03-06",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -15850,19 +14379,27 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 53
+     "수": 49
     },
     {
      "종류": "Label",
-     "수": 9
+     "수": 23
+    },
+    {
+     "종류": "comp.form.field",
+     "수": 15
     },
     {
      "종류": "Value",
      "수": 9
     },
     {
-     "종류": "comp.form.field",
-     "수": 3
+     "종류": "Card Body",
+     "수": 7
+    },
+    {
+     "종류": "Description",
+     "수": 7
     },
     {
      "종류": "comp.list.table",
@@ -15880,7 +14417,7 @@
   },
   "청크 오버랩": {
    "화면": [
-    "ab-com-017",
+    "ab-dpl-004-02-20",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -15910,7 +14447,7 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 53
+     "수": 49
     },
     {
      "종류": "Value",
@@ -15918,13 +14455,16 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 3
+     "수": 8
+    },
+    {
+     "종류": "Label",
+     "수": 7
     }
    ]
   },
   "동적 청킹": {
    "화면": [
-    "ab-com-017",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -15951,11 +14491,11 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 53
+     "수": 49
     },
     {
      "종류": "comp.form.field",
-     "수": 5
+     "수": 3
     }
    ]
   },
@@ -16019,7 +14559,6 @@
   },
   "반영 상태": {
    "화면": [
-    "ab-com-017",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -16051,11 +14590,11 @@
    "부품": [
     {
      "종류": "comp.list.table",
-     "수": 50
+     "수": 48
     },
     {
      "종류": "Table Header",
-     "수": 50
+     "수": 48
     },
     {
      "종류": "Label",
@@ -16100,7 +14639,7 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 26
+     "수": 25
     },
     {
      "종류": "comp.pane.stat",
@@ -16142,7 +14681,7 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 43
+     "수": 25
     },
     {
      "종류": "comp.list.table",
@@ -16151,14 +14690,6 @@
     {
      "종류": "Table Header",
      "수": 7
-    },
-    {
-     "종류": "Text Field",
-     "수": 1
-    },
-    {
-     "종류": "Text Area",
-     "수": 1
     }
    ]
   },
@@ -16184,11 +14715,11 @@
    "부품": [
     {
      "종류": "Heading",
-     "수": 28
+     "수": 27
     },
     {
      "종류": "Label",
-     "수": 26
+     "수": 25
     },
     {
      "종류": "comp.list.table",
@@ -16248,7 +14779,7 @@
     },
     {
      "종류": "Label",
-     "수": 24
+     "수": 25
     },
     {
      "종류": "Select",
@@ -16256,7 +14787,7 @@
     },
     {
      "종류": "comp.form.field",
-     "수": 9
+     "수": 10
     },
     {
      "종류": "comp.pane.meta",
@@ -16305,11 +14836,11 @@
      "수": 26
     },
     {
-     "종류": "comp.pane.stat",
-     "수": 20
+     "종류": "comp.detail.table",
+     "수": 2
     },
     {
-     "종류": "comp.detail.table",
+     "종류": "comp.pane.stat",
      "수": 2
     }
    ]
@@ -16407,6 +14938,9 @@
   "목표": {
    "화면": [
     "ab-com-013",
+    "ab-dpl-004-02-11",
+    "ab-dpl-004-02-25",
+    "ab-dpl-004-02-26",
     "ab-dpl-004-02-45",
     "ab-dpl-004-02-46",
     "ab-wfl-016",
@@ -16442,6 +14976,10 @@
      "수": 81
     },
     {
+     "종류": "Label",
+     "수": 61
+    },
+    {
      "종류": "Table Header",
      "수": 58
     },
@@ -16450,8 +14988,8 @@
      "수": 57
     },
     {
-     "종류": "Label",
-     "수": 29
+     "종류": "comp.form.field",
+     "수": 37
     },
     {
      "종류": "Search Field",
@@ -16467,15 +15005,7 @@
     },
     {
      "종류": "Heading",
-     "수": 6
-    },
-    {
-     "종류": "comp.form.field",
-     "수": 5
-    },
-    {
-     "종류": "부가 정보",
-     "수": 3
+     "수": 8
     },
     {
      "종류": "comp.detail.table",
@@ -16538,12 +15068,8 @@
      "수": 7
     },
     {
-     "종류": "부가 정보",
-     "수": 2
-    },
-    {
      "종류": "comp.run.progress",
-     "수": 1
+     "수": 2
     },
     {
      "종류": "comp.detail.section",
@@ -16625,10 +15151,6 @@
     {
      "종류": "comp.detail.table",
      "수": 1
-    },
-    {
-     "종류": "부가 정보",
-     "수": 1
     }
    ]
   },
@@ -16679,20 +15201,16 @@
      "수": 68
     },
     {
+     "종류": "comp.detail.tabs",
+     "수": 12
+    },
+    {
      "종류": "Tab",
-     "수": 11
+     "수": 12
     },
     {
      "종류": "comp.form.field",
      "수": 8
-    },
-    {
-     "종류": "토글 줄",
-     "수": 3
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 2
     }
    ]
   },
@@ -16713,21 +15231,12 @@
     "ab-svc-008",
     "ab-svc-009",
     "ab-svc-010",
-    "ab-svc-011",
-    "ab-svc-014",
-    "ab-svc-015",
-    "ab-svc-025",
-    "ab-svc-026",
-    "ab-svc-027",
-    "ab-svc-028",
-    "ab-svc-029",
-    "ab-svc-030",
-    "ab-svc-036"
+    "ab-svc-011"
    ],
    "부품": [
     {
      "종류": "Button",
-     "수": 19
+     "수": 9
     },
     {
      "종류": "comp.status.chip",
@@ -16738,20 +15247,12 @@
      "수": 4
     },
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 3
     },
     {
      "종류": "Value",
      "수": 3
-    },
-    {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
     },
     {
      "종류": "Helper Text",
@@ -16772,15 +15273,7 @@
      "수": 5
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 1
     },
     {
@@ -16804,7 +15297,7 @@
    ],
    "부품": [
     {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 2
     },
     {
@@ -16883,15 +15376,25 @@
     }
    ]
   },
-  "MCP 컨테이너": {
+  "도구·MCP 컨테이너": {
    "화면": [
+    "ab-com-005",
+    "ab-com-006",
+    "ab-dsh-001",
     "ab-tol-003",
-    "ab-tol-004"
+    "ab-tol-004",
+    "ab-tol-007",
+    "ab-tol-012",
+    "ab-tol-013"
    ],
    "부품": [
     {
      "종류": "Helper Text",
-     "수": 2
+     "수": 5
+    },
+    {
+     "종류": "Link",
+     "수": 4
     }
    ]
   },
@@ -16900,17 +15403,16 @@
     "ab-dpl-013",
     "ab-srv-002",
     "ab-srv-020",
-    "ab-tol-002",
     "ab-tol-007"
    ],
    "부품": [
     {
      "종류": "Label",
-     "수": 12
+     "수": 8
     },
     {
      "종류": "comp.form.field",
-     "수": 10
+     "수": 6
     },
     {
      "종류": "Text Field",
@@ -16925,18 +15427,17 @@
   "문서": {
    "화면": [
     "ab-com-005",
-    "ab-com-017",
+    "ab-com-006",
     "ab-com-020",
     "ab-com-024",
-    "ab-com-030",
+    "ab-com-027",
+    "ab-crd-002",
     "ab-dat-008",
-    "ab-dpl-001",
-    "ab-dpl-002",
-    "ab-dpl-003",
     "ab-dpl-004",
     "ab-dpl-004-01-05",
     "ab-dpl-004-02-35",
     "ab-dpl-004-02-36",
+    "ab-dpl-004-06-05",
     "ab-dpl-004-07-01",
     "ab-dpl-004-07-02",
     "ab-dpl-004-07-03",
@@ -16945,18 +15446,14 @@
     "ab-dpl-010",
     "ab-dpl-013",
     "ab-dpl-016",
-    "ab-dpl-027",
-    "ab-dpl-028",
-    "ab-dpl-029",
+    "ab-dsh-001",
     "ab-ftm-001",
     "ab-ftm-002",
     "ab-ftm-003",
     "ab-ftm-005",
     "ab-ftm-008",
-    "ab-prm-003",
-    "ab-prm-004",
-    "ab-prm-009",
-    "ab-prm-010",
+    "ab-hom-001",
+    "ab-ntf-001",
     "ab-rag-001",
     "ab-rag-002",
     "ab-rag-003",
@@ -17030,7 +15527,6 @@
     "ab-svc-017",
     "ab-svc-019",
     "ab-svc-020",
-    "ab-svc-024",
     "ab-svc-027",
     "ab-svc-028",
     "ab-svc-029",
@@ -17046,19 +15542,19 @@
    "부품": [
     {
      "종류": "Label",
-     "수": 146
+     "수": 151
     },
     {
      "종류": "Card Body",
-     "수": 123
+     "수": 120
     },
     {
      "종류": "Heading",
-     "수": 82
+     "수": 87
     },
     {
      "종류": "comp.list.table",
-     "수": 81
+     "수": 78
     },
     {
      "종류": "Value",
@@ -17066,59 +15562,51 @@
     },
     {
      "종류": "Description",
-     "수": 68
-    },
-    {
-     "종류": "Button",
-     "수": 65
+     "수": 60
     },
     {
      "종류": "Table Header",
-     "수": 65
+     "수": 58
+    },
+    {
+     "종류": "Button",
+     "수": 54
+    },
+    {
+     "종류": "Link",
+     "수": 53
     },
     {
      "종류": "comp.form.field",
-     "수": 44
+     "수": 52
     },
     {
      "종류": "Title",
-     "수": 35
+     "수": 42
     },
     {
      "종류": "Icon Button",
      "수": 30
     },
     {
-     "종류": "rag.settings.model",
-     "수": 26
-    },
-    {
-     "종류": "rag.settings.models",
-     "수": 23
-    },
-    {
-     "종류": "Text Button",
-     "수": 18
-    },
-    {
      "종류": "comp.pane.meta",
      "수": 18
     },
     {
+     "종류": "Tree Item",
+     "수": 8
+    },
+    {
      "종류": "comp.list.card",
-     "수": 11
+     "수": 8
     },
     {
      "종류": "Radio Group",
      "수": 6
     },
     {
-     "종류": "Tree Item",
-     "수": 6
-    },
-    {
      "종류": "Text Area",
-     "수": 4
+     "수": 5
     },
     {
      "종류": "Select",
@@ -17129,34 +15617,17 @@
      "수": 4
     },
     {
-     "종류": "comp.labeling-auto-model",
-     "수": 3
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 3
-    },
-    {
      "종류": "comp.detail.table",
      "수": 3
     },
     {
-     "종류": "comp.tree.item",
-     "수": 2
-    },
-    {
-     "종류": "Text Field",
-     "수": 1
-    },
-    {
-     "종류": "comp.pipe-rail-group",
+     "종류": "Text Button",
      "수": 1
     }
    ]
   },
   "리랭크": {
    "화면": [
-    "ab-com-017",
     "ab-rag-004",
     "ab-rag-005",
     "ab-rag-006",
@@ -17185,7 +15656,7 @@
    "부품": [
     {
      "종류": "Icon Button",
-     "수": 47
+     "수": 44
     },
     {
      "종류": "Value",
@@ -17197,6 +15668,10 @@
     },
     {
      "종류": "comp.notice.line",
+     "수": 2
+    },
+    {
+     "종류": "comp.form.field",
      "수": 1
     }
    ]
@@ -17204,8 +15679,7 @@
   "크레딧": {
    "화면": [
     "ab-com-009",
-    "ab-com-011",
-    "ab-com-012",
+    "ab-com-017",
     "ab-com-018",
     "ab-com-019",
     "ab-com-022",
@@ -17217,18 +15691,13 @@
     "ab-crd-003",
     "ab-crd-004",
     "ab-crd-005",
-    "ab-dsh-001",
-    "ab-dsh-003",
     "ab-ntf-017",
-    "ab-prm-002",
     "ab-rag-031",
     "ab-srv-004",
     "ab-srv-005",
     "ab-srv-006",
     "ab-srv-007",
     "ab-srv-008",
-    "ab-srv-032",
-    "ab-srv-033",
     "ab-svc-018",
     "ab-svc-023",
     "ab-svc-024",
@@ -17241,74 +15710,50 @@
    "부품": [
     {
      "종류": "Stat Label",
-     "수": 59
+     "수": 56
     },
     {
      "종류": "comp.pane.stat",
-     "수": 51
-    },
-    {
-     "종류": "comp.detail.tabs",
-     "수": 24
-    },
-    {
-     "종류": "Tab",
-     "수": 24
-    },
-    {
-     "종류": "Heading",
-     "수": 20
+     "수": 52
     },
     {
      "종류": "Table Header",
-     "수": 20
+     "수": 34
+    },
+    {
+     "종류": "comp.detail.tabs",
+     "수": 23
+    },
+    {
+     "종류": "Tab",
+     "수": 23
+    },
+    {
+     "종류": "Heading",
+     "수": 19
     },
     {
      "종류": "Stepper",
      "수": 18
     },
     {
-     "종류": "Value",
-     "수": 8
+     "종류": "comp.list.table",
+     "수": 14
     },
     {
      "종류": "Helper Text",
      "수": 7
     },
     {
-     "종류": "Label",
-     "수": 7
-    },
-    {
-     "종류": "comp.modal.tabs",
-     "수": 7
-    },
-    {
-     "종류": "comp.notice.line",
-     "수": 4
-    },
-    {
-     "종류": "comp.list.table",
+     "종류": "comp.pane.meta",
      "수": 3
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 2
+     "종류": "Value",
+     "수": 3
     },
     {
-     "종류": "comp.modal.detail-box",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "comp.state.empty",
-     "수": 2
-    },
-    {
-     "종류": "comp.pane.meta",
+     "종류": "Link",
      "수": 1
     }
    ],
@@ -17342,15 +15787,7 @@
      "수": 3
     },
     {
-     "종류": "comp.modal.lead",
-     "수": 2
-    },
-    {
-     "종류": "주요 메시지",
-     "수": 2
-    },
-    {
-     "종류": "comp.modal.detail-box",
+     "종류": "comp.pane.meta",
      "수": 1
     },
     {

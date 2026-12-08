@@ -1,11 +1,11 @@
 {
- "만든때": "2026-12-07T14:00:07.434Z",
+ "만든때": "2026-12-07T07:17:24.401Z",
  "요약": {
   "레이아웃 직접 작성": 3,
   "열 숨김": 1,
   "호버": 2,
-  "숨은 입력 안내": 372,
-  "토큰": 50,
+  "숨은 입력 안내": 369,
+  "토큰": 48,
   "버튼 덮어쓰기": 8
  },
  "분류": {
@@ -122,17 +122,17 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2594",
+    "위치": "app/design-system/_parts/policy-data.ts:2591",
     "지금": "동작하지 않는다. 글자 입력 중의 Ctrl+Z 는 글자 되돌리기다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2595",
+    "위치": "app/design-system/_parts/policy-data.ts:2592",
     "지금": "축키를 표기한다. 예: 「실행 취소(Ctrl+Z)」, 「선택(V)」.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "app/design-system/_parts/policy-data.ts:2650",
+    "위치": "app/design-system/_parts/policy-data.ts:2647",
     "지금": "복사·붙여넣기: 같은 위젯의 복제는 Ctrl+D 와 위젯 위 [복제]가",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
@@ -962,37 +962,27 @@
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:54",
-    "지금": "이콘을 파란 눌림 상태로 표시한다. Enter로 저장하고 Esc로 취소하",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "data/description/screens/ab-dsh-002.json:54",
-    "지금": "로 표시한다. Enter로 저장하고 Esc로 취소하며, 밖을 선택하면 저",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "data/description/screens/ab-dsh-002.json:92",
+    "위치": "data/description/screens/ab-dsh-002.json:79",
     "지금": "템플릿을 저장했습니다.」를 표시한다(Ctrl+S). 저장하지 않은 변경이",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:207",
+    "위치": "data/description/screens/ab-dsh-002.json:194",
     "지금": "\"편집을 되돌리거나 다시 적용한다(Ctrl+Z, Ctrl+Shift+Z",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:207",
+    "위치": "data/description/screens/ab-dsh-002.json:194",
     "지금": "리거나 다시 적용한다(Ctrl+Z, Ctrl+Shift+Z). 마우스 호",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:207",
+    "위치": "data/description/screens/ab-dsh-002.json:194",
     "지금": "우스 호버 시 툴팁으로 「실행 취소(Ctrl+Z)」, 「다시 실행(Ctr",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
    {
-    "위치": "data/description/screens/ab-dsh-002.json:207",
+    "위치": "data/description/screens/ab-dsh-002.json:194",
     "지금": "취소(Ctrl+Z)」, 「다시 실행(Ctrl+Shift+Z)」을 표기한다",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    },
@@ -1900,11 +1890,6 @@
     "위치": "data/scenarios/E2E.json:1705",
     "지금": "데이터/zz-폴더/\\\" 를 입력하고 Enter 를 입력한다.\",",
     "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
-   },
-   {
-    "위치": "design-system/primitives/orch-launcher-spec.ts:118",
-    "지금": "누름(입구는 밖으로 세지 않는다), Esc, 주소 바뀜\", },",
-    "바꿀": "그 문장을 지운다. 동작은 두고 어디에도 적지 않는다"
    }
   ],
   "토큰": [
@@ -2065,17 +2050,7 @@
    },
    {
     "위치": "src/design-system/tokens.ts",
-    "지금": "moduleColor.RAG·지식베이스 (ab-module-rag)",
-    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
-   },
-   {
-    "위치": "src/design-system/tokens.ts",
     "지금": "moduleColor.에이전트 (ab-module-agent)",
-    "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
-   },
-   {
-    "위치": "src/design-system/tokens.ts",
-    "지금": "moduleColor.MCP·도구 (ab-module-mcp)",
     "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    },
    {
@@ -2105,7 +2080,7 @@
    },
    {
     "위치": "src/design-system/tokens.ts",
-    "지금": "storageColor.RAG·지식베이스 (ab-storage-rag)",
+    "지금": "storageColor.RAG (ab-storage-rag)",
     "바꿀": "쓰는 곳이 없다. tokens.ts 와 tailwind 의 이 토큰을 지운다"
    },
    {
@@ -2166,7 +2141,7 @@
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2979",
+    "위치": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2977",
     "지금": "Button className 의 border-ab-accent text-ab-accent-text",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
@@ -2186,7 +2161,7 @@
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },
    {
-    "위치": "app/(agentbase)/workflow/[id]/components/props-panel.tsx:1836",
+    "위치": "app/(agentbase)/workflow/[id]/components/props-panel.tsx:1835",
     "지금": "Button className 의 border-ab-accent text-ab-accent-text",
     "바꿀": "variant(갈래)와 size(크기)로 바꾼다. 맞는 갈래가 없으면 button.tsx 에 갈래를 더하고 4350 버튼 규격에 적는다"
    },

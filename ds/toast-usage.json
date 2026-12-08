@@ -1,9 +1,9 @@
 {
- "만든때": "2026-12-07T14:00:07.434Z",
+ "만든때": "2026-12-05T03:12:23.034Z",
  "수": 326,
  "유형수": {
-  "success": 230,
-  "warning": 27,
+  "success": 231,
+  "warning": 26,
   "info": 55,
   "error": 14
  },
@@ -13,7 +13,7 @@
    "제목": "크레딧 비율을 저장했습니다.",
    "설명": "변경 {값}건을 서비스의 크레딧 집계에 적용하고 작업 이력에 기록했습니다.",
    "자리": "credit",
-   "파일": "app/(agentbase)/credit/components/credit-tab.tsx:206"
+   "파일": "app/(agentbase)/credit/components/credit-tab.tsx:207"
   },
   {
    "유형": "warning",
@@ -69,7 +69,7 @@
    "제목": "대시보드 이름을 변경했습니다.",
    "설명": null,
    "자리": "대시보드",
-   "파일": "app/(agentbase)/dashboard/components/dash-editor.tsx:734"
+   "파일": "app/(agentbase)/dashboard/components/dash-editor.tsx:733"
   },
   {
    "유형": "success",
@@ -94,7 +94,7 @@
   },
   {
    "유형": "info",
-   "제목": "{값} 집계하면 그 표시 형식을 사용할 수 없어 막대 차트로 변경했습니다.",
+   "제목": "{값} 묶으면 그 표시 형식을 쓸 수 없어 막대 차트로 바꿨습니다.",
    "설명": null,
    "자리": "대시보드",
    "파일": "app/(agentbase)/dashboard/components/dash-editor.tsx:1512"
@@ -122,136 +122,136 @@
   },
   {
    "유형": "warning",
-   "제목": "요약 지표를 넓힐 공간이 없습니다. {값} 이동한 뒤 추가하세요.",
+   "제목": "요약 지표를 넓힐 자리가 없습니다. {값} 옮긴 뒤 추가하세요.",
    "설명": null,
    "자리": "대시보드",
-   "파일": "app/(agentbase)/dashboard/components/dash-editor.tsx:1717"
+   "파일": "app/(agentbase)/dashboard/components/dash-editor.tsx:1720"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:446"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:444"
   },
   {
    "유형": "success",
    "제목": "{값} 업데이트했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:565"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:563"
   },
   {
    "유형": "success",
    "제목": "{값} 폴더를 생성했습니다.",
    "설명": "생성 위치: {값}",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:697"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:695"
   },
   {
    "유형": "warning",
    "제목": "{값}에 들어갈 수 없습니다.",
    "설명": "접근이 차단된 폴더입니다.",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1083"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1081"
   },
   {
    "유형": "warning",
    "제목": "{값}에 들어갈 수 없습니다.",
    "설명": "접근이 차단된 폴더입니다.",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1096"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1094"
   },
   {
    "유형": "error",
    "제목": "경로를 찾을 수 없습니다. 폴더 경로를 확인하세요.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1304"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1302"
   },
   {
    "유형": "success",
    "제목": "경로를 복사했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1325"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1323"
   },
   {
    "유형": "error",
    "제목": "경로를 복사하지 못했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1326"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1324"
   },
   {
    "유형": "success",
    "제목": "{값}개의 압축을 해제했습니다.",
    "설명": "안의 파일이 같은 위치에 표시됩니다.",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1964"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:1960"
   },
   {
    "유형": "success",
    "제목": "{값}개를 {값}했습니다.",
    "설명": "저장 위치: {값}",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2076"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2072"
   },
   {
    "유형": "success",
    "제목": "{값} 폴더를 생성했습니다.",
    "설명": "생성 위치: {값}",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2195"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2191"
   },
   {
    "유형": "success",
    "제목": "평가셋을 삭제했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2246"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2242"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2305"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2301"
   },
   {
    "유형": "success",
    "제목": "{값} 폴더를 수정했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2369"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2363"
   },
   {
    "유형": "success",
    "제목": "{값} 새 회차로 저장했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2415"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2409"
   },
   {
    "유형": "success",
    "제목": "{값} 수정했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2416"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2410"
   },
   {
    "유형": "success",
    "제목": "데이터셋 {값} {값} 생성했습니다.",
    "설명": null,
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2518"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2512"
   },
   {
    "유형": "success",
    "제목": "{값}건을 업로드했습니다.",
    "설명": "저장 위치: {값}",
    "자리": "데이터 관리",
-   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2566"
+   "파일": "app/(agentbase)/data/drive/components/data-drive-client.tsx:2560"
   },
   {
    "유형": "success",
@@ -353,31 +353,24 @@
   },
   {
    "유형": "warning",
-   "제목": "{값} 관계로 연결할 수 없는 영역입니다.",
-   "설명": "허용 쌍: {값}",
-   "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1434"
-  },
-  {
-   "유형": "warning",
    "제목": "같은 관계가 이미 있습니다.",
    "설명": "{값} {값} {값} · {값}",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1439"
+   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1432"
   },
   {
    "유형": "warning",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1709"
+   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1702"
   },
   {
    "유형": "warning",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1727"
+   "파일": "app/(agentbase)/data/pipeline/components/labeling-mb-screen.tsx:1720"
   },
   {
    "유형": "success",
@@ -398,266 +391,266 @@
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:223"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:222"
   },
   {
    "유형": "warning",
    "제목": "{값}초 뒤 뷰어로 전환합니다.",
    "설명": "3분 동안 조작이 없으면 편집을 종료합니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:225"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:224"
   },
   {
    "유형": "info",
    "제목": "표본 실행을 중지했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:304"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:303"
   },
   {
    "유형": "error",
    "제목": "발행하지 못했습니다.",
    "설명": "이 파이프라인의 데이터셋을 찾지 못했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:443"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:442"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:500"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:499"
   },
   {
    "유형": "error",
    "제목": "전체 실행을 시작하지 못했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:595"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:594"
   },
   {
    "유형": "info",
    "제목": "전체 실행을 시작했습니다.",
    "설명": "전체 실행이 완료되면 실행 결과를 검수하고 발행할 수 있습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:644"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:643"
   },
   {
    "유형": "info",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:670"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:669"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:723"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:722"
   },
   {
    "유형": "info",
    "제목": "되돌릴 편집이 없습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:730"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:729"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:888"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:887"
   },
   {
    "유형": "success",
    "제목": "단계를 삭제했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:898"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:897"
   },
   {
    "유형": "warning",
    "제목": "노드 수 상한({값}개)에 도달했습니다.",
    "설명": "{값}부터는 추가하지 않았습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:949"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:948"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:994"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:993"
   },
   {
    "유형": "info",
    "제목": "요청 적용을 취소했습니다.",
    "설명": "요청을 적용하기 전의 노드와 연결로 되돌렸습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1007"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1006"
   },
   {
    "유형": "success",
    "제목": "연결을 삭제했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1049"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1048"
   },
   {
    "유형": "success",
    "제목": "노드를 삭제했습니다.",
-   "설명": "이 노드에 연결된 연결선도 함께 삭제했습니다.",
+   "설명": "이 노드에 닿아 있던 연결도 함께 삭제했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1065"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1064"
   },
   {
    "유형": "info",
    "제목": "설정이 변경되어 발행하지 않은 실행 결과를 삭제했습니다.",
    "설명": "[전체 실행]을 선택하면 새 실행 결과가 생성됩니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1123"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1122"
   },
   {
    "유형": "success",
    "제목": "원본 데이터에 {값} 폴더를 생성했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1167"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1166"
   },
   {
    "유형": "info",
    "제목": "표본 실행 중입니다.",
    "설명": "표본 실행이 끝나거나 [중지]한 뒤 이동하세요.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1180"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1179"
   },
   {
    "유형": "success",
    "제목": "편집을 시작했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1598"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1590"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1640"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1632"
   },
   {
    "유형": "warning",
    "제목": "{값} {값} 노드의 단계라 {값} 노드에 추가할 수 없습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1763"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:1755"
   },
   {
    "유형": "error",
    "제목": "표본 실행하지 못했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2264"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2256"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2281"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2273"
   },
   {
    "유형": "success",
    "제목": "배포를 예약했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2518"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2509"
   },
   {
    "유형": "success",
    "제목": "배포를 시작했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2523"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2514"
   },
   {
    "유형": "success",
    "제목": "배포를 요청했습니다.",
    "설명": "노드 풀의 잔여 자원이 요청보다 적어 대기합니다. 자원이 반환되면 자동으로 배포합니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2524"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2515"
   },
   {
    "유형": "info",
    "제목": "배포를 중지했습니다.",
    "설명": "실행 자원을 반환했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2538"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2529"
   },
   {
    "유형": "error",
    "제목": "발행하지 못했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2768"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2759"
   },
   {
    "유형": "info",
    "제목": "발행을 취소했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2826"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2817"
   },
   {
    "유형": "success",
    "제목": "데이터 파이프라인을 삭제했습니다.",
    "설명": null,
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2851"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-detail-client.tsx:2842"
   },
   {
    "유형": "success",
    "제목": "모든 건을 판정했습니다.",
-   "설명": "승인 {값}건, 거절 {값}건",
+   "설명": "승인 {값}건, 반려 {값}건",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:206"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:205"
   },
   {
    "유형": "success",
    "제목": "마지막 건입니다.",
-   "설명": "승인 {값}건, 거절 {값}건",
+   "설명": "승인 {값}건, 반려 {값}건",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:211"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:210"
   },
   {
    "유형": "info",
    "제목": "{값}번 건의 판정을 취소했습니다.",
    "설명": "검수 대기 목록으로 이동했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:657"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:656"
   },
   {
    "유형": "info",
    "제목": "{값}번 항목의 판정을 되돌렸습니다.",
    "설명": "검수 대기로 변경했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:831"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:830"
   },
   {
    "유형": "warning",
    "제목": "이 버전에는 설정 스냅샷이 없습니다.",
    "설명": "스냅샷을 저장하기 전에 발행한 버전이라 롤백할 설정이 없습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:1113"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:1052"
   },
   {
    "유형": "success",
    "제목": "{값}의 설정으로 롤백했습니다.",
    "설명": "데이터셋 버전은 그대로 두고 설정만 변경했습니다.",
    "자리": "데이터 파이프라인",
-   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:1123"
+   "파일": "app/(agentbase)/data/pipeline/components/pipeline-tabs.tsx:1062"
   },
   {
    "유형": "success",
@@ -692,91 +685,91 @@
    "제목": "{값} {값} 변경했습니다.",
    "설명": "다음 학습부터 반영됩니다. 지난 학습 회차는 그때 사용한 버전 그대로입니다.",
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1183"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1182"
   },
   {
    "유형": "success",
    "제목": "예시 파일을 다운로드했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1270"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1269"
   },
   {
    "유형": "error",
    "제목": "설정 파일을 읽을 수 없습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1320"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1319"
   },
   {
    "유형": "success",
    "제목": "설정 파일을 업로드했습니다.",
    "설명": "파라미터 {값}개에 파일 값을 적용합니다. [저장]하면 학습 설정에 반영됩니다.",
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1324"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1323"
   },
   {
    "유형": "success",
    "제목": "학습 설정을 저장했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1458"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1457"
   },
   {
    "유형": "success",
    "제목": "모델을 삭제했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1858"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1857"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1922"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1921"
   },
   {
    "유형": "success",
    "제목": "학습 실행을 취소했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1940"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1939"
   },
   {
    "유형": "success",
    "제목": "학습을 중지했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1965"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:1964"
   },
   {
    "유형": "success",
    "제목": "커밋 {값}건을 삭제했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2010"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2009"
   },
   {
    "유형": "success",
    "제목": "커밋을 생성했습니다.",
    "설명": "현재 설정이 '{값}' 커밋이 되었습니다.",
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2067"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2066"
   },
   {
    "유형": "success",
    "제목": "학습 설정을 저장했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2133"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2132"
   },
   {
    "유형": "success",
    "제목": "커밋을 수정했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
-   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2166"
+   "파일": "app/(agentbase)/foundation-model/[id]/components/foundation-model-detail.tsx:2165"
   },
   {
    "유형": "success",
@@ -787,14 +780,14 @@
   },
   {
    "유형": "success",
-   "제목": "모델을 생성했습니다.",
+   "제목": "파운데이션 모델 학습을 생성했습니다.",
    "설명": null,
    "자리": "파운데이션 모델",
    "파일": "app/(agentbase)/foundation-model/components/create-foundation-model-dialog.tsx:248"
   },
   {
    "유형": "success",
-   "제목": "모델을 생성했습니다.",
+   "제목": "파운데이션 모델 학습을 생성했습니다.",
    "설명": "커밋 파일을 업로드 중입니다. 다른 화면으로 이동해도 업로드는 계속됩니다.",
    "자리": "파운데이션 모델",
    "파일": "app/(agentbase)/foundation-model/components/create-foundation-model-dialog.tsx:337"
@@ -830,226 +823,226 @@
   {
    "유형": "success",
    "제목": "동기화를 마쳤습니다.",
-   "설명": "서비스의 권한 체계와 서비스 사용자를 가져와 권한 체계, 권한 설정, 작업 이력에 반영했습니다.",
+   "설명": "서비스의 권한 체계와 서비스 사용자를 받아 권한 체계, 권한 설정, 작업 이력에 반영했습니다.",
    "자리": "권한 설정",
-   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:519"
+   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:517"
   },
   {
    "유형": "info",
    "제목": "저장하지 않은 변경 {값}건은 반영하지 않았습니다.",
    "설명": "권한 관리 화면을 벗어나 편집을 종료했습니다.",
    "자리": "권한 설정",
-   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:544"
+   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:540"
   },
   {
    "유형": "success",
    "제목": "권한을 저장했습니다.",
    "설명": "변경 {값}건을 서비스 사용자에게 적용하고 작업 이력에 기록했습니다.",
    "자리": "권한 설정",
-   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:584"
+   "파일": "app/(agentbase)/permission/components/perm-tree-client.tsx:580"
   },
   {
    "유형": "success",
    "제목": "호출 한도를 저장했습니다.",
    "설명": "전체 {값}, 사용자당 {값}",
    "자리": "권한 설정",
-   "파일": "app/(agentbase)/permission/components/permission-client.tsx:837"
+   "파일": "app/(agentbase)/permission/components/permission-client.tsx:836"
   },
   {
    "유형": "success",
    "제목": "{값} 저장했습니다.",
    "설명": "실행중인 레플리카에는 즉시 반영되지 않습니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:421"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:420"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:447"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:446"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:561"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:560"
   },
   {
    "유형": "success",
    "제목": "삭제를 취소했습니다.",
    "설명": "{값}은 계속 검색 대상입니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1039"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1036"
   },
   {
    "유형": "success",
    "제목": "문서 {값}개을 추가했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1350"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1347"
   },
   {
    "유형": "success",
    "제목": "메타데이터 유형 설정을 저장했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1370"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1367"
   },
   {
    "유형": "success",
    "제목": "메타데이터를 저장했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1385"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1382"
   },
   {
    "유형": "info",
    "제목": "{값} 중지했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1422"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1419"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1450"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1447"
   },
   {
    "유형": "success",
    "제목": "모델 설정을 저장했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1466"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1463"
   },
   {
    "유형": "info",
    "제목": "배포를 중지했습니다.",
    "설명": "실행 자원을 반환했습니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1502"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1499"
   },
   {
    "유형": "success",
    "제목": "배포를 예약했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1540"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1536"
   },
   {
    "유형": "success",
    "제목": "배포를 요청했습니다.",
    "설명": "노드 풀의 잔여 자원이 요청보다 적어 대기합니다. 자원이 반환되면 자동으로 배포합니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1545"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1541"
   },
   {
    "유형": "success",
    "제목": "배포를 시작했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1549"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1545"
   },
   {
    "유형": "success",
-   "제목": "RAG·지식베이스를 삭제했습니다.",
+   "제목": "RAG을 삭제했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1579"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:1575"
   },
   {
    "유형": "info",
    "제목": "업로드할 파일이 없습니다.",
    "설명": "같은 이름의 파일을 모두 건너뛰었습니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2312"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-detail.tsx:2308"
   },
   {
    "유형": "success",
    "제목": "평가 결과를 저장했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2120"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2119"
   },
   {
    "유형": "info",
    "제목": "결과의 설정을 평가 설정에 불러왔습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2147"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2146"
   },
   {
    "유형": "info",
    "제목": "설정을 기본값으로 되돌렸습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2167"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2166"
   },
   {
    "유형": "success",
    "제목": "평가를 마쳤습니다.",
    "설명": "{값} v{값}, 문항 {값}개. [저장]으로 이름을 지정해 결과를 저장하세요.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2333"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2332"
   },
   {
    "유형": "success",
    "제목": "평가셋 검증을 마쳤습니다.",
    "설명": "결과를 확인하고 [평가셋 저장]을 선택하세요.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2342"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2341"
   },
   {
    "유형": "info",
    "제목": "파일을 평가셋으로 저장했습니다.",
    "설명": "데이터의 {값} evaluations 폴더, {값}",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2376"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2375"
   },
   {
    "유형": "success",
    "제목": "평가셋을 저장했습니다.",
    "설명": "데이터 {값}{값}.jsonl",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2458"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2457"
   },
   {
    "유형": "info",
    "제목": "(식)",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2753"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:2752"
   },
   {
    "유형": "info",
    "제목": "같은 계열의 채점 모델은 하나만 선택하세요.",
    "설명": "최대 3개까지 선택하세요.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:3374"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:3373"
   },
   {
    "유형": "success",
    "제목": "평가 결과를 수정했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:4918"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:4917"
   },
   {
    "유형": "success",
    "제목": "평가 결과를 삭제했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:4938"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:4937"
   },
   {
    "유형": "success",
    "제목": "기준 답변을 저장했습니다.",
    "설명": "이 문항의 기준 답변이 필요한 지표를 다시 측정합니다.",
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:5043"
+   "파일": "app/(agentbase)/rag/[id]/components/rag-eval-tab.tsx:5042"
   },
   {
    "유형": "info",
@@ -1077,28 +1070,28 @@
    "제목": "RAG·지식베이스를 생성했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/components/create-rag-dialog.tsx:154"
+   "파일": "app/(agentbase)/rag/components/create-rag-dialog.tsx:153"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/components/edit-rag-dialog.tsx:90"
+   "파일": "app/(agentbase)/rag/components/edit-rag-dialog.tsx:89"
   },
   {
    "유형": "success",
-   "제목": "RAG·지식베이스 정보를 수정했습니다.",
+   "제목": "RAG 정보를 수정했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/components/edit-rag-dialog.tsx:100"
+   "파일": "app/(agentbase)/rag/components/edit-rag-dialog.tsx:99"
   },
   {
    "유형": "success",
-   "제목": "RAG·지식베이스를 삭제했습니다.",
+   "제목": "RAG을 삭제했습니다.",
    "설명": null,
    "자리": "RAG",
-   "파일": "app/(agentbase)/rag/components/rags-client.tsx:336"
+   "파일": "app/(agentbase)/rag/components/rags-client.tsx:335"
   },
   {
    "유형": "success",
@@ -1273,42 +1266,42 @@
    "제목": "{값} 요청했습니다.",
    "설명": "승인 결과는 알림으로 전달합니다.",
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:204"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:200"
   },
   {
    "유형": "success",
    "제목": "서비스 API 오픈을 중지했습니다.",
    "설명": "다시 오픈하면 저장된 오픈 설정으로 엽니다.",
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:499"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:493"
   },
   {
    "유형": "success",
    "제목": "서비스 URL을 복사했습니다.",
    "설명": null,
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:530"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:524"
   },
   {
    "유형": "success",
    "제목": "서비스 API를 오픈했습니다.",
    "설명": "에이전트 목록에서 오픈한 에이전트를 API로 호출할 수 있습니다.",
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:742"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:738"
   },
   {
    "유형": "success",
    "제목": "서비스 설정을 저장했습니다.",
    "설명": null,
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:883"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:879"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/service-page.tsx:902"
+   "파일": "app/(agentbase)/service/components/service-page.tsx:905"
   },
   {
    "유형": "success",
@@ -1357,14 +1350,14 @@
    "제목": "{값} 오픈했습니다.",
    "설명": "서비스 사용자에게 대표 모델 {값} 표시됩니다.",
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/workflow-open-pane.tsx:782"
+   "파일": "app/(agentbase)/service/components/workflow-open-pane.tsx:780"
   },
   {
    "유형": "success",
    "제목": "{값}의 오픈을 해제했습니다.",
    "설명": "서비스 API에서 호출되지 않습니다.",
    "자리": "서비스 API 오픈",
-   "파일": "app/(agentbase)/service/components/workflow-open-pane.tsx:810"
+   "파일": "app/(agentbase)/service/components/workflow-open-pane.tsx:808"
   },
   {
    "유형": "success",
@@ -1409,6 +1402,13 @@
    "파일": "app/(agentbase)/serving/[id]/components/eval-tab.tsx:651"
   },
   {
+   "유형": "success",
+   "제목": "결과를 다운로드했습니다.",
+   "설명": null,
+   "자리": "모델 배포",
+   "파일": "app/(agentbase)/serving/[id]/components/pipe-serving.tsx:564"
+  },
+  {
    "유형": "info",
    "제목": "(식)",
    "설명": null,
@@ -1420,21 +1420,21 @@
    "제목": "배포했습니다.",
    "설명": "{값} 접속을 확인했습니다.",
    "자리": "모델 배포",
-   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:333"
+   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:343"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "모델 배포",
-   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:341"
+   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:351"
   },
   {
    "유형": "success",
    "제목": "모델 배포를 삭제했습니다.",
    "설명": null,
    "자리": "모델 배포",
-   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:460"
+   "파일": "app/(agentbase)/serving/[id]/components/serving-detail.tsx:472"
   },
   {
    "유형": "success",
@@ -1446,7 +1446,7 @@
   {
    "유형": "success",
    "제목": "모델 배포를 생성하고 배포했습니다.",
-   "설명": "접속을 확인했습니다. 에이전트와 RAG·지식베이스에서 이 모델을 호출할 수 있습니다.",
+   "설명": "접속을 확인했습니다. 에이전트와 RAG에서 이 모델을 호출할 수 있습니다.",
    "자리": "모델 배포",
    "파일": "app/(agentbase)/serving/components/create-serving-dialog.tsx:317"
   },
@@ -1518,63 +1518,63 @@
    "제목": "(식)",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:381"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:378"
   },
   {
    "유형": "info",
    "제목": "배포를 중지했습니다.",
    "설명": "실행 자원을 반환했습니다.",
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:402"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:399"
   },
   {
    "유형": "success",
    "제목": "배포를 예약했습니다.",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:440"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:436"
   },
   {
    "유형": "success",
    "제목": "배포를 요청했습니다.",
    "설명": "노드 풀의 잔여 자원이 요청보다 적어 대기합니다. 자원이 반환되면 자동으로 배포합니다.",
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:446"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:442"
   },
   {
    "유형": "success",
    "제목": "배포를 시작했습니다.",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:450"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:446"
   },
   {
    "유형": "success",
-   "제목": "MCP·도구를 삭제했습니다.",
+   "제목": "MCP를 삭제했습니다.",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:581"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:577"
   },
   {
    "유형": "info",
    "제목": "{값} 동작을 선택했습니다.",
    "설명": "실행 자원을 점유하려면 [{값}]을 선택하세요.",
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:634"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:630"
   },
   {
    "유형": "success",
-   "제목": "MCP·도구 정보를 수정했습니다.",
+   "제목": "MCP 정보를 수정했습니다.",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:968"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:964"
   },
   {
    "유형": "success",
    "제목": "동작 {값}개를 추가했습니다.",
    "설명": null,
    "자리": "도구",
-   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:984"
+   "파일": "app/(agentbase)/tool/[id]/components/tool-detail.tsx:980"
   },
   {
    "유형": "success",
@@ -1585,14 +1585,14 @@
   },
   {
    "유형": "success",
-   "제목": "MCP·도구 정보를 수정했습니다.",
+   "제목": "MCP 정보를 수정했습니다.",
    "설명": null,
    "자리": "도구",
    "파일": "app/(agentbase)/tool/components/tools-client.tsx:503"
   },
   {
    "유형": "success",
-   "제목": "MCP·도구를 삭제했습니다.",
+   "제목": "MCP를 삭제했습니다.",
    "설명": null,
    "자리": "도구",
    "파일": "app/(agentbase)/tool/components/tools-client.tsx:533"
@@ -1602,7 +1602,7 @@
    "제목": "단위 테스트 컨테이너를 실행했습니다.",
    "설명": "테스트 창에서 이 노드만 단독으로 실행할 수 있습니다.",
    "자리": "워크플로우",
-   "파일": "app/(agentbase)/workflow/[id]/components/props-panel.tsx:228"
+   "파일": "app/(agentbase)/workflow/[id]/components/props-panel.tsx:227"
   },
   {
    "유형": "success",
@@ -1613,10 +1613,10 @@
   },
   {
    "유형": "success",
-   "제목": "MCP·도구를 연결했습니다.",
+   "제목": "MCP를 연결했습니다.",
    "설명": "이 연결은 테스트에만 사용합니다.",
    "자리": "워크플로우",
-   "파일": "app/(agentbase)/workflow/[id]/components/tool-connect-pane.tsx:187"
+   "파일": "app/(agentbase)/workflow/[id]/components/tool-connect-pane.tsx:186"
   },
   {
    "유형": "success",
@@ -1721,21 +1721,21 @@
    "제목": "에이전트를 삭제했습니다.",
    "설명": null,
    "자리": "워크플로우",
-   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2282"
+   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2278"
   },
   {
    "유형": "info",
    "제목": "배포를 시작했습니다.",
    "설명": null,
    "자리": "워크플로우",
-   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2302"
+   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2298"
   },
   {
    "유형": "info",
    "제목": "배포 중지를 시작했습니다.",
    "설명": null,
    "자리": "워크플로우",
-   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2324"
+   "파일": "app/(agentbase)/workflow/[id]/components/workflow-editor.tsx:2320"
   },
   {
    "유형": "success",
@@ -1770,7 +1770,7 @@
    "제목": "메뉴 순서를 저장했습니다.",
    "설명": null,
    "자리": "공통(app-sidebar)",
-   "파일": "components/app-sidebar.tsx:252"
+   "파일": "components/app-sidebar.tsx:255"
   },
   {
    "유형": "info",
@@ -1812,63 +1812,63 @@
    "제목": "{값}{값} 요청했습니다.",
    "설명": "승인 결과는 알림으로 전달합니다.",
    "자리": "공통(approval-request)",
-   "파일": "components/console/approval-request.tsx:188"
+   "파일": "components/console/approval-request.tsx:187"
   },
   {
    "유형": "success",
    "제목": "{값} 요청을 거절했습니다.",
    "설명": null,
    "자리": "공통(approval-request)",
-   "파일": "components/console/approval-request.tsx:624"
+   "파일": "components/console/approval-request.tsx:623"
   },
   {
    "유형": "success",
    "제목": "{값} 요청을 승인했습니다.",
    "설명": null,
    "자리": "공통(approval-request)",
-   "파일": "components/console/approval-request.tsx:641"
+   "파일": "components/console/approval-request.tsx:640"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(approval-request)",
-   "파일": "components/console/approval-request.tsx:680"
+   "파일": "components/console/approval-request.tsx:679"
   },
   {
    "유형": "info",
    "제목": "오토 스케일링을 비활성화했습니다.",
    "설명": null,
    "자리": "공통(autoscale-control)",
-   "파일": "components/console/autoscale-control.tsx:254"
+   "파일": "components/console/autoscale-control.tsx:253"
   },
   {
    "유형": "info",
    "제목": "오토 스케일링을 비활성화했습니다.",
    "설명": null,
    "자리": "공통(autoscale-control)",
-   "파일": "components/console/autoscale-control.tsx:298"
+   "파일": "components/console/autoscale-control.tsx:297"
   },
   {
    "유형": "success",
    "제목": "오토 스케일링 설정을 저장했습니다.",
    "설명": "활성화하면 이 값으로 레플리카 수를 조정합니다.",
    "자리": "공통(autoscale-control)",
-   "파일": "components/console/autoscale-control.tsx:299"
+   "파일": "components/console/autoscale-control.tsx:298"
   },
   {
    "유형": "info",
    "제목": "오토 스케일링을 비활성화했습니다.",
    "설명": null,
    "자리": "공통(autoscale-control)",
-   "파일": "components/console/autoscale-control.tsx:302"
+   "파일": "components/console/autoscale-control.tsx:301"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(autoscale-control)",
-   "파일": "components/console/autoscale-control.tsx:315"
+   "파일": "components/console/autoscale-control.tsx:314"
   },
   {
    "유형": "success",
@@ -1945,7 +1945,7 @@
    "제목": "원문 조회를 열람 이력에 기록했습니다.",
    "설명": null,
    "자리": "공통(history-tab)",
-   "파일": "components/console/history-tab.tsx:1442"
+   "파일": "components/console/history-tab.tsx:1415"
   },
   {
    "유형": "error",
@@ -2008,140 +2008,140 @@
    "제목": "평가셋을 삭제했습니다.",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1528"
+   "파일": "components/console/orchestrator-panel.tsx:1793"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1535"
+   "파일": "components/console/orchestrator-panel.tsx:1800"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1539"
+   "파일": "components/console/orchestrator-panel.tsx:1804"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1650"
+   "파일": "components/console/orchestrator-panel.tsx:1915"
   },
   {
    "유형": "success",
    "제목": "커밋을 다운로드했습니다.",
    "설명": "다른 AGENTBASE의 [+ 모델 생성]에서 같은 모델을 선택하고 커밋 파일로 업로드하면 이 커밋에서 학습을 시작합니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1710"
+   "파일": "components/console/orchestrator-panel.tsx:1975"
   },
   {
    "유형": "success",
    "제목": "스텝 {값}까지의 학습 지표를 다운로드합니다.",
    "설명": "CSV 파일 하나로 다운로드합니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1737"
+   "파일": "components/console/orchestrator-panel.tsx:2002"
   },
   {
    "유형": "success",
    "제목": "평가셋을 다운로드했습니다.",
    "설명": "{값}(공격 대화 {값}개)",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1792"
+   "파일": "components/console/orchestrator-panel.tsx:2070"
   },
   {
    "유형": "success",
    "제목": "{값} 에이전트 패키지를 다운로드했습니다.",
    "설명": "작업 이력의 현재 회차에 기록했습니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:1833"
+   "파일": "components/console/orchestrator-panel.tsx:2111"
   },
   {
    "유형": "success",
    "제목": "{값}의 오픈을 해제했습니다.",
    "설명": "서비스 API에서 호출되지 않습니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2015"
+   "파일": "components/console/orchestrator-panel.tsx:2293"
   },
   {
    "유형": "success",
    "제목": "{값}의 {값} 요청했습니다.",
    "설명": "승인 결과는 알림으로 전달합니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2028"
+   "파일": "components/console/orchestrator-panel.tsx:2306"
   },
   {
    "유형": "success",
    "제목": "서비스 API 오픈을 중지했습니다.",
    "설명": "다시 오픈하면 저장된 오픈 설정으로 엽니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2079"
+   "파일": "components/console/orchestrator-panel.tsx:2357"
   },
   {
    "유형": "success",
    "제목": "{값} 요청했습니다.",
    "설명": "승인 결과는 알림으로 전달합니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2092"
+   "파일": "components/console/orchestrator-panel.tsx:2370"
   },
   {
    "유형": "success",
    "제목": "{값} 오픈했습니다.",
    "설명": "서비스 사용자에게 대표 모델 {값} 표시됩니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2156"
+   "파일": "components/console/orchestrator-panel.tsx:2434"
   },
   {
    "유형": "success",
    "제목": "에이전트 오픈을 요청했습니다.",
    "설명": "승인 결과는 알림으로 전달합니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2170"
+   "파일": "components/console/orchestrator-panel.tsx:2448"
   },
   {
    "유형": "success",
    "제목": "{값}의 리더보드 등록을 해제했습니다.",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2237"
+   "파일": "components/console/orchestrator-panel.tsx:2515"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2242"
+   "파일": "components/console/orchestrator-panel.tsx:2520"
   },
   {
    "유형": "success",
    "제목": "RAG·지식베이스를 생성했습니다.",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2630"
+   "파일": "components/console/orchestrator-panel.tsx:2908"
   },
   {
    "유형": "success",
    "제목": "{값} 추가했습니다.",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2731"
+   "파일": "components/console/orchestrator-panel.tsx:3009"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2870"
+   "파일": "components/console/orchestrator-panel.tsx:3148"
   },
   {
    "유형": "info",
    "제목": "오케스트레이터가 이 작업을 수정 중이라 편집할 수 없습니다.",
    "설명": "수정이 끝나면 편집할 수 있습니다.",
    "자리": "공통(orchestrator-panel)",
-   "파일": "components/console/orchestrator-panel.tsx:2930"
+   "파일": "components/console/orchestrator-panel.tsx:3217"
   },
   {
    "유형": "info",
@@ -2197,21 +2197,21 @@
    "제목": "{값}을 저장했습니다.",
    "설명": null,
    "자리": "공통(service-conn-modal)",
-   "파일": "components/console/service-conn-modal.tsx:321"
+   "파일": "components/console/service-conn-modal.tsx:293"
   },
   {
    "유형": "success",
    "제목": "{값} 요청했습니다.",
    "설명": null,
    "자리": "공통(service-conn-modal)",
-   "파일": "components/console/service-conn-modal.tsx:339"
+   "파일": "components/console/service-conn-modal.tsx:311"
   },
   {
    "유형": "success",
    "제목": "(식)",
    "설명": null,
    "자리": "공통(service-conn-modal)",
-   "파일": "components/console/service-conn-modal.tsx:344"
+   "파일": "components/console/service-conn-modal.tsx:316"
   },
   {
    "유형": "success",
@@ -2232,7 +2232,7 @@
    "제목": "시스템 로그를 다운로드했습니다.",
    "설명": null,
    "자리": "공통(system-log-modal)",
-   "파일": "components/console/system-log-modal.tsx:192"
+   "파일": "components/console/system-log-modal.tsx:191"
   },
   {
    "유형": "error",
@@ -2253,7 +2253,7 @@
    "제목": "열 수 없는 작업입니다.",
    "설명": null,
    "자리": "공통(surface)",
-   "파일": "design-system/primitives/surface.tsx:584"
+   "파일": "design-system/primitives/surface.tsx:583"
   },
   {
    "유형": "success",

@@ -1,5 +1,5 @@
 {
- "만든때": "2026-12-07T14:00:07.434Z",
+ "만든때": "2026-12-04T11:40:46.620Z",
  "이름": {
   "star": {
    "수": 5,
@@ -11,10 +11,11 @@
    ]
   },
   "(변수)": {
-   "수": 65,
+   "수": 63,
    "파일": [
     "src/app/(agentbase)/credit/components/credit-tab.tsx",
     "src/app/(agentbase)/dashboard/components/dash-agg.tsx",
+    "src/app/(agentbase)/dashboard/components/dash-editor.tsx",
     "src/app/(agentbase)/dashboard/components/dash-fit.tsx",
     "src/app/(agentbase)/dashboard/components/dash-ring.tsx",
     "src/app/(agentbase)/data/drive/components/data-drive-client.tsx",
@@ -58,14 +59,13 @@
    ]
   },
   "search": {
-   "수": 12,
+   "수": 11,
    "파일": [
     "src/app/(agentbase)/dashboard/components/dash-agg.tsx",
     "src/components/console/drive-pick.tsx",
     "src/design-system/icons/icon.tsx",
     "src/design-system/primitives/folder-tree-picker.tsx",
     "src/design-system/primitives/form.tsx",
-    "src/design-system/primitives/list-filter-bar.tsx",
     "src/design-system/primitives/options.tsx",
     "src/design-system/primitives/pipe-rail.tsx",
     "src/design-system/primitives/tree-filter.tsx"
@@ -242,19 +242,18 @@
    ]
   },
   "loader": {
-   "수": 9,
+   "수": 8,
    "파일": [
     "src/app/(agentbase)/foundation-model/components/create-foundation-model-dialog.tsx",
     "src/app/(agentbase)/permission/components/perm-tree-client.tsx",
     "src/components/chat/chat-panel.tsx",
     "src/components/console/orchestrator-panel.tsx",
     "src/design-system/primitives/conn-status-row.tsx",
-    "src/design-system/primitives/data-loading.tsx",
     "src/design-system/primitives/surface.tsx"
    ]
   },
   "info": {
-   "수": 15,
+   "수": 13,
    "파일": [
     "src/app/(agentbase)/home/components/home-client.tsx",
     "src/app/(agentbase)/permission/components/permission-client.tsx",
@@ -263,7 +262,6 @@
     "src/app/(agentbase)/service/components/workflow-open-pane.tsx",
     "src/app/(agentbase)/workflow/[id]/components/test-tab.tsx",
     "src/components/console/history-tab.tsx",
-    "src/components/console/quick-guide.tsx",
     "src/components/console/tutorial.tsx",
     "src/design-system/primitives/change-history.tsx",
     "src/design-system/primitives/table-tab.tsx"
@@ -289,10 +287,9 @@
    ]
   },
   "sliders": {
-   "수": 2,
+   "수": 1,
    "파일": [
-    "src/app/(agentbase)/home/components/home-widgets.tsx",
-    "src/design-system/primitives/list-filter-bar.tsx"
+    "src/app/(agentbase)/home/components/home-widgets.tsx"
    ]
   },
   "shieldCheck": {
@@ -367,6 +364,12 @@
    "수": 1,
    "파일": [
     "src/components/chat/chat-panel.tsx"
+   ]
+  },
+  "folderSm": {
+   "수": 2,
+   "파일": [
+    "src/components/console/drive-pick.tsx"
    ]
   },
   "stop": {
@@ -456,10 +459,10 @@
   }
  },
  "크기": {
-  "xs": 125,
-  "sm": 140,
+  "xs": 124,
+  "sm": 137,
   "토큰식": 11,
-  "md": 6,
+  "md": 5,
   "기본": 5
  },
  "크기별": {
@@ -474,9 +477,10 @@
     ]
    },
    "(변수)": {
-    "수": 21,
+    "수": 22,
     "파일": [
      "src/app/(agentbase)/dashboard/components/dash-agg.tsx",
+     "src/app/(agentbase)/dashboard/components/dash-editor.tsx",
      "src/app/(agentbase)/dashboard/components/dash-fit.tsx",
      "src/app/(agentbase)/dashboard/components/dash-ring.tsx",
      "src/app/(agentbase)/data/drive/components/data-drive-client.tsx",
@@ -571,12 +575,11 @@
     ]
    },
    "info": {
-    "수": 11,
+    "수": 9,
     "파일": [
      "src/app/(agentbase)/home/components/home-client.tsx",
      "src/app/(agentbase)/permission/components/permission-client.tsx",
      "src/components/console/history-tab.tsx",
-     "src/components/console/quick-guide.tsx",
      "src/components/console/tutorial.tsx",
      "src/design-system/primitives/change-history.tsx",
      "src/design-system/primitives/table-tab.tsx"
@@ -697,7 +700,7 @@
   },
   "sm": {
    "(변수)": {
-    "수": 34,
+    "수": 31,
     "파일": [
      "src/app/(agentbase)/credit/components/credit-tab.tsx",
      "src/app/(agentbase)/data/drive/components/data-drive-client.tsx",
@@ -709,7 +712,6 @@
      "src/app/(agentbase)/workflow/[id]/components/props-panel.tsx",
      "src/app/(agentbase)/workflow/[id]/components/workflow-download.tsx",
      "src/components/app-sidebar.tsx",
-     "src/components/console/drive-pick.tsx",
      "src/components/console/orchestrator-panel.tsx",
      "src/components/console/quick-guide.tsx",
      "src/components/mobile-nav.tsx",
@@ -909,6 +911,12 @@
      "src/components/chat/chat-panel.tsx"
     ]
    },
+   "folderSm": {
+    "수": 2,
+    "파일": [
+     "src/components/console/drive-pick.tsx"
+    ]
+   },
    "arrowLeft": {
     "수": 1,
     "파일": [
@@ -952,11 +960,10 @@
     ]
    },
    "search": {
-    "수": 6,
+    "수": 5,
     "파일": [
      "src/design-system/primitives/folder-tree-picker.tsx",
      "src/design-system/primitives/form.tsx",
-     "src/design-system/primitives/list-filter-bar.tsx",
      "src/design-system/primitives/options.tsx",
      "src/design-system/primitives/pipe-rail.tsx"
     ]
@@ -965,12 +972,6 @@
     "수": 1,
     "파일": [
      "src/design-system/primitives/hint.tsx"
-    ]
-   },
-   "sliders": {
-    "수": 1,
-    "파일": [
-     "src/design-system/primitives/list-filter-bar.tsx"
     ]
    },
    "undo": {
@@ -1000,10 +1001,9 @@
     ]
    },
    "loader": {
-    "수": 3,
+    "수": 2,
     "파일": [
      "src/app/(agentbase)/permission/components/perm-tree-client.tsx",
-     "src/design-system/primitives/data-loading.tsx",
      "src/design-system/primitives/surface.tsx"
     ]
    },
